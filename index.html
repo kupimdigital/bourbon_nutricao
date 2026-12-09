@@ -718,6 +718,26 @@ body.ig-open #planbtn{display:none}
 .preel .pa.v-retrato .man{bottom:36cqw;height:76cqw}.preel .pa.v-retrato .tile{bottom:28cqw;height:62cqw}.preel .pa.v-retrato .frame{bottom:42cqw;height:54cqw}
 .preel .pa.v-foto .pt{bottom:auto!important}
 
+#plan .pstep .pfsb{width:34px;height:34px;border-radius:50%;border:1px solid #1c613c55;background:#fffdf8;color:var(--deep);display:grid;place-items:center;flex:none}
+#plan .pstep .pfsb .pi{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+#plan .pstep .pfsb:hover{background:#fff}
+#plan .pfscap{display:none}
+body.plan-fs #plan.on .pbox{translate:none;scale:none;transition:none}
+#plan .pphw.fs{position:fixed;inset:0;z-index:140;width:auto;height:auto;background:#0d1a12;color:#fff;padding:clamp(14px,3vw,36px);overflow:auto;display:grid;grid-template-columns:auto minmax(280px,460px);grid-template-areas:"ph cap" "st cap";align-content:center;justify-content:center;column-gap:clamp(24px,4vw,56px);row-gap:14px;border:0}
+#plan .pphw.fs .pph{grid-area:ph;--w:min(440px,calc((100dvh - 110px)/1.95));width:max(var(--w),220px)}
+#plan .pphw.fs .pstep{grid-area:st;color:#fff;justify-self:center;width:max(var(--w,300px),300px)}
+#plan .pphw.fs .pstep button{background:#ffffff1f;color:#fff;border-color:#ffffff66}
+#plan .pphw.fs .pstep button:hover{background:#ffffff3a}
+#plan .pphw.fs .pfscap{display:block;grid-area:cap;align-self:center;max-height:calc(100dvh - 60px);overflow:auto;font-size:15px;line-height:1.6;padding:4px 4px 4px 0}
+#plan .pfscap small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#e9b697}
+#plan .pfscap h3{font:400 26px/1.15 var(--display);margin:6px 0 14px}
+#plan .pfscap h4{font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#e9b697;margin:16px 0 6px}
+#plan .pfscap ul{padding-left:18px}
+@media (max-width:900px){#plan .pphw.fs{grid-template-columns:1fr;grid-template-areas:"ph" "st" "cap";justify-items:center;align-content:start}#plan .pphw.fs .pph{--w:min(340px,calc((100dvh - 120px)/1.95),84vw)}#plan .pphw.fs .pfscap{max-height:none;width:min(520px,100%)}}
+#plan .pfscap h3{color:#fff;text-transform:none;letter-spacing:0}
+@media (max-width:900px){#plan .pphw.fs{grid-template-rows:auto auto auto}#plan .pphw.fs .pph,#plan .pphw.fs .pfscap{flex:none}}
+@media (max-width:900px){#plan .pphw.fs{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:14px}#plan .pphw.fs .pph{order:1}#plan .pphw.fs .pstep{order:2;width:min(340px,84vw)}#plan .pphw.fs .pfscap{order:3;align-self:center}}
+
 </style>
 </head>
 <body>
@@ -1687,7 +1707,8 @@ const dlg=B.el(`<div id="plan" role="dialog" aria-modal="true" aria-labelledby="
 <div class="pseg" role="group" aria-label="Exibir"><button type="button" data-pane="cal" aria-pressed="true">Calendário</button><button type="button" data-pane="ph" aria-pressed="false">Celular</button></div>
 <div class="pgrid" data-pane="cal">
  <div class="pcol pcol-ph"><div class="pphw"><div class="pph" role="group" aria-label="Prévia do Instagram"><div class="pframe"><div class="pscreen"><div class="pstat"><b>9:41</b><i class="pisl"></i><span aria-hidden="true">●●● ▮</span></div><div class="pview" id="pview"></div><div class="pnav" aria-hidden="true">${I('home')}${I('search')}${I('plus')}${I('reel')}${I('user','on')}</div><div class="pges" aria-hidden="true"></div></div></div></div>
- <div class="pstep"><button type="button" data-step="-1" aria-label="Post anterior">‹</button><span id="pstepl">Escolha um post</span><button type="button" data-step="1" aria-label="Próximo post">›</button></div></div>
+ <div class="pstep"><button type="button" data-step="-1" aria-label="Post anterior">‹</button><span id="pstepl">Escolha um post</span><button type="button" data-step="1" aria-label="Próximo post">›</button><button type="button" class="pfsb" data-fs aria-pressed="false" aria-label="Ver mockup em tela cheia" title="Tela cheia"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+ <aside class="pfscap" id="pfscap" aria-live="polite"></aside></div>
  <div class="pdet" id="pdet" aria-live="polite"></div></div>
  <div class="pcol pcol-cal"><p class="pd" id="pdesc"></p><div class="pweeks" id="pweeks"></div></div>
 </div>
@@ -1724,6 +1745,7 @@ function postView(p){
  stepLabel()}
 function stepLabel(){const p=posts[cur.sel];$('#pstepl',dlg).textContent=p?`Semana ${p.wk} · ${p.day} · ${KL[p.j]}`:'Escolha um post'}
 function detail(p){
+ const fc=$('#pfscap',dlg);if(fc)fc.innerHTML=p?`<small>Semana ${p.wk} · ${p.day} · ${KL[p.j]}${p.kind==='carrossel'?` · ${slidesOf(p)} slides`:''}</small><h3>${esc(p.title)}</h3><h4>Legenda</h4><p>${esc(p.leg)}</p><h4>Roteiro</h4><ul>${p.all.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
  if(!p){$('#pdet',dlg).innerHTML=`<p class="pempty">Toque em um post do calendário (ou na grade do perfil) para ver a arte, o roteiro e a legenda.</p>`;return}
  $('#pdet',dlg).innerHTML=`<h3>${esc(p.title)}</h3><div class="pchips"><span>Semana ${p.wk}</span><span>${p.day}</span><span>${KL[p.j]}${p.kind==='carrossel'?` · ${slidesOf(p)} slides`:''}</span></div>
  <h4>${p.kind==='reel'?'Gancho (primeira fala)':'Texto da capa'}</h4><p>${esc(p.g)}</p>
@@ -1742,10 +1764,22 @@ function onScroll(){const tr=$('.ptrack',view);if(!tr)return;const n=tr.children
 view.addEventListener('scroll',onScroll,true);
 let back=null;
 function open(){back=document.activeElement;dlg.hidden=false;document.body.classList.add('plan-open');deck.inert=true;$('#hud').inert=true;btn.inert=true;if(cur.sel<0)profile();requestAnimationFrame(()=>{dlg.classList.add('on');$('[data-x]',dlg).focus({preventScroll:true})})}
-function close(){if(dlg.hidden)return;stopTick();dlg.classList.remove('on');document.body.classList.remove('plan-open');deck.inert=false;$('#hud').inert=false;btn.inert=false;setTimeout(()=>{dlg.hidden=true},B.reduced.matches?0:260);back&&back.focus&&back.focus({preventScroll:true})}
+function close(){if(dlg.hidden)return;if(fsOn())setFs(false);stopTick();dlg.classList.remove('on');document.body.classList.remove('plan-open');deck.inert=false;$('#hud').inert=false;btn.inert=false;setTimeout(()=>{dlg.hidden=true},B.reduced.matches?0:260);back&&back.focus&&back.focus({preventScroll:true})}
+
+const pw=$('.pphw',dlg);
+function fsOn(){return pw.classList.contains('fs')}
+function setFs(on){
+ if(on===fsOn())return;
+ if(on&&(cur.sel<0||posts[cur.sel].m!==cur.m))select(cur.m*12);
+ pw.classList.toggle('fs',on);document.body.classList.toggle('plan-fs',on);
+ const b=$('[data-fs]',dlg);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Sair da tela cheia':'Ver mockup em tela cheia');b.title=on?'Sair da tela cheia':'Tela cheia';
+ if(on){if(pw.requestFullscreen&&!document.fullscreenElement)pw.requestFullscreen().catch(()=>{});b.focus({preventScroll:true})}
+ else if(document.fullscreenElement===pw&&document.exitFullscreen)document.exitFullscreen().catch(()=>{})}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&fsOn())setFs(false)});
 btn.addEventListener('click',open);
 dlg.addEventListener('click',async e=>{
  if(e.target===dlg||e.target.closest('[data-x]')){close();return}
+ if(e.target.closest('[data-fs]')){setFs(!fsOn());return}
  const t=e.target.closest('[role=tab]');if(t){month(+t.id.slice(2));return}
  const ps=e.target.closest('.pseg button');if(ps){setPane(ps.dataset.pane);return}
  const pc=e.target.closest('[data-post]');if(pc){select(+pc.dataset.post,true);return}
@@ -1757,10 +1791,11 @@ dlg.addEventListener('click',async e=>{
 document.addEventListener('keydown',e=>{
  if(dlg.hidden)return;
  e.stopPropagation();
- if(e.key==='Escape'){e.preventDefault();close();return}
+ if(e.key==='Escape'){e.preventDefault();if(fsOn())setFs(false);else close();return}
  const tabs=$$('[role=tab]',dlg),i=tabs.indexOf(document.activeElement);
  if(i>=0&&(e.key==='ArrowRight'||e.key==='ArrowLeft'||e.key==='Home'||e.key==='End')){e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?2:(i+(e.key==='ArrowRight'?1:-1)+3)%3;month(n);tabs[n].focus();return}
  if(document.activeElement&&document.activeElement.classList.contains('ptrack')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();slideTo(e.key==='ArrowRight'?1:-1);return}
+ if(fsOn()&&(e.key==='ArrowDown'||e.key==='ArrowUp'||e.key==='PageDown'||e.key==='PageUp')&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!document.activeElement.closest('.pcol-cal,.pdet,.pfscap')){e.preventDefault();const d=e.key.endsWith('Down')?1:-1,n=Math.max(cur.m*12,Math.min(cur.m*12+11,(cur.sel<0?cur.m*12-d:cur.sel)+d));select(n);return}
  if(e.key==='Tab'){const f=$$('button,[tabindex="0"]',dlg).filter(x=>!x.disabled&&!x.hidden&&x.tabIndex>=0&&x.getClientRects().length),a=f[0],z=f[f.length-1];if(!dlg.contains(document.activeElement)){e.preventDefault();a.focus()}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
 },true);
 weeks();detail(null);
