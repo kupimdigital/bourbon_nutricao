@@ -579,6 +579,146 @@ button.pop .i{animation:pop2 .45s var(--ease)}@keyframes pop2{40%{scale:1.35}}
 body.ig-open #deck{overflow:hidden}
 
 </style>
+<style>
+#planbtn{position:fixed;z-index:31;top:max(14px,env(safe-area-inset-top));right:max(14px,calc(var(--px) - 8px));display:flex;align-items:center;gap:9px;padding:9px 15px;border-radius:999px;background:#fffdf8ee;color:var(--deep);font:600 12px/1 var(--sans);letter-spacing:.04em;box-shadow:0 8px 24px #0004;transition:transform .3s var(--ease),background .3s}
+#planbtn i{width:14px;height:14px;border-radius:4px;background:var(--terra);box-shadow:inset 0 0 0 2px #fffdf8,inset 0 0 0 4px var(--terra);flex:none}
+#planbtn:hover{transform:translateY(-2px);background:#fff}
+body.ig-open #planbtn{display:none}
+#plan{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom));background:#06130cd9;opacity:0;transition:opacity .25s;overscroll-behavior:none}
+#plan.on{opacity:1}
+#plan .pbox{width:min(1240px,100%);height:min(900px,100%);display:flex;flex-direction:column;background:var(--cream);border-radius:22px;overflow:hidden;box-shadow:0 40px 90px #000a;translate:0 18px;scale:.97;transition:translate .35s var(--ease),scale .35s var(--ease)}
+#plan.on .pbox{translate:0;scale:1}
+#plan header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 24px 10px;background:var(--deep);color:var(--cream);flex:none}
+#plan .pkick{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#e9b697}
+#plan h2{font:400 clamp(20px,2.6vw,30px)/1.1 var(--display);margin-top:5px}
+#plan .px{width:38px;height:38px;border-radius:12px;border:1px solid #fff5;color:var(--cream);font-size:15px;flex:none}
+#plan .px:hover{background:#fff2}
+#plan .ptabs{display:flex;gap:6px;padding:8px 24px 0;background:var(--deep);flex:none}
+#plan .ptabs button{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:9px 14px;border-radius:12px 12px 0 0;color:#cfe3d6;font-size:11px;line-height:1.25;min-height:44px;letter-spacing:.06em;text-transform:uppercase;transition:background .25s}
+#plan .ptabs b{font:600 13px var(--sans);letter-spacing:.02em;text-transform:none}
+#plan .ptabs button[aria-selected=true]{background:var(--cream);color:var(--deep)}
+#plan .pseg{display:none}
+#plan .pgrid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(300px,380px) 1fr}
+#plan .pphw{display:flex;flex-direction:column;gap:12px}
+#plan .pcol{min-height:0;overflow:auto;overscroll-behavior:contain;padding:16px 20px;-webkit-overflow-scrolling:touch}
+#plan .pcol-ph{background:#efe8d8;border-right:1px solid #1c613c1f;display:flex;flex-direction:column;gap:12px}
+#plan .pd{font:italic 17px/1.4 var(--serif);color:var(--green);margin-bottom:14px;max-width:60ch}
+#plan .pweeks{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+#plan article{background:var(--ivory);border:1px solid #1c613c22;border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+#plan h3{font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--terra)}
+#plan .pc{border-radius:12px;padding:10px 11px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;background:#e7f0e9;transition:transform .25s var(--ease),box-shadow .25s}
+#plan .pc.c1{background:var(--deep);color:var(--cream)}#plan .pc.c2{background:#f1e2d6}
+#plan .pc:hover{transform:translateY(-2px)}
+#plan .pc[aria-pressed=true]{box-shadow:0 0 0 2.5px var(--terra)}
+#plan .pc span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+#plan .pc b{font:400 15px/1.25 var(--serif)}
+#plan footer{padding:10px 24px 14px;font-size:11.5px;color:#3b5a48;line-height:1.5;border-top:1px solid #1c613c1f;flex:none}
+/* celular */
+.pph{--w:min(280px,calc((100dvh - 330px)/1.8));width:max(var(--w),200px);margin:0 auto;flex:none}
+.pframe{background:#0d1110;border-radius:calc(var(--w)*.13);padding:calc(var(--w)*.034);box-shadow:0 0 0 2px #8d948d,0 24px 50px #0006}
+.pscreen{position:relative;aspect-ratio:9/16;border-radius:calc(var(--w)*.1);overflow:hidden;background:#fff;color:#111;container-type:inline-size;display:flex;flex-direction:column;font:400 3.5cqw/1.35 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;isolation:isolate}
+.pscreen.dark{background:#000;color:#fff}.pscreen.dark .pnav,.pscreen.dark .pges{background:#000;color:#fff;border-color:#222}.pscreen.dark .pges::after{background:#fff}
+.pstat{height:9cqw;flex:none;display:flex;justify-content:space-between;align-items:flex-end;padding:0 7cqw 1.2cqw;font:600 3.3cqw system-ui;position:relative;z-index:6}
+.pscreen.dark .pstat{color:#fff;background:#000}
+.pisl{position:absolute;left:50%;top:2cqw;width:24cqw;height:6.4cqw;background:#000;border-radius:9cqw;translate:-50% 0}
+.pview{flex:1;min-height:0;position:relative;display:flex;flex-direction:column}
+.pnav{height:11cqw;flex:none;display:flex;justify-content:space-around;align-items:center;border-top:.3cqw solid #ddd;background:#fff}
+.pnav .pi{width:6cqw;height:6cqw}.pi{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.pi.on{fill:currentColor}
+.pges{height:4.6cqw;flex:none;display:grid;place-items:center;background:#fff}.pges::after{content:'';width:34cqw;height:1.1cqw;border-radius:2cqw;background:#111}
+.pscroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.pscroll::-webkit-scrollbar{display:none}
+.pbar{height:10cqw;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 4cqw;font-size:4.2cqw}.pbar .pi{width:6.2cqw;height:6.2cqw}.pbar b{font-weight:700}
+.pb2{justify-content:flex-start;gap:3cqw}.pb2 button{display:grid;place-items:center;width:9cqw;height:9cqw}
+.phead{display:flex;align-items:center;gap:4cqw;padding:1cqw 4cqw}
+.pav{width:20cqw;height:20cqw;border-radius:50%;background:var(--deep);display:grid;place-items:center;flex:none;box-shadow:0 0 0 .8cqw #fff,0 0 0 1.4cqw var(--terra)}.pav .mk{width:55%;height:auto}.pav.sm{width:8.6cqw;height:8.6cqw;box-shadow:none}
+.pst{flex:1;text-align:center;font-size:3cqw;line-height:1.2}.pst b{display:block;font-size:4.6cqw}
+.pbio{padding:2.5cqw 4cqw;font-size:3.4cqw;line-height:1.35}.pbio b{display:block;font-size:3.7cqw}.pbio small{display:block;font-size:3cqw;color:#777;letter-spacing:0;text-transform:none}
+.pbts{display:flex;gap:2cqw;padding:1cqw 4cqw 3cqw}.pbts span{flex:1;text-align:center;padding:2cqw;border-radius:2cqw;background:#efefef;font-weight:600;font-size:3.3cqw}.pbts .on{background:var(--deep);color:#fff}
+.phl{display:flex;gap:3.4cqw;padding:0 4cqw 3cqw;overflow:hidden}.phl span{display:flex;flex-direction:column;align-items:center;gap:1cqw;font-size:2.8cqw;flex:none}.phl i{width:14cqw;height:14cqw;border-radius:50%;display:grid;place-items:center;background:var(--cream);box-shadow:0 0 0 .5cqw #ddd}.phl .mk{width:50%;--line:var(--deep)}
+.ptabsi{display:flex;border-top:.3cqw solid #ddd;color:#999}.ptabsi .pi{flex:1;height:6cqw;margin:2.4cqw 0;stroke-width:1.8}.ptabsi .on{color:#111;fill:none}
+.pgr{display:grid;grid-template-columns:repeat(3,1fr);gap:.4cqw}
+.ptile{position:relative;aspect-ratio:4/5;overflow:hidden;background:#ddd;display:block;padding:0}
+.ptw{position:absolute;inset:0;display:block}.ptile .pb{position:absolute;right:1.6cqw;top:1.6cqw;width:4.4cqw;height:4.4cqw;color:#fff;filter:drop-shadow(0 0 1px #0008);z-index:5}
+.ptile:hover{filter:brightness(1.06)}
+.puser{display:flex;align-items:center;gap:2.6cqw;padding:1.5cqw 3.5cqw}.puser b{display:block;font-size:3.5cqw}.puser small{display:block;font-size:2.9cqw;color:#777;letter-spacing:0;text-transform:none}
+.pmedia{position:relative;aspect-ratio:4/5;background:#000}
+.ptrack{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y}.ptrack::-webkit-scrollbar{display:none}
+.pslide{position:relative;flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.pcnt{position:absolute;right:2.6cqw;top:2.6cqw;background:#000a;color:#fff;font-size:2.9cqw;padding:.8cqw 2cqw;border-radius:4cqw;z-index:6}
+.parr{position:absolute;top:50%;translate:0 -50%;width:7.5cqw;height:7.5cqw;border-radius:50%;background:#fffd;color:#111;display:grid;place-items:center;z-index:6}.parr .pi{width:4cqw;height:4cqw}.parr.prev{left:2cqw}.parr.next{right:2cqw}.parr[hidden]{display:none}
+.pact{display:flex;align-items:center;gap:3.6cqw;padding:2.6cqw 3.5cqw;position:relative}.pact .pi{width:6cqw;height:6cqw}.pact .pi:last-child{margin-left:auto}
+.pdots{position:absolute;left:50%;translate:-50% 0;display:flex;gap:1.1cqw}.pdots i{width:1.3cqw;height:1.3cqw;border-radius:50%;background:#bbb}.pdots i.on{background:var(--terra)}
+.pcap{padding:0 3.5cqw;font-size:3.3cqw;line-height:1.4}.pcap b{font-weight:700}
+.pnote{display:block;padding:2.4cqw 3.5cqw 4cqw;font-size:2.7cqw;color:#888}
+.preel{position:absolute;inset:0;background:#000;overflow:hidden}.preel>.pa{z-index:0}
+.pshade{position:absolute;inset:0;background:linear-gradient(180deg,#0006 0,transparent 20%,transparent 52%,#000b 100%);z-index:2}
+.pback{position:absolute;left:2cqw;top:2cqw;z-index:5;color:#fff;width:9cqw;height:9cqw;display:grid;place-items:center}.pback .pi{width:6cqw;height:6cqw}
+.prl{position:absolute;left:12cqw;top:4.2cqw;z-index:5;font-size:4.6cqw;color:#fff}
+.pside{position:absolute;right:3cqw;bottom:20cqw;z-index:5;display:flex;flex-direction:column;gap:4.4cqw;color:#fff}.pside .pi{width:6.6cqw;height:6.6cqw}
+.pcc{position:absolute;left:4cqw;right:16cqw;bottom:7cqw;z-index:5;color:#fff;font-size:3.2cqw;display:flex;flex-direction:column;gap:1.4cqw}.pcc b{font-size:3.4cqw}.pcc small{font-size:2.9cqw;opacity:.8;letter-spacing:0;text-transform:none;color:#fff;line-height:1.35}
+.pcc p{font:400 6.4cqw/1.12 var(--serif);text-shadow:0 .4cqw 3cqw #000a;margin:.6cqw 0}.pcc p.in{animation:pfr .5s var(--ease)}@keyframes pfr{from{opacity:0;translate:0 3cqw}}
+.pprog{position:absolute;left:4cqw;right:4cqw;top:10cqw;z-index:5;display:flex;gap:1cqw}.pprog i{flex:1;height:.7cqw;border-radius:1cqw;background:#fff5}.pprog i.on{background:#fff}
+.pstep{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--deep)}
+.pstep button{width:34px;height:34px;border-radius:50%;border:1px solid #1c613c55;font-size:20px;line-height:1;background:#fffdf8}.pstep button:hover{background:#fff}
+.pstep span{text-align:center;flex:1;font-weight:600;letter-spacing:.04em}
+.pdet{background:var(--ivory);border:1px solid #1c613c22;border-radius:16px;padding:14px;font-size:13.5px;line-height:1.5;color:var(--ink)}
+.pdet h3{font:400 19px/1.2 var(--serif);letter-spacing:0;text-transform:none;color:var(--deep);margin-bottom:8px}
+.pdet h4{font:600 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin:12px 0 4px}
+.pdet ul{padding-left:18px}.pdet .pleg2{white-space:pre-wrap;background:#f1ebdc;border-radius:10px;padding:10px}
+.pchips{display:flex;flex-wrap:wrap;gap:6px}.pchips span{background:#e7f0e9;border-radius:99px;padding:3px 10px;font-size:11px;color:var(--deep)}
+.pcp{display:flex;align-items:center;gap:10px;margin-top:8px}.pcp button{padding:8px 14px;border-radius:99px;background:var(--deep);color:var(--cream);font-weight:600;font-size:12px}.pcp button:hover{background:var(--green)}.pcp span{font-size:12px;color:var(--green)}
+.pempty{color:#5a6b60}
+/* artes */
+.pa{position:absolute;inset:0;overflow:hidden;container-type:inline-size;color:var(--cream);font-family:var(--sans);line-height:1.1;text-align:left;background:var(--deep);letter-spacing:0;text-transform:none}
+.pa.pr9{inset:auto;left:0;right:0;top:50%;translate:0 -50%;aspect-ratio:9/16}
+.pa .pk{position:absolute;left:8cqw;top:9cqw;font:500 3.2cqw var(--sans);letter-spacing:.2em;text-transform:uppercase;z-index:3;display:flex;gap:2cqw;align-items:center;max-width:80cqw}.pa .pk::before{content:'';width:8cqw;height:.7cqw;background:var(--terra);flex:none}
+.pa .pt{position:absolute;left:8cqw;right:8cqw;font:400 10cqw/1.04 var(--display);z-index:3;letter-spacing:-.01em}
+.pa .ph,.pa .go{position:absolute;left:8cqw;bottom:7.4cqw;font:500 2.9cqw var(--sans);letter-spacing:.1em;opacity:.75;z-index:3}
+.pa .pm{position:absolute;right:7cqw;bottom:7cqw;width:11cqw;height:auto;z-index:4}
+.pa .pbig{position:absolute;left:50%;top:30%;translate:-50% -50%;width:34cqw;height:auto}
+.pa .pfin{position:absolute;left:8cqw;right:8cqw;bottom:22cqw;font:400 8.4cqw/1.05 var(--display)}
+.pa.v-verde{background:linear-gradient(155deg,#1C613C,#217A4A)}
+.pa.v-terra{background:#B87851}
+.pa.v-creme{background:#F7F3E9;color:var(--ink)}.pa.v-creme .mk{--line:var(--deep)}.pa.v-creme .pt{color:var(--deep)}
+.pa .pfm{position:absolute;border:.5cqw solid #f7f3e955;border-radius:9cqw;z-index:1}.v-creme .pfm{border-color:#1c613c33}
+.pa .pf0{width:60cqw;height:78cqw;right:-14cqw;bottom:-10cqw}.pa .pf1{width:70cqw;height:70cqw;right:-20cqw;top:30%}.pa .pf2{width:50cqw;height:90cqw;left:40%;bottom:-24cqw}
+.pa.v-foto .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.pa.v-foto::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0d2d1d77 0,transparent 32%,#0d2d1dee 100%);z-index:2}
+.pa.v-retrato .tile{position:absolute;background:var(--terra);border-radius:9cqw;width:56cqw;height:72cqw;right:8cqw;bottom:-6cqw;z-index:1}
+.pa.v-retrato .frame{position:absolute;border:.5cqw solid var(--cream);border-radius:9cqw;width:52cqw;height:62cqw;right:3cqw;bottom:10cqw;z-index:2}
+.pa.v-retrato .man{position:absolute;right:-6cqw;bottom:0;width:88cqw;height:90cqw;object-fit:contain;object-position:bottom;z-index:2}
+.pa.v-retrato::after{content:'';position:absolute;inset:60% 0 0;background:linear-gradient(transparent,#0d2d1dcc);z-index:2}.pa.v-retrato .ph,.pa.v-retrato .go,.pa.v-retrato .pm{z-index:4}
+.pa .pn{position:absolute;left:8cqw;top:20cqw;font:400 30cqw/1 var(--display);color:var(--terra);z-index:2}
+.pa .pp{position:absolute;left:8cqw;right:10cqw;top:54cqw;font:400 8.6cqw/1.12 var(--serif);z-index:3}
+.pa .ptg{position:absolute;left:8cqw;bottom:16cqw;font:600 2.6cqw var(--sans);letter-spacing:.14em;text-transform:uppercase;border:.4cqw solid currentColor;border-radius:4cqw;padding:.9cqw 2.2cqw;opacity:.8;font-style:normal;z-index:3}
+.pa .plst{position:absolute;left:8cqw;right:8cqw;top:52cqw;display:grid;gap:3.2cqw;list-style:none;counter-reset:l;z-index:3;font:500 4.4cqw/1.25 var(--sans)}
+.pa .plst li{counter-increment:l;padding-left:9cqw;position:relative}.pa .plst li::before{content:counter(l);position:absolute;left:0;top:-.4cqw;width:6.4cqw;height:6.4cqw;border-radius:50%;background:var(--terra);color:var(--cream);font:600 3.4cqw/6.4cqw var(--sans);text-align:center}
+.pa .plst .ptg{position:static;margin-left:2cqw;font-size:2.3cqw;padding:.5cqw 1.6cqw;vertical-align:middle}
+.pa .pie{position:absolute;left:8cqw;bottom:20cqw;width:40cqw;height:40cqw;border-radius:50%;background:conic-gradient(#299058 0 50%,#B87851 0 75%,#E7B23E 0);z-index:2;box-shadow:inset 0 0 0 1.4cqw #f7f3e9}
+.pa .pleg{position:absolute;left:54cqw;right:6cqw;bottom:22cqw;list-style:none;display:grid;gap:3cqw;font:500 3.5cqw/1.2 var(--sans);color:var(--ink);z-index:2}
+.pa .pleg li{padding-left:5.6cqw;position:relative}.pa .pleg li::before{content:'';position:absolute;left:0;top:.2cqw;width:3.4cqw;height:3.4cqw;border-radius:50%;background:#299058}.pa .pleg .l1::before{background:#B87851}.pa .pleg .l2::before{background:#E7B23E}
+@media (min-width:1101px){
+ #plan .pgrid{grid-template-columns:340px 360px 1fr}
+ #plan .pcol-ph{display:contents}
+ #plan .pphw{background:#efe8d8;border-right:1px solid #1c613c1f;overflow:auto;padding:16px 20px;min-height:0;overscroll-behavior:contain}
+ #plan .pdet{overflow:auto;margin:16px 0 16px 16px;min-height:0;overscroll-behavior:contain;align-self:stretch}
+ #plan .pcol-cal{grid-column:3}
+}
+@media (max-width:900px){
+ #plan .pseg{display:flex;gap:6px;padding:8px 16px;background:var(--cream);flex:none}
+ #plan .pseg button{flex:1;padding:9px;border-radius:99px;border:1px solid #1c613c44;font-weight:600;font-size:12px;color:var(--deep)}#plan .pseg button[aria-pressed=true]{background:var(--deep);color:var(--cream)}
+ #plan .pgrid{display:block;overflow:hidden}
+ #plan .pgrid>.pcol{height:100%}
+ #plan .pgrid[data-pane=cal]>.pcol-ph,#plan .pgrid[data-pane=ph]>.pcol-cal{display:none}
+ .pph{--w:min(300px,70vw)}
+}
+@media (max-width:560px){#planbtn{padding:8px 12px;font-size:11px}#plan{padding:0}#plan .pbox{border-radius:0;height:100%}#plan .pweeks{grid-template-columns:1fr}#plan header,#plan footer{padding-inline:16px}#plan .ptabs{padding-inline:16px}#plan .pcol{padding:12px 14px}}
+@media (prefers-reduced-motion:reduce){#plan,#plan .pbox{transition:none}.pcc p.in{animation:none}}
+/* reel em tela cheia: libera o topo e a base para a interface */
+.preel .pa .pk{top:16cqw}.preel .pa .pt{top:25cqw!important}.preel .pa .pm,.preel .pa .ph,.preel .pa .go{display:none}
+.preel .pa.v-retrato .man{bottom:36cqw;height:76cqw}.preel .pa.v-retrato .tile{bottom:28cqw;height:62cqw}.preel .pa.v-retrato .frame{bottom:42cqw;height:54cqw}
+.preel .pa.v-foto .pt{bottom:auto!important}
+
+</style>
 </head>
 <body>
 <noscript><p style="padding:2rem">Este portfólio precisa de JavaScript ativado.</p></noscript>
@@ -1426,6 +1566,205 @@ function fromHash(){const h=location.hash.slice(1);if(!h)return;
  const p=h.match(/^post-(\d+)$/);const i=B.deck.indexOf(p||h==='perfil'||h.startsWith('reel-')?'instagram':h);
  if(i<0)return;setTimeout(()=>{go(i);if(p&&B.posts[p[1]-1])B.ig.openPost(+p[1]);else if(h.startsWith('reel-'))B.ig.show('reels')},100)}
 fromHash();addEventListener('hashchange',fromHash);
+})();
+
+</script>
+<script>
+/* Detalhes dos 36 posts: [gancho, pontos, legenda, visual]. Roteiros gerais, a revisar com fontes e dados do cliente antes de publicar. */
+B.planDetail=[
+/* Mês 1 */
+[['Oi, eu sou o Bourbon, e aqui comida não é motivo de terror.',['Quem sou e minha formação (confirmar dados com ele)','Por que criei este perfil','O que vem por aqui: mitos, rotina e receitas'],'Nutrição que cabe na sua rotina, sem terror e sem dieta maluca. Se é isso que você procura, segue por aqui. Conta nos comentários: qual mito de comida mais te cansa?','Falando para a câmera, fundo verde da marca, frase do gancho em letras grandes na tela.'],
+['Nutrição sem terror: 5 princípios',['Ciência antes de opinião','Cada pessoa é única','Prática que cabe na vida real','Respeito ao bolso','Conversa sem culpa'],'Estes são os 5 princípios que guiam tudo o que eu publico aqui. Salva para lembrar quando aparecer promessa milagrosa.','Um princípio por slide, título serifado, detalhe em terracota.'],
+['O que eu não vou prometer aqui',['Promessa de resultado em poucos dias','Alimento vilão ou milagroso','Dieta pronta igual para todos','E o que ofereço no lugar: informação clara e honesta'],'Prometer pouco e cumprir é melhor do que prometer tudo e frustrar. Aqui você vai encontrar informação clara, prática e sem terror.','Texto tipográfico em fundo creme, lista curta com marcadores terracota.']],
+[['Dieta pronta falha por um motivo simples: ninguém te perguntou como é o seu dia.',['Por que a escuta vem antes do plano','Rotina, gosto e orçamento mudam tudo','Plano igual para todos costuma durar pouco'],'Um bom plano começa com uma boa conversa. Qual parte da sua rotina nenhuma dieta nunca levou em conta?','Falando para a câmera, com 3 palavras-chave aparecendo na tela: rotina, gosto, bolso.'],
+['Dieta que não cabe na rotina: 4 sinais',['Exige horários que você não tem','Pede comida que você não gosta ou não acha','Faz você se sentir culpado ao sair do plano','Promete resultado rápido'],'Se você se reconheceu em algum, o problema provavelmente não é você, é o plano. Marca alguém que precisa ler isso.','Slides com checklist, um sinal por slide, ícones simples.'],
+['Na panela: receita rápida de dia de semana',['Ingredientes simples e baratos (a definir)','Preparo em poucos passos','Dica de adaptação para o que tiver em casa'],'Receita de dia de semana: pouca louça e pouco tempo. Salva para o próximo dia corrido. Quais ingredientes você trocaria?','Foto ou vídeo curto do prato pronto, lista de ingredientes em cartão creme.']],
+[['Carboidrato à noite engorda? Calma, vou te explicar.',['A ideia vem de que o corpo "para" à noite','O que pesa é o total do dia e o contexto, não o horário','Como montar o jantar sem medo (revisar fontes antes de gravar)'],'Não é o relógio que engorda ninguém. Conta pra mim: que mito de horário você já ouviu?','Falando para a câmera, com selo "mito ou fato?" na tela.'],
+['Como ler a lista de ingredientes em 3 passos',['Os ingredientes aparecem do mais para o menos usado','Quanto menor a lista, em geral, mais simples o produto','Procure o que você reconhece como comida'],'Lista de ingredientes não precisa dar medo, só atenção. Salva e usa no próximo mercado.','Imagem de um rótulo fictício com setas e numeração nos passos.'],
+['Bastidores: rotina de estudo e trabalho',['Como organizo o dia','O que estou estudando agora','Um aprendizado da semana'],'Um pouco dos bastidores de quem está construindo este perfil. O que você gostaria de me ver estudando?','Fotos reais da rotina (mesa, livros, café), legenda curta sobre cada uma.']],
+[['O segredo não é perfeição, é voltar para o plano.',['Constância é repetir o básico, não acertar tudo','O que fazer depois de um dia fora do plano','Pequenas metas semanais'],'Comeu fora do plano? Segue o próximo prato. Qual é a sua maior barreira para manter o ritmo?','Falando para a câmera, frase final em destaque: "Constância vence perfeição".'],
+['Mito 2: existe alimento proibido?',['Alimento isolado raramente decide o resultado','Frequência e quantidade contam','Exceções fazem parte de um plano realista'],'Comida não é crime. Depende do contexto, da frequência e do objetivo de cada pessoa. Qual alimento você já se sentiu culpado por comer?','Capa com a pergunta, slides de mito, fato e dica prática.'],
+['Na panela: receita 2',['Receita simples com ingredientes acessíveis (a definir)','Passo a passo curto','Variação para diferentes gostos'],'Mais uma da série Na panela. Faz e me marca para eu ver como ficou. Qual receita você quer ver na próxima?','Vídeo curto de preparo ou foto do prato, lista de ingredientes em cartão.']],
+/* Mês 2 */
+[['Viu a manchete que diz que X vai te matar? Vamos olhar com calma.',['A manchete e o que ela afirma','O que a evidência realmente mostra (escolher caso real e revisar fontes)','Como identificar um título de pânico'],'Sem terror 1: nem tudo que assusta é verdade. Me manda uma manchete para o próximo episódio.','Tela dividida: manchete de um lado, evidência do outro, com selo "Sem terror".'],
+['Rotina real: uma semana de marmitas',['Planejamento simples de domingo','Quantidades e combinações (a definir com ele)','Como guardar e variar'],'Rotina real é a que cabe na semana de quem trabalha e treina. Salva o modelo e adapta para você.','Tabela da semana com cores da marca e fotos das marmitas.'],
+['Na panela: receita 3',['Ingredientes acessíveis (a definir)','Preparo prático','Dica de armazenamento'],'Nova receita da série. Qual é a sua favorita até agora?','Foto do prato pronto com cartão de ingredientes.']],
+[['Fui à feira com R$ 50: olha o que deu para levar.',['Lista do que foi comprado e preços reais do dia','Como escolher frutas e verduras da estação','Ideias de refeições com o que comprou'],'Comer bem cabe no bolso quando se sabe onde olhar. Qual é o seu truque para economizar na feira?','Vídeo na feira, com valores aparecendo na tela.'],
+['Rótulo sem susto 1: "zero açúcar"',['O que a expressão significa na prática','O que olhar além dela','Quando faz sentido ou não'],'"Zero açúcar" não quer dizer "zero problema" nem "perigo". Entenda e escolha com calma.','Rótulo fictício ampliado, com setas explicativas.'],
+['Mito 3 em infográfico',['Mito escolhido (a definir)','O que a evidência mostra','Dica prática'],'Mais um mito explicado em uma imagem. Salva para consultar depois.','Infográfico em uma imagem com ícones e cores da marca.']],
+[['Sem terror 2: mais uma manchete na balança.',['Manchete recente (a escolher)','O que dizem os estudos (revisar fontes)','O que isso muda no seu prato'],'Sem terror 2: informação clara antes de medo. Continua mandando suas manchetes.','Mesmo modelo do episódio 1, com novo tema.'],
+['Diabetes: 4 mitos comuns',['Mitos comuns sobre açúcar e alimentação (a escolher)','O que a ciência diz (revisar fontes)','Quando procurar acompanhamento'],'Conteúdo geral e informativo. Para o seu caso, procure acompanhamento individual.','Quatro slides de mito x fato, tom sério e acolhedor.'],
+['Na panela: receita 4',['Ingredientes acessíveis (a definir)','Preparo simples','Variações'],'Receita 4 na panela. Conta como ficou na sua casa.','Foto do prato e cartão de ingredientes.']],
+[['No mercado, 3 trocas que não pesam no bolso.',['Troca 1 (a definir)','Troca 2 (a definir)','Troca 3 (a definir)'],'Pequenas trocas, grande rotina. Qual troca você faria hoje?','Vídeo no corredor do mercado, produtos em destaque.'],
+['Constância: como recomeçar depois de uma semana ruim',['Sem culpa: todo mundo tem semana ruim','O primeiro passo é o próximo prato','Meta pequena para a semana seguinte'],'Recomeçar também é constância. Salva para o próximo recomeço.','Slides com tom acolhedor, uma ideia por slide.'],
+['Infográfico: montando o prato',['Metade do prato com vegetais (revisar proporções)','Fonte de proteína','Carboidrato e gordura boa'],'Um modelo simples para montar o prato no dia a dia. Adapte à sua rotina e ao seu objetivo.','Prato ilustrado dividido em partes, cores da marca.']],
+/* Mês 3 */
+[['Sem terror 3: o caso do mês.',['Caso escolhido entre as manchetes enviadas','Análise com evidência (revisar fontes)','Dica final'],'Terceiro episódio do Sem terror. Continua mandando casos.','Mesmo modelo dos episódios anteriores.'],
+['Autoimagem e comida: sem culpa',['Comida não define seu valor','Pequenos sinais de uma relação difícil com a comida','Procure ajuda profissional quando precisar'],'Texto acolhedor, sem diagnóstico. Se isso fala com você, vale conversar com um profissional.','Slides suaves, tom acolhedor, sem foto de corpo.'],
+['Na panela: receita 5',['Ingredientes acessíveis (a definir)','Preparo prático','Variações'],'Quinta receita da série. Qual você já testou?','Foto do prato e cartão de ingredientes.']],
+[['Vocês perguntaram, eu respondi.',['Selecionar 3 perguntas das caixinhas','Responder de forma geral e prática','Convidar novas perguntas'],'As melhores perguntas viram conteúdo. Pode mandar a próxima.','Falando para a câmera, perguntas aparecendo na tela.'],
+['Suplementos: o que a ciência diz',['Quando suplemento ajuda e quando é desperdício (revisar fontes)','Importância da avaliação individual','Cuidado com promessas'],'Informação geral. Suplemento é decisão individual, que deve ser avaliada por profissional.','Slides sóbrios, sem marcas de produtos.'],
+['Bastidores: um dia de estudo',['O que estudei','Um aprendizado da semana','O que quero levar para o conteúdo'],'Bastidores de quem estuda para explicar melhor.','Fotos reais de estudo e anotações.']],
+[['Conversei com um colega sobre comida de verdade.',['Convidado (a definir)','Três perguntas curtas','Dica final de cada um'],'Conversa com [nome]. Vale seguir também. Qual pergunta você faria?','Duas pessoas na tela, cenário simples e boa luz.'],
+['Rotina de treino e alimentação',['Alimentação perto do treino (revisar fontes)','Hidratação','Descanso e constância'],'Informação geral para quem treina. O plano ideal depende de cada pessoa.','Slides com ícones de treino e prato.'],
+['Na panela: receita 6',['Ingredientes acessíveis (a definir)','Preparo simples','Variações'],'Última receita do trimestre. Qual foi a sua favorita?','Foto do prato e cartão de ingredientes.']],
+[['Três meses depois: o que aprendi e o que vem.',['Resumo do que foi publicado','O que mais funcionou (usar os dados reais do perfil)','O que vem na próxima fase'],'Obrigado por acompanhar. O próximo capítulo vem aí.','Falando para a câmera, com trechos dos melhores posts.'],
+['Os mitos mais desmontados, em resumo',['Os 5 mitos mais comentados','Resposta curta para cada','Convite para sugerir novos'],'Resumo para salvar e mandar para quem acredita em tudo o que lê.','Slides de mito x fato, resumo em uma linha.'],
+['Próxima fase do perfil',['O que muda a partir daqui','Só mencionar consulta se o CRN já tiver saído','Convite para seguir e participar'],'Esta é a nova fase do perfil. Fica por aqui.','Texto tipográfico em fundo verde da marca.']]
+];
+
+</script>
+<script>
+/* Cronograma de 3 meses: botão fixo + painel com calendário, artes de cada post, legendas e prévia no Instagram.
+   Tudo é sugestão conceitual: textos a aprovar, fotos ilustrativas a substituir pelas reais. */
+(()=>{
+const {$,$$,esc}=B;
+const D=B.planDetail;
+const M=[
+{n:'Mês 1',t:'Fundação',d:'Apresentar quem é, o que o perfil defende e os primeiros mitos.',w:[
+['Quem sou e o que este perfil vai fazer','Nutrição sem terror: 5 princípios','O que eu não vou prometer aqui'],
+['Escuta antes do plano: por que dieta pronta falha','Dieta que não cabe na rotina: 4 sinais','Na panela: receita rápida de dia de semana'],
+['Mito 1: carboidrato à noite engorda?','Como ler a lista de ingredientes em 3 passos','Bastidores: rotina de estudo e trabalho'],
+['Constância vence perfeição','Mito 2: existe alimento proibido?','Na panela: receita 2']]},
+{n:'Mês 2',t:'Séries',d:'Lançar e repetir os quadros: Sem terror, Rotina real, Na panela, Rótulo sem susto.',w:[
+['Sem terror 1: a manchete de pânico da semana','Rotina real: uma semana de marmitas','Na panela: receita 3'],
+['Visita à feira: o que levar com R$ 50','Rótulo sem susto 1: “zero açúcar”','Mito 3 em infográfico'],
+['Sem terror 2','Diabetes: 4 mitos comuns','Na panela: receita 4'],
+['Visita ao mercado: 3 trocas simples','Constância: como recomeçar depois de uma semana ruim','Infográfico: montando o prato']]},
+{n:'Mês 3',t:'Conversa',d:'Mais interação, colaborações e preparação da fase seguinte.',w:[
+['Sem terror 3','Autoimagem e comida: sem culpa','Na panela: receita 5'],
+['Respondendo as perguntas dos stories','Suplementos: o que a ciência diz','Bastidores: um dia de estudo'],
+['Conversa com outro nutricionista ou com um restaurante','Rotina de treino e alimentação','Na panela: receita 6'],
+['Balanço dos 3 meses e o que vem','Os mitos mais desmontados, em resumo','Próxima fase do perfil']]}];
+const DAYS=['Terça','Quinta','Sábado'],KINDS=['reel','carrossel','feed'],KL=['Reel','Carrossel','Feed'];
+const internal=/^(Selecionar|Convidado|Caso escolhido|Só mencionar|Resumo do que|Manchete recente|Manchete e )/i;
+const clean=t=>t.replace(/\s*\([^)]*\)/g,'').trim();
+const todo=t=>/\((a definir|a escolher)/i.test(t);
+const posts=[];
+M.forEach((m,mi)=>m.w.forEach((w,k)=>w.forEach((title,j)=>{const d=D[mi*4+k][j];posts.push({id:posts.length,m:mi,wk:mi*4+k+1,j,kind:KINDS[j],day:DAYS[j],title,g:d[0],all:d[1],pts:d[1].filter(x=>!internal.test(x)),leg:d[2],vis:d[3]})})));
+const cap1=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function split(t){const mm=/^Sem terror (\d)$/.exec(t);if(mm)return['Episódio '+mm[1],'Sem terror'];const i=t.indexOf(':');return i>0?[t.slice(0,i).trim(),cap1(t.slice(i+1).trim())]:['Bourbon Nutrição',cap1(t)]}
+function look(p){const t=p.title;
+ if(p.kind==='reel'){
+  if(/^Na panela/.test(t))return{c:'foto',img:['bowltable','plate','bowl'][p.id%3]};
+  if(/^Visita à feira/.test(t))return{c:'foto',img:'branch'};
+  if(/^Visita ao mercado/.test(t))return{c:'foto',img:'plate'};
+  return{c:'retrato',img:p.id%2?'cut_casual':'cut_jaleco'}}
+ if(p.kind==='carrossel')return{c:['verde','creme','terra'][p.wk%3]};
+ if(/^Na panela/.test(t))return{c:'foto',img:['bowl','bowltable','plate','smoothie'][p.wk%4]};
+ if(/^Infográfico/.test(t))return{c:'prato'};
+ if(/^Mito 3/.test(t))return{c:'lista',bg:'verde'};
+ if(/^Bastidores/.test(t))return{c:'retrato',img:'cut_casual'};
+ if(/^Próxima fase/.test(t))return{c:'tipo'};
+ return{c:'lista',bg:'creme'}}
+const fs=(s,a,b,c)=>s.length<=a?'11.5':s.length<=b?'9':s.length<=c?'7.6':'6.4';
+const tag=t=>todo(t)?'<i class="ptg">a definir</i>':'';
+const HANDLE='@bourbonnutricao';
+function art(p,s=0,full=false){
+ const L=look(p),[kick,big]=split(p.title),r=p.kind==='reel'&&!full?' pr9':'';
+ const n=p.kind==='carrossel'?p.pts.length+2:1;
+ if(p.kind==='carrossel'&&s>0){
+  if(s===n-1)return `<div class="pa v-terra"><span class="pk">${esc(kick)}</span>${B.mark('pbig')}<p class="pfin">Salva para consultar depois</p><span class="ph">${HANDLE}</span></div>`;
+  const t=p.pts[s-1],c=clean(t),bg=(s%2?(L.c==='creme'?'verde':'creme'):(L.c==='creme'?'creme':'verde'));
+  return `<div class="pa v-${bg}"><span class="pk">${esc(kick)}</span><b class="pn">${String(s).padStart(2,'0')}</b><p class="pp" style="font-size:${fs(c,28,52,80)}cqw">${esc(c)}</p>${tag(t)}<span class="ph">${s}/${n-1}</span></div>`}
+ const deco=`<div class="pfm pf${p.id%3}"></div>`;
+ const go=p.kind==='carrossel'?'<span class="go">deslize →</span>':`<span class="ph">${HANDLE}</span>`;
+ const T=(top)=>`<h4 class="pt" style="${top};font-size:${fs(big,22,40,60)}cqw">${esc(big)}</h4>`;
+ if(L.c==='foto')return `<div class="pa v-foto${r}"><img class="bg" src="${B.assets[L.img]}" alt="" draggable="false"><span class="pk">${esc(kick)}</span>${T('bottom:20cqw')}${go}${B.mark('pm')}</div>`;
+ if(L.c==='retrato')return `<div class="pa v-retrato${r}"><div class="tile"></div><div class="frame"></div><img class="man" src="${B.assets[L.img]}" alt="" draggable="false"><span class="pk">${esc(kick)}</span>${T('top:20cqw;right:34cqw')}${go}${B.mark('pm')}</div>`;
+ if(L.c==='prato'){const q=p.pts.map(clean);return `<div class="pa v-creme${r}"><span class="pk">${esc(kick)}</span>${T('top:20cqw')}<div class="pie" role="img" aria-label="Prato ilustrativo: metade vegetais, um quarto proteína, um quarto carboidrato e gordura boa"></div><ul class="pleg">${q.map((x,i)=>`<li class="l${i}">${esc(x)}</li>`).join('')}</ul><span class="ph">modelo ilustrativo</span>${B.mark('pm')}</div>`}
+ if(L.c==='lista'){const bg=L.bg;return `<div class="pa v-${bg}${r}"><span class="pk">${esc(kick)}</span>${T('top:20cqw')}<ol class="plst">${p.pts.map(x=>`<li>${esc(clean(x))}${tag(x)}</li>`).join('')}</ol>${go}${B.mark('pm')}</div>`}
+ if(L.c==='tipo')return `<div class="pa v-verde${r}">${deco}<span class="pk">${esc(kick)}</span>${T('top:32cqw')}<span class="ph">${HANDLE}</span>${B.mark('pm')}</div>`;
+ return `<div class="pa v-${L.c}${r}">${deco}<span class="pk">${esc(kick)}</span>${T('top:30cqw')}${go}${B.mark('pm')}</div>`}
+const slidesOf=p=>p.kind==='carrossel'?p.pts.length+2:1;
+const ic={heart:'M12 21s-7.5-4.6-9.6-9.2C1 8.6 3 5 6.5 5c2 0 3.5 1 5.5 3 2-2 3.5-3 5.5-3 3.5 0 5.5 3.6 4.1 6.8C19.5 16.4 12 21 12 21z',chat:'M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-5.4A8 8 0 1 1 21 12z',send:'M22 3 2 10l7 3 3 7 10-17zM9 13 22 3',save:'M6 3h12v18l-6-4-6 4z',back:'M15 5l-7 7 7 7',grid:'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',reel:'M4 6h16v12H4zM4 10h16M9 6l3 4M14 6l3 4M10.5 12.8v3l3-1.5z',home:'M4 11l8-7 8 7v9h-5v-6H9v6H4z',search:'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4',plus:'M4 4h16v16H4zM12 8v8M8 12h8',user:'M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c1-5 4-7 8-7s7 2 8 7',car:'M8 8h11v11H8zM5 16V5h11',dots:'M5 12h.01M12 12h.01M19 12h.01',next:'M9 5l7 7-7 7'};
+const I=(k,cls='')=>`<svg class="pi ${cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="${ic[k]}"/></svg>`;
+const cur={m:0,sel:-1,slide:0,tick:null,pane:'cal'};
+const btn=B.el(`<button id="planbtn" type="button" aria-haspopup="dialog"><i aria-hidden="true"></i>Cronograma · 3 meses</button>`);
+const dlg=B.el(`<div id="plan" role="dialog" aria-modal="true" aria-labelledby="plantitle" hidden>
+<div class="pbox"><header><div><small class="pkick">Sugestão conceitual</small><h2 id="plantitle">Cronograma de posts · 3 meses</h2></div><button type="button" class="px" data-x aria-label="Fechar cronograma">✕</button></header>
+<div class="ptabs" role="tablist" aria-label="Meses">${M.map((m,i)=>`<button role="tab" type="button" id="pt${i}" aria-selected="${i==0}" tabindex="${i?-1:0}"><b>${m.n}</b><span>${m.t}</span></button>`).join('')}</div>
+<div class="pseg" role="group" aria-label="Exibir"><button type="button" data-pane="cal" aria-pressed="true">Calendário</button><button type="button" data-pane="ph" aria-pressed="false">Celular</button></div>
+<div class="pgrid" data-pane="cal">
+ <div class="pcol pcol-ph"><div class="pphw"><div class="pph" role="group" aria-label="Prévia do Instagram"><div class="pframe"><div class="pscreen"><div class="pstat"><b>9:41</b><i class="pisl"></i><span aria-hidden="true">●●● ▮</span></div><div class="pview" id="pview"></div><div class="pnav" aria-hidden="true">${I('home')}${I('search')}${I('plus')}${I('reel')}${I('user','on')}</div><div class="pges" aria-hidden="true"></div></div></div></div>
+ <div class="pstep"><button type="button" data-step="-1" aria-label="Post anterior">‹</button><span id="pstepl">Escolha um post</span><button type="button" data-step="1" aria-label="Próximo post">›</button></div></div>
+ <div class="pdet" id="pdet" aria-live="polite"></div></div>
+ <div class="pcol pcol-cal"><p class="pd" id="pdesc"></p><div class="pweeks" id="pweeks"></div></div>
+</div>
+<footer>3 publicações por semana, mais stories leves (caixinha, enquete, bastidor). Textos são ideias para aprovar; artes e fotos são modelos conceituais (incluindo os retratos gerados por IA) a trocar pelas reais. Sem números, sem oferta de consulta até o CRN sair.</footer></div></div>`);
+document.body.append(btn,dlg);
+const phone=$('.pscreen',dlg),view=$('#pview',dlg);
+const tileHTML=p=>`<button type="button" class="ptile" data-post="${p.id}" aria-label="Abrir: ${esc(p.title)}"><span class="ptw">${art(p)}</span>${I(p.kind==='reel'?'reel':p.kind==='carrossel'?'car':'dots','pb')}</button>`;
+function stopTick(){clearInterval(cur.tick);cur.tick=null}
+function profile(){
+ stopTick();phone.classList.remove('dark');
+ const list=posts.filter(p=>p.m===cur.m);
+ view.innerHTML=`<div class="pscroll"><div class="pbar"><b>bourbonnutricao</b>${I('plus')}</div>
+ <div class="phead"><div class="pav">${B.mark()}</div><div class="pst"><b>36</b><span>posts planejados</span></div><div class="pst"><b>—</b><span>seguidores</span></div><div class="pst"><b>—</b><span>seguindo</span></div></div>
+ <div class="pbio"><b>Bourbon Nutrição</b><small>Prévia do planejamento</small>Nutrição que cabe na sua rotina.<br>Ciência sem terror, sem dieta maluca.</div>
+ <div class="pbts" aria-hidden="true"><span class="on">Seguir</span><span>Mensagem</span></div>
+ <div class="phl" aria-hidden="true">${['Sobre','Mitos','Receitas','Rotina','Mercado'].map(x=>`<span><i>${B.mark()}</i>${x}</span>`).join('')}</div>
+ <div class="ptabsi" aria-hidden="true">${I('grid','on')}${I('reel')}</div>
+ <div class="pgr">${list.map(tileHTML).join('')}</div></div>`;
+ cur.sel=-1;stepLabel()}
+function postView(p){
+ stopTick();cur.slide=0;const n=slidesOf(p);
+ if(p.kind==='reel'){phone.classList.add('dark');
+  const fr=[p.g,...p.pts.map(clean)].slice(0,5);
+  view.innerHTML=`<div class="preel">${art(p,0,true)}<div class="pshade"></div><button type="button" class="pback" data-back aria-label="Voltar ao perfil">${I('back')}</button><b class="prl">Reels</b>
+  <div class="pside" aria-hidden="true"><span>${I('heart')}</span><span>${I('chat')}</span><span>${I('send')}</span></div>
+  <div class="pcc"><b>${HANDLE}</b><p id="pfr" aria-hidden="true">${esc(fr[0])}</p><small>${esc(p.leg.length>80?p.leg.slice(0,78)+'…':p.leg)}</small></div><div class="pprog" aria-hidden="true">${fr.map((_,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div></div>`;
+  if(!B.reduced.matches&&fr.length>1){let i=0;cur.tick=setInterval(()=>{i=(i+1)%fr.length;const e=$('#pfr',view);if(!e)return;e.classList.remove('in');void e.offsetWidth;e.textContent=fr[i];e.classList.add('in');$$('.pprog i',view).forEach((x,k)=>x.classList.toggle('on',k===i))},2600)}
+ }else{phone.classList.remove('dark');
+  view.innerHTML=`<div class="pbar pb2"><button type="button" data-back aria-label="Voltar ao perfil">${I('back')}</button><b>Publicações</b></div>
+  <div class="pscroll"><div class="puser"><span class="pav sm">${B.mark()}</span><div><b>bourbonnutricao</b><small>Semana ${p.wk} · ${p.day}</small></div></div>
+  <div class="pmedia"><div class="ptrack" tabindex="0" aria-label="${n>1?'Slides do carrossel':'Imagem do post'}">${Array.from({length:n},(_,s)=>`<div class="pslide" role="group" aria-label="${s+1} de ${n}">${art(p,s)}</div>`).join('')}</div>${n>1?`<span class="pcnt">1/${n}</span><button type="button" class="parr prev" data-sl="-1" aria-label="Slide anterior" hidden>${I('back')}</button><button type="button" class="parr next" data-sl="1" aria-label="Próximo slide">${I('next')}</button>`:''}</div>
+  <div class="pact" aria-hidden="true">${I('heart')}${I('chat')}${I('send')}<span class="pdots">${n>1?Array.from({length:n},(_,i)=>`<i${i?'':' class="on"'}></i>`).join(''):''}</span>${I('save')}</div>
+  <div class="pcap"><b>bourbonnutricao</b> ${esc(p.leg)}</div><small class="pnote">Prévia do planejamento · sem números reais</small></div>`}
+ stepLabel()}
+function stepLabel(){const p=posts[cur.sel];$('#pstepl',dlg).textContent=p?`Semana ${p.wk} · ${p.day} · ${KL[p.j]}`:'Escolha um post'}
+function detail(p){
+ if(!p){$('#pdet',dlg).innerHTML=`<p class="pempty">Toque em um post do calendário (ou na grade do perfil) para ver a arte, o roteiro e a legenda.</p>`;return}
+ $('#pdet',dlg).innerHTML=`<h3>${esc(p.title)}</h3><div class="pchips"><span>Semana ${p.wk}</span><span>${p.day}</span><span>${KL[p.j]}${p.kind==='carrossel'?` · ${slidesOf(p)} slides`:''}</span></div>
+ <h4>${p.kind==='reel'?'Gancho (primeira fala)':'Texto da capa'}</h4><p>${esc(p.g)}</p>
+ <h4>Roteiro</h4><ul>${p.all.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <h4>Imagem</h4><p>${esc(p.vis)}</p>
+ <h4>Legenda</h4><p class="pleg2" id="pleg">${esc(p.leg)}</p><div class="pcp"><button type="button" data-cp>Copiar legenda</button><span id="pcpm" role="status"></span></div>`}
+function select(id,focus){const p=posts[id];if(!p)return;cur.sel=id;if(p.m!==cur.m){cur.m=p.m;syncMonth()}postView(p);detail(p);marks();if(focus)setPane('ph')}
+function marks(){$$('.pc',dlg).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.post===cur.sel))}
+function weeks(){const m=M[cur.m];$('#pdesc',dlg).textContent=m.d;
+ $('#pweeks',dlg).innerHTML=m.w.map((w,k)=>`<article><h3>Semana ${cur.m*4+k+1}</h3>${w.map((x,j)=>{const id=(cur.m*4+k)*3+j;return `<button type="button" class="pc c${j}" data-post="${id}" aria-pressed="${id===cur.sel}"><span>${DAYS[j]} · ${KL[j]}</span><b>${esc(x)}</b></button>`}).join('')}</article>`).join('')}
+function syncMonth(){$$('[role=tab]',dlg).forEach((t,k)=>{t.setAttribute('aria-selected',k===cur.m);t.tabIndex=k===cur.m?0:-1});weeks();$('.pcol-cal',dlg).scrollTop=0}
+function setPane(x){cur.pane=x;$('.pgrid',dlg).dataset.pane=x;$$('.pseg button',dlg).forEach(b=>b.setAttribute('aria-pressed',b.dataset.pane===x))}
+function month(i){cur.m=i;syncMonth();if(cur.sel<0||posts[cur.sel].m!==i){profile();detail(null);marks()}}
+function slideTo(d){const tr=$('.ptrack',view);if(!tr)return;tr.scrollBy({left:d*tr.clientWidth,behavior:B.reduced.matches?'auto':'smooth'})}
+function onScroll(){const tr=$('.ptrack',view);if(!tr)return;const n=tr.children.length,i=Math.round(tr.scrollLeft/tr.clientWidth);cur.slide=i;$('.pcnt',view).textContent=`${i+1}/${n}`;$$('.pdots i',view).forEach((x,k)=>x.classList.toggle('on',k===i));const pv=$('.parr.prev',view),nx=$('.parr.next',view);if(pv)pv.hidden=i===0;if(nx)nx.hidden=i===n-1}
+view.addEventListener('scroll',onScroll,true);
+let back=null;
+function open(){back=document.activeElement;dlg.hidden=false;document.body.classList.add('plan-open');deck.inert=true;$('#hud').inert=true;btn.inert=true;if(cur.sel<0)profile();requestAnimationFrame(()=>{dlg.classList.add('on');$('[data-x]',dlg).focus({preventScroll:true})})}
+function close(){if(dlg.hidden)return;stopTick();dlg.classList.remove('on');document.body.classList.remove('plan-open');deck.inert=false;$('#hud').inert=false;btn.inert=false;setTimeout(()=>{dlg.hidden=true},B.reduced.matches?0:260);back&&back.focus&&back.focus({preventScroll:true})}
+btn.addEventListener('click',open);
+dlg.addEventListener('click',async e=>{
+ if(e.target===dlg||e.target.closest('[data-x]')){close();return}
+ const t=e.target.closest('[role=tab]');if(t){month(+t.id.slice(2));return}
+ const ps=e.target.closest('.pseg button');if(ps){setPane(ps.dataset.pane);return}
+ const pc=e.target.closest('[data-post]');if(pc){select(+pc.dataset.post,true);return}
+ if(e.target.closest('[data-back]')){profile();detail(null);marks();return}
+ const sl=e.target.closest('[data-sl]');if(sl){slideTo(+sl.dataset.sl);return}
+ const st=e.target.closest('[data-step]');if(st){select(cur.sel<0?(cur.m*12):Math.max(0,Math.min(posts.length-1,cur.sel+(+st.dataset.step))));return}
+ if(e.target.closest('[data-cp]')){const p=posts[cur.sel],m=$('#pcpm',dlg);try{await navigator.clipboard.writeText(p.leg);m.textContent='Legenda copiada'}catch(_){const ta=document.createElement('textarea');ta.value=p.leg;ta.style.cssText='position:fixed;opacity:0';document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}ta.remove();m.textContent=ok?'Legenda copiada':'Selecione e copie a legenda acima'}setTimeout(()=>{m.textContent=''},2500)}
+});
+document.addEventListener('keydown',e=>{
+ if(dlg.hidden)return;
+ e.stopPropagation();
+ if(e.key==='Escape'){e.preventDefault();close();return}
+ const tabs=$$('[role=tab]',dlg),i=tabs.indexOf(document.activeElement);
+ if(i>=0&&(e.key==='ArrowRight'||e.key==='ArrowLeft'||e.key==='Home'||e.key==='End')){e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?2:(i+(e.key==='ArrowRight'?1:-1)+3)%3;month(n);tabs[n].focus();return}
+ if(document.activeElement&&document.activeElement.classList.contains('ptrack')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();slideTo(e.key==='ArrowRight'?1:-1);return}
+ if(e.key==='Tab'){const f=$$('button,[tabindex="0"]',dlg).filter(x=>!x.disabled&&!x.hidden&&x.tabIndex>=0&&x.getClientRects().length),a=f[0],z=f[f.length-1];if(!dlg.contains(document.activeElement)){e.preventDefault();a.focus()}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+},true);
+weeks();detail(null);
+B.plan={open,close,posts,art};
 })();
 
 </script>
