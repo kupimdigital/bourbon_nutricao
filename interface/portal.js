@@ -19,6 +19,25 @@
 
   if (file && pageLink.getAttribute('href') === '../') pageLink.href = '../index.html';
 
+  const entrance = [
+    {translate:'32px 0', scale:'.93', opacity:0, offset:0, easing:'ease-out'},
+    {translate:'-7px 0', scale:'1.04', opacity:1, offset:.56, easing:'ease-in-out'},
+    {translate:'3px 0', scale:'.99', opacity:1, offset:.76, easing:'ease-in-out'},
+    {translate:'-1px 0', scale:'1.005', opacity:1, offset:.90, easing:'ease-out'},
+    {translate:'0 0', scale:'1', opacity:1, offset:1}
+  ];
+  const railAnimations = new WeakMap();
+
+  function animateRail() {
+    if (motion.matches || root.classList.contains('bourbon-admin')) return;
+    actions.forEach((action, index) => {
+      railAnimations.get(action)?.cancel();
+      railAnimations.set(action, action.animate(entrance, {
+        duration:480, delay:64 + index * 76, fill:'backwards'
+      }));
+    });
+  }
+
   const collapse = () => actions.forEach(action => action.removeAttribute('data-active'));
   const resetButton = () => {
     collapse();
@@ -63,7 +82,9 @@
       return true;
     };
     window.addEventListener('message', event => {
-      if (event.source === window.parent && trusted(event) && event.data?.bourbonPortal === 'reset') resetButton();
+      if (event.source !== window.parent || !trusted(event)) return;
+      if (event.data?.bourbonPortal === 'reset') resetButton();
+      if (event.data?.bourbonPortal === 'enter') animateRail();
     });
     const ready = () => send('ready', {title:document.title});
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready, {once:true});
@@ -185,6 +206,8 @@
       if (addHistory) historyFor(destination, 'pushState');
       resetButton();
       await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      if (openFrame) frame.contentWindow?.postMessage({bourbonPortal:'enter'}, origin);
+      else animateRail();
       await cover(wipe,'reveal');
     } catch (_) {
       location.assign(addresses[destination]);
@@ -225,5 +248,11 @@
     }
     changePage(destination, null, false);
   });
-  window.addEventListener('pageshow', resetButton);
+  animateRail();
+  window.addEventListener('pageshow', event => {
+    resetButton();
+    if (!event.persisted) return;
+    if (active === other) frame?.contentWindow?.postMessage({bourbonPortal:'enter'}, origin);
+    else animateRail();
+  });
 })();
