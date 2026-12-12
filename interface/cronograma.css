@@ -22,15 +22,21 @@
 .bourbon-next-visual .bourbon-art { width:min(280px,28vw); }
 .bourbon-next-layout.bourbon-next-empty { grid-template-columns:1fr; }
 #dialog.bourbon-post-dialog {
-  width:min(1060px,calc(100% - 32px)); max-width:none; max-height:calc(100dvh - 26px);
+  --bourbon-dialog-height:min(740px,calc(100dvh - 26px));
+  box-sizing:border-box; width:min(480px,calc(100% - 32px));
+  height:var(--bourbon-dialog-height); max-width:none; max-height:none;
   padding:0; overflow:auto; border:1px solid #e3e6dd; border-radius:19px;
   color:#12301f; background:#fffdf8; box-shadow:0 18px 70px #10281c55;
 }
-#dialog.bourbon-post-dialog[open] { animation:portal-dialog-enter .24s ease both; }
+#dialog.bourbon-post-dialog[open] { display:flex; flex-direction:column; animation:portal-dialog-enter .24s ease both; }
+@media (min-width:861px) {
+  #dialog.bourbon-post-dialog:has(.bourbon-modal-layout[data-mode="both"]) { width:min(940px,calc(100% - 32px)); }
+  #dialog.bourbon-post-dialog:has(.bourbon-modal-layout[data-mode="details"]) { width:min(760px,calc(100% - 32px)); }
+}
 #dialog.bourbon-post-dialog.is-leaving { animation:portal-dialog-enter .16s ease reverse both; }
 #dialog.bourbon-post-dialog::backdrop { background:#122a20ac; }
 .bourbon-modal-top {
-  position:sticky; top:0; z-index:2; display:flex; align-items:center; gap:10px; justify-content:space-between;
+  position:sticky; top:0; z-index:2; flex:none; display:flex; align-items:center; gap:10px; justify-content:space-between;
   padding:12px 18px; border-bottom:1px solid #dbe3d8; background:#fffdf8;
 }
 .bourbon-modal-top .eyebrow { color:#326345; margin:0; }
@@ -42,7 +48,7 @@
 .bourbon-modal-top .bourbon-show-details:hover { background:#123c7c; }
 .bourbon-modal-top .bourbon-show-details[aria-pressed="true"] { background:#123c7c; }
 .bourbon-modal-top .bourbon-modal-close { width:40px; padding:8px; font-size:16px; color:#254d36; border-radius:8px; }
-.bourbon-modal-layout { display:grid; grid-template-columns:minmax(0,1fr); min-width:0; }
+.bourbon-modal-layout { display:grid; grid-template-columns:minmax(0,1fr); min-width:0; flex:1 0 auto; }
 .bourbon-modal-layout[data-mode="both"] { grid-template-columns:minmax(245px,.8fr) minmax(148px,.38fr) minmax(0,1.55fr); }
 .bourbon-modal-layout[data-mode="details"] { grid-template-columns:minmax(150px,.34fr) minmax(0,1.65fr); }
 .bourbon-post-preview { padding:clamp(15px,2.8vw,26px); background:#eef1e8; display:grid; grid-template-columns:minmax(0,436px); justify-content:center; align-content:start; }
@@ -93,7 +99,7 @@
   .bourbon-next-layout { grid-template-columns:minmax(0,1fr); }
   .bourbon-next-visual { display:none; }
   .bourbon-next-copy { padding-inline-end:47px; }
-  #dialog.bourbon-post-dialog { width:calc(100% - 16px); max-height:calc(100dvh - 16px); }
+  #dialog.bourbon-post-dialog { --bourbon-dialog-height:calc(100dvh - 16px); width:calc(100% - 16px); }
   .bourbon-modal-top { padding:9px 10px; }
   .bourbon-modal-top .bourbon-show-details { padding-inline:9px; }
 }
@@ -114,7 +120,7 @@
   .bourbon-modal-layout[data-mode="both"] .bourbon-post-preview,
   .bourbon-modal-layout[data-mode="both"] .bourbon-pane-switch,
   .bourbon-modal-layout[data-mode="details"] .bourbon-pane-switch {
-    position:sticky; top:70px; align-self:start; max-height:calc(100dvh - 104px); overflow:auto;
+    position:sticky; top:70px; align-self:start; max-height:calc(var(--bourbon-dialog-height) - 72px); overflow:auto;
   }
 }
 
@@ -166,4 +172,3 @@
   .bourbon-modal-filters { animation:none; }
   .bourbon-item-arrow,.bourbon-modal-top .bourbon-filter-button { transition:none; }
 }
-#dialog.bourbon-post-dialog:has(.bourbon-modal-filters:not([hidden])) { min-height:min(280px, 88dvh); }
