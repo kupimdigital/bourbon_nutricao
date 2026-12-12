@@ -1,0 +1,169 @@
+/* Initial post and the two stages of the existing editorial dialog. */
+.bourbon-next {
+  margin:18px auto 26px; border:1px solid #d8e2d4; border-radius:21px; overflow:hidden;
+  background:#fffdf8; box-shadow:0 10px 32px #173b2110;
+  animation:portal-enter .3s ease both;
+}
+.bourbon-next[hidden] { display:none; }
+.bourbon-next-layout { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr); }
+.bourbon-next-copy {
+  padding:clamp(24px,6vw,66px); align-self:center; min-width:0;
+}
+.bourbon-next-copy .eyebrow { color:#306144; }
+.bourbon-next-copy h1 { margin:.23em 0 .36em; font-size:clamp(2rem,5.2vw,4rem); line-height:1.02; overflow-wrap:anywhere; }
+.bourbon-next-copy p { margin:.7rem 0 1.15rem; color:#3f5d4a; }
+.bourbon-next-copy button,.bourbon-show-details,.bourbon-pane-switch button,.bourbon-mock-controls button,.bourbon-modal-top .bourbon-modal-close {
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.bourbon-next-copy button:active,.bourbon-show-details:active,.bourbon-pane-switch button:active,.bourbon-mock-controls button:active,.bourbon-modal-close:active { transform:scale(.97); }
+.bourbon-next-copy .bourbon-next-meta { font-weight:600; }
+.bourbon-next-copy .bourbon-next-source { font-size:.83rem; margin:10px 0 0; }
+.bourbon-next-visual { display:grid; place-content:center; padding:24px; background:#e6ede0; min-width:0; }
+.bourbon-next-visual .bourbon-art { width:min(280px,28vw); }
+.bourbon-next-layout.bourbon-next-empty { grid-template-columns:1fr; }
+#dialog.bourbon-post-dialog {
+  width:min(1060px,calc(100% - 32px)); max-width:none; max-height:calc(100dvh - 26px);
+  padding:0; overflow:auto; border:1px solid #e3e6dd; border-radius:19px;
+  color:#12301f; background:#fffdf8; box-shadow:0 18px 70px #10281c55;
+}
+#dialog.bourbon-post-dialog[open] { animation:portal-dialog-enter .24s ease both; }
+#dialog.bourbon-post-dialog.is-leaving { animation:portal-dialog-enter .16s ease reverse both; }
+#dialog.bourbon-post-dialog::backdrop { background:#122a20ac; }
+.bourbon-modal-top {
+  position:sticky; top:0; z-index:2; display:flex; align-items:center; gap:10px; justify-content:space-between;
+  padding:12px 18px; border-bottom:1px solid #dbe3d8; background:#fffdf8;
+}
+.bourbon-modal-top .eyebrow { color:#326345; margin:0; }
+.bourbon-modal-actions { display:flex; align-items:center; gap:8px; }
+.bourbon-modal-top .bourbon-show-details {
+  color:#fff; background:var(--portal-blue); border:1px solid #103d80; border-radius:9px;
+  padding:10px 15px; min-height:42px; font-weight:700;
+}
+.bourbon-modal-top .bourbon-show-details:hover { background:#123c7c; }
+.bourbon-modal-top .bourbon-show-details[aria-pressed="true"] { background:#123c7c; }
+.bourbon-modal-top .bourbon-modal-close { width:40px; padding:8px; font-size:16px; color:#254d36; border-radius:8px; }
+.bourbon-modal-layout { display:grid; grid-template-columns:minmax(0,1fr); min-width:0; }
+.bourbon-modal-layout[data-mode="both"] { grid-template-columns:minmax(245px,.8fr) minmax(148px,.38fr) minmax(0,1.55fr); }
+.bourbon-modal-layout[data-mode="details"] { grid-template-columns:minmax(150px,.34fr) minmax(0,1.65fr); }
+.bourbon-post-preview { padding:clamp(15px,2.8vw,26px); background:#eef1e8; display:grid; grid-template-columns:minmax(0,436px); justify-content:center; align-content:start; }
+.bourbon-pane-switch {
+  display:flex; flex-direction:column; justify-content:flex-start; gap:7px; padding:18px 10px;
+  border-inline:1px solid #e3e9df; background:#f8faf5;
+}
+.bourbon-pane-switch button { font-size:.88rem; min-height:40px; white-space:normal; text-align:start; }
+.bourbon-post-details { min-width:0; overflow-wrap:anywhere; padding:clamp(17px,3vw,32px); }
+.bourbon-modal-layout > :is(.bourbon-post-preview,.bourbon-post-details,.bourbon-pane-switch):not([hidden]) { animation:portal-enter .24s ease both; }
+.bourbon-ig { width:min(100%, var(--bourbon-post-width,360px)); min-width:0; background:#fff; border:1px solid #e0e6dc; border-radius:17px; overflow:hidden; box-shadow:0 9px 26px #17362215; }
+.bourbon-ig-header { display:flex; align-items:center; gap:10px; padding:10px 12px; min-height:52px; background:#fff; color:#12301f; border:0; position:static; }
+.bourbon-ig-header strong { display:block; font-size:.88rem; }
+.bourbon-ig-header span:not(.bourbon-ig-avatar) { display:block; font-size:.75rem; color:#365745; }
+.bourbon-ig-avatar { display:grid; place-items:center; width:33px; height:33px; border-radius:50%; border:1px solid #a96345; color:#16482d; background:#f2e6d9; font:19px Georgia,serif; }
+.bourbon-art {
+  display:flex; flex-direction:column; justify-content:space-between; position:relative; overflow:hidden;
+  box-sizing:border-box; isolation:isolate; aspect-ratio:var(--bourbon-art-ratio,4 / 5); width:100%; block-size:auto; min-block-size:0; padding:8% 8% 7%;
+  color:#f9f2e4; background:#164730; min-width:0;
+}
+.bourbon-art[data-tone="soft"] { color:#153f2c; background:#e0eadb; }
+.bourbon-art[data-tone="warm"] { color:#153f2c; background:#f0e1d1; }
+.bourbon-art::before,.bourbon-art::after {
+  content:""; position:absolute; border:1px solid currentColor; border-radius:50%; opacity:.21; z-index:-1;
+}
+.bourbon-art::before { width:74%; aspect-ratio:1; inset:-22% -17% auto auto; }
+.bourbon-art::after { width:94%; aspect-ratio:1; inset:auto auto -40% -23%; }
+.bourbon-art span { letter-spacing:.1em; text-transform:uppercase; font-size:.67rem; font-weight:650; }
+.bourbon-art strong {
+  align-self:start; font:clamp(1.35rem,3.9vw,2.4rem)/1.12 BDisplay,Georgia,serif;
+  overflow-wrap:anywhere; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:6; overflow:hidden;
+}
+.bourbon-art small {
+  font-size:.77rem; font-weight:550; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:4; overflow:hidden;
+}
+.bourbon-mock-controls { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; padding:8px 12px 0; }
+.bourbon-mock-controls button { color:#204a34; border:1px solid #d8e4d7; border-radius:7px; padding:5px 8px; }
+.bourbon-mock-controls .bourbon-play { min-width:108px; }
+.bourbon-mock-controls button:disabled { opacity:.42; }
+.bourbon-mock-caption { margin:0; padding:10px 12px 13px; font-size:.83rem; line-height:1.43; overflow-wrap:anywhere; }
+.bourbon-mock-caption strong { color:#163f2b; }
+@media (max-width:860px) {
+  .bourbon-modal-layout[data-mode="both"],.bourbon-modal-layout[data-mode="details"] { grid-template-columns:minmax(0,1fr); }
+  .bourbon-modal-layout[data-mode="both"] .bourbon-post-preview { display:none; }
+  .bourbon-pane-switch { flex-direction:row; flex-wrap:wrap; border-inline:0; border-bottom:1px solid #e3e9df; padding:8px 15px; }
+}
+@media (max-width:600px) {
+  .bourbon-next-layout { grid-template-columns:minmax(0,1fr); }
+  .bourbon-next-visual { display:none; }
+  .bourbon-next-copy { padding-inline-end:47px; }
+  #dialog.bourbon-post-dialog { width:calc(100% - 16px); max-height:calc(100dvh - 16px); }
+  .bourbon-modal-top { padding:9px 10px; }
+  .bourbon-modal-top .bourbon-show-details { padding-inline:9px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .bourbon-next,#dialog.bourbon-post-dialog[open],#dialog.bourbon-post-dialog.is-leaving,.bourbon-modal-layout > :not([hidden]) { animation:none; }
+  .bourbon-next-copy button,.bourbon-show-details,.bourbon-pane-switch button,.bourbon-mock-controls button,.bourbon-modal-close { transition:none; }
+}
+
+#dialog.bourbon-post-dialog [hidden] { display:none !important; }
+
+@media (prefers-reduced-motion:no-preference) {
+  .studio11page:not(.v11inactive) { animation:portal-enter .23s ease both; }
+  #studioNav11 button,.studio11page button { transition:background .16s, color .16s, border-color .16s, transform .16s; }
+  #studioNav11 button:active,.studio11page button:active { transform:translateY(1px); }
+}
+
+@media (min-width:861px) {
+  .bourbon-modal-layout[data-mode="both"] .bourbon-post-preview,
+  .bourbon-modal-layout[data-mode="both"] .bourbon-pane-switch,
+  .bourbon-modal-layout[data-mode="details"] .bourbon-pane-switch {
+    position:sticky; top:70px; align-self:start; max-height:calc(100dvh - 104px); overflow:auto;
+  }
+}
+
+.bourbon-preview-shell {
+  --bourbon-arrow-space:72px;
+  width:min(100%, calc(var(--bourbon-post-width,360px) + var(--bourbon-arrow-space)));
+  margin-inline:auto; display:grid; grid-template-columns:30px minmax(0,1fr) 30px;
+  align-items:center; justify-items:center; gap:6px; container-type:inline-size;
+}
+.bourbon-preview-shell .bourbon-art { touch-action:pan-y; user-select:none; cursor:grab; }
+.bourbon-preview-shell .bourbon-art:active { cursor:grabbing; }
+.bourbon-preview-shell .bourbon-ig { container-type:inline-size; }
+.bourbon-preview-shell .bourbon-art strong { font-size:clamp(1.1rem,10cqi,2.3rem); }
+.bourbon-preview-shell .bourbon-art small { font-size:clamp(.64rem,4cqi,.77rem); }
+.bourbon-item-arrow {
+  align-self:start;
+  margin-top:calc(33px + (100cqi - var(--bourbon-arrow-space)) * var(--bourbon-art-half));
+  width:30px; height:40px; padding:0; border-radius:8px; border:1px solid #bbcebd;
+  color:#174a33; background:#fffdf8; font:700 26px/1 system-ui,sans-serif;
+  transition:background .18s,color .18s,transform .18s;
+}
+.bourbon-item-arrow:hover:not(:disabled) { background:#174a33; color:#fffdf8; }
+.bourbon-item-arrow:active:not(:disabled) { transform:scale(.94); }
+.bourbon-item-arrow:disabled { opacity:.35; cursor:default; }
+#bourbon-modal-position { display:block; margin-top:3px; color:#486252; font-size:.75rem; }
+.bourbon-filter-dock { position:absolute; inset-inline-end:6px; top:calc(100% + 10px); z-index:3; }
+.bourbon-modal-top .bourbon-filter-button {
+  display:grid; place-items:center; margin-left:auto; width:39px; height:39px; padding:0;
+  background:#174a33; border:1px solid #e8cfad; border-radius:9px 3px 3px 9px; color:#e8cfad;
+  box-shadow:0 5px 15px #17362228; transition:background .18s,transform .18s;
+}
+.bourbon-modal-top .bourbon-filter-button:hover,.bourbon-modal-top .bourbon-filter-button[aria-expanded="true"] { background:#256344; }
+.bourbon-modal-top .bourbon-filter-button:active { transform:translateX(-2px); }
+.bourbon-filter-button svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; }
+.bourbon-modal-filters {
+  position:absolute; top:calc(100% + 6px); inset-inline-end:0; min-width:min(230px,80vw);
+  display:grid; gap:10px; padding:14px; border:1px solid #dbe3d8; border-radius:12px;
+  background:#fffdf8; box-shadow:0 9px 28px #182d2540; animation:portal-enter .19s ease both;
+}
+.bourbon-modal-filters label { display:grid; gap:5px; font-weight:600; font-size:.85rem; }
+.bourbon-modal-filters select { width:100%; min-height:36px; }
+#bourbon-filter-empty { margin:0; padding:28px 53px 28px 22px; }
+.bourbon-post-details { padding-inline-end:max(47px,clamp(17px,3vw,32px)); }
+@media(max-width:415px) {
+  .bourbon-preview-shell { --bourbon-arrow-space:58px; grid-template-columns:25px minmax(0,1fr) 25px; gap:4px; }
+  .bourbon-item-arrow { width:25px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .bourbon-modal-filters { animation:none; }
+  .bourbon-item-arrow,.bourbon-modal-top .bourbon-filter-button { transition:none; }
+}
+#dialog.bourbon-post-dialog:has(.bourbon-modal-filters:not([hidden])) { min-height:min(280px, 88dvh); }

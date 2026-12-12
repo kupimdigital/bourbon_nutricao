@@ -1,0 +1,229 @@
+(() => {
+  const rail = document.querySelector('.portal-float');
+  if (!rail) return;
+
+  const actions = [...rail.querySelectorAll('.portal-action')];
+  const pageLink = rail.querySelector('[data-portal-page]');
+  if (!pageLink) return;
+
+  const root = document.documentElement;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const touch = matchMedia('(hover: none), (pointer: coarse)');
+  const file = location.protocol === 'file:';
+  const origin = file ? '*' : location.origin;
+  const params = new URLSearchParams(location.search);
+  const inFrame = window.parent !== window && params.has('bourbon-frame');
+  const other = pageLink.dataset.portalPage;
+  const home = other === 'cronograma' ? 'portfolio' : 'cronograma';
+  let pointer = '';
+
+  if (file && pageLink.getAttribute('href') === '../') pageLink.href = '../index.html';
+
+  const collapse = () => actions.forEach(action => action.removeAttribute('data-active'));
+  const resetButton = () => {
+    collapse();
+    pageLink.classList.remove('portal-drag-source');
+  };
+  const send = (type, extra = {}) => window.parent.postMessage({bourbonPortal:type, ...extra}, origin);
+  const trusted = event => file ? event.origin === 'null' : event.origin === location.origin;
+  let navigate;
+  let warm;
+
+  rail.addEventListener('pointerdown', event => { pointer = event.pointerType; });
+  rail.addEventListener('click', event => {
+    const action = event.target.closest('.portal-action');
+    if (!action || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (event.detail && (pointer === 'touch' || touch.matches) && !action.hasAttribute('data-active')) {
+      event.preventDefault();
+      collapse();
+      action.setAttribute('data-active', '');
+      if (action === pageLink && !motion.matches) warm?.();
+      return;
+    }
+    if (action !== pageLink || (motion.matches && !inFrame)) {
+      collapse();
+      return;
+    }
+    event.preventDefault();
+    const bounds = action.getBoundingClientRect();
+    const icon = action.querySelector('path')?.getAttribute('d');
+    const position = {right:bounds.right, top:bounds.top, width:bounds.width, height:bounds.height, icon};
+    if (!navigate(other, position)) return;
+    pageLink.classList.add('portal-drag-source');
+  });
+  pageLink.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse' && !motion.matches) warm?.();
+  });
+  document.addEventListener('pointerdown', event => { if (!rail.contains(event.target)) collapse(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') collapse(); });
+
+  if (inFrame) {
+    navigate = (destination, position) => {
+      send('navigate', {destination, position});
+      return true;
+    };
+    window.addEventListener('message', event => {
+      if (event.source === window.parent && trusted(event) && event.data?.bourbonPortal === 'reset') resetButton();
+    });
+    const ready = () => send('ready', {title:document.title});
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready, {once:true});
+    else ready();
+    return;
+  }
+
+  const addresses = {[home]:location.href, [other]:pageLink.href};
+  const labels = {portfolio:'Portfólio', cronograma:'Cronograma'};
+  const titles = {[home]:document.title, [other]:labels[other] + ' · Bourbon Nutrição'};
+  let active = home;
+  let frame;
+  let frameReady;
+  let markFrameReady;
+  let moving = false;
+  let queued;
+  const historyKey = 'bourbonPage';
+
+  function historyFor(destination, method) {
+    const state = {...history.state, [historyKey]:destination};
+    try {
+      history[method](state, '', addresses[destination]);
+    } catch (_) {
+      // A file URL may restrict history updates to its original path.
+      history[method](state, '');
+    }
+  }
+  historyFor(home, 'replaceState');
+
+  function warmFrame() {
+    if (frame) return;
+    const url = new URL(addresses[other]);
+    url.searchParams.set('bourbon-frame', '1');
+    frame = document.createElement('iframe');
+    frame.className = 'portal-page-frame';
+    frame.title = labels[other];
+    frame.inert = true;
+    frame.src = url.href;
+    frameReady = new Promise(resolve => { markFrameReady = resolve; });
+    document.body.append(frame);
+  }
+  warm = warmFrame;
+
+  function visibleFrame(on) {
+    if (frame) {
+      frame.classList.toggle('is-visible', on);
+      frame.inert = !on;
+      frame.contentWindow?.postMessage({bourbonPortal:'reset'}, origin);
+    }
+    root.classList.toggle('portal-frame-active', on);
+    if (!root.classList.contains('bourbon-admin')) document.title = titles[on ? other : home];
+  }
+
+  function makeWipe(destination, position) {
+    const wipe = document.createElement('div');
+    wipe.className = 'portal-wipe';
+    wipe.setAttribute('aria-hidden', 'true');
+    if (position) {
+      const width = Math.min(200, Math.max(40, Number(position.width) || 46));
+      const height = Math.min(55, Math.max(36, Number(position.height) || 46));
+      const right = Math.min(innerWidth, Math.max(0, Number(position.right) || innerWidth));
+      const top = Math.min(innerHeight - height, Math.max(0, Number(position.top) || 0));
+      wipe.style.setProperty('--portal-edge', (innerWidth - right) + 'px');
+      wipe.style.setProperty('--portal-handle-top', top + 'px');
+      wipe.style.setProperty('--portal-handle-width', width + 'px');
+      wipe.style.setProperty('--portal-handle-height', height + 'px');
+      const handle = document.createElement('div');
+      handle.className = 'portal-wipe-handle';
+      const label = document.createElement('span');
+      label.textContent = labels[destination];
+      handle.append(label);
+      if (position.icon && /^[MLHVZmlhvz0-9.,\s-]{1,240}$/.test(position.icon)) {
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        const path = document.createElementNS(svg.namespaceURI, 'path');
+        path.setAttribute('d', position.icon);
+        svg.append(path);
+        handle.append(svg);
+      }
+      wipe.append(handle);
+    }
+    document.body.append(wipe);
+    return wipe;
+  }
+
+  function cover(wipe, phase) {
+    return new Promise(resolve => {
+      const finished = () => { clearTimeout(fallback); resolve(); };
+      const fallback = setTimeout(finished, 670);
+      wipe.addEventListener('animationend', finished, {once:true});
+      wipe.dataset.phase = phase;
+    });
+  }
+
+  function readyFrame() {
+    return new Promise((resolve, reject) => {
+      const deadline = setTimeout(() => reject(Error('Portal frame unavailable')), 18000);
+      frameReady.then(() => { clearTimeout(deadline); resolve(); });
+    });
+  }
+
+  async function changePage(destination, position, addHistory) {
+    if (destination !== home && destination !== other) return;
+    if (moving) {
+      if (!addHistory) queued = destination;
+      return;
+    }
+    if (destination === active) return;
+    moving = true;
+    const openFrame = destination === other;
+    if (openFrame) warmFrame();
+    const wipe = makeWipe(destination, position);
+    try {
+      const covered = cover(wipe, 'cover').then(() => { wipe.dataset.phase = 'hold'; });
+      await Promise.all([covered, openFrame ? readyFrame() : undefined]);
+      if (addHistory && active === home) addresses[home] = location.href;
+      active = destination;
+      visibleFrame(openFrame);
+      if (addHistory) historyFor(destination, 'pushState');
+      resetButton();
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      await cover(wipe,'reveal');
+    } catch (_) {
+      location.assign(addresses[destination]);
+    } finally {
+      wipe.remove();
+      moving = false;
+      if (queued) {
+        const next = queued;
+        queued = undefined;
+        if (next !== active) changePage(next, null, false);
+      }
+    }
+  }
+  navigate = (destination, position) => {
+    if (moving || active !== home) return false;
+    changePage(destination, position, true);
+    return true;
+  };
+
+  window.addEventListener('message', event => {
+    if (!frame || event.source !== frame.contentWindow || !trusted(event)) return;
+    const msg = event.data;
+    if (msg?.bourbonPortal === 'ready') {
+      if (typeof msg.title === 'string' && msg.title.length < 160) titles[other] = msg.title;
+      markFrameReady();
+    }
+    if (msg?.bourbonPortal === 'navigate' && active === other && msg.destination === home) {
+      changePage(home, msg.position, true);
+    }
+  });
+
+  window.addEventListener('popstate', event => {
+    const destination = event.state?.[historyKey] || home;
+    if (motion.matches || root.classList.contains('bourbon-admin')) {
+      active = destination;
+      visibleFrame(destination === other);
+      return;
+    }
+    changePage(destination, null, false);
+  });
+  window.addEventListener('pageshow', resetButton);
+})();
