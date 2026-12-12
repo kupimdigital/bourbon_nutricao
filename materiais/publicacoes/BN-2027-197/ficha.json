@@ -1,0 +1,51 @@
+{
+  "id": "BN-P351",
+  "titulo": "Como observar as opções de um restaurante por quilo",
+  "area": "Alimentação prática e compras",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Fora de casa",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; Anvisa; TACO/TBCA",
+  "codigo": "BN-2027-197",
+  "data": "2027-12-10",
+  "hora": "12:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Restaurante por quilo sem fórmula pronta",
+    "legenda": "Observe as opções disponíveis antes de servir, se isso for confortável. Escolha preparações que atendam preferências e necessidades do momento. Não existe uma combinação universal; considere orientações clínicas quando aplicáveis.\n\nQual parte da escolha por quilo costuma gerar dúvida?\n\n#BourbonNutrição #EducaçãoAlimentar #NutriçãoNaVidaReal #MinutoNutricional",
+    "cta": "Qual parte da escolha por quilo costuma gerar dúvida?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #NutriçãoNaVidaReal #MinutoNutricional",
+    "direcao_arte": "Luis em restaurante autorizado, filmar buffet sem clientes identificáveis. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Restaurante por quilo sem fórmula pronta”. Luis em restaurante autorizado, filmar buffet sem clientes identificáveis. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis em restaurante autorizado, filmar buffet sem clientes identificáveis. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Restaurante por quilo sem fórmula pronta | 4–17s: Fala de Luis Felipe em captação real — Observe as opções disponíveis antes de servir, se isso for confortável. | 17–30s: Fala de Luis Felipe em captação real — Escolha preparações que atendam preferências e necessidades do momento. | 30–45s: Fala de Luis Felipe em captação real — Não existe uma combinação universal; considere orientações clínicas quando aplicáveis. | 45–50s: fechamento — Qual parte da escolha por quilo costuma gerar dúvida?. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Restaurante por quilo sem fórmula pronta",
+      "4–17s: Fala de Luis Felipe em captação real — Observe as opções disponíveis antes de servir, se isso for confortável.",
+      "17–30s: Fala de Luis Felipe em captação real — Escolha preparações que atendam preferências e necessidades do momento.",
+      "30–45s: Fala de Luis Felipe em captação real — Não existe uma combinação universal; considere orientações clínicas quando aplicáveis.",
+      "45–50s: fechamento — Qual parte da escolha por quilo costuma gerar dúvida?"
+    ],
+    "story": "Caixa de perguntas: Qual parte da escolha por quilo costuma gerar dúvida? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Restaurante por quilo sem fórmula pronta. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

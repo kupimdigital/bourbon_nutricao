@@ -1,0 +1,49 @@
+{
+  "id": "BN-P397",
+  "titulo": "Arroz, feijão e vegetais: uma fotografia da comida cotidiana",
+  "area": "Receitas e alimentação regional",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Almoço",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Na Cozinha com Bourbon",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; TACO/TBCA; segurança alimentar",
+  "codigo": "BN-2027-098",
+  "data": "2027-06-20",
+  "hora": "18:00",
+  "mes": 6,
+  "trimestre": 2,
+  "tema_mes": "Alimentação regional e vida real",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Arroz e feijão na vida real",
+    "legenda": "Arroz e feijão são uma combinação tradicional brasileira. Acrescentar vegetais e variar acompanhamentos é uma possibilidade culinária, não um prato obrigatório. O cuidado considera preferências, disponibilidade e necessidades individuais.\n\nO que costuma acompanhar o arroz e feijão na sua casa?\n\n#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #NutriçãoNaVidaReal",
+    "cta": "O que costuma acompanhar o arroz e feijão na sua casa?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #NutriçãoNaVidaReal",
+    "direcao_arte": "Foto real de arroz, feijão, couve e abóbora, composição documental. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Arroz e feijão na vida real”. Foto real de arroz, feijão, couve e abóbora, composição documental. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Arroz e feijão na vida real",
+      "Imagem principal: Foto real de arroz, feijão, couve e abóbora, composição documental",
+      "Texto complementar na legenda: Acrescentar vegetais e variar acompanhamentos é uma possibilidade culinária, não um prato obrigatório."
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: O que costuma acompanhar o arroz e feijão na sua casa?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Arroz e feijão na vida real. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

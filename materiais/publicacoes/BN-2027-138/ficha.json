@@ -1,0 +1,63 @@
+{
+  "id": "BN-P024",
+  "titulo": "Como verificamos uma informação antes de publicar",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Qualidade e confiança",
+  "publico": "Todos",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bastidores da Nutrição",
+  "objetivo": "Confiança",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-138",
+  "data": "2027-08-29",
+  "hora": "18:00",
+  "mes": 8,
+  "trimestre": 3,
+  "tema_mes": "Nutrição baseada em ciência",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Como revisar uma informação antes de publicar",
+    "legenda": "Defina a pergunta e procure fontes pertinentes, como diretrizes e revisões. Leia os métodos, resultados e limites, sem depender só do título. Registre a referência e peça revisão técnica antes de divulgar.\n\nSalve para lembrar como checamos uma informação.\n\n#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #CiênciaDaNutrição",
+    "cta": "Salve para lembrar como checamos uma informação.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #CiênciaDaNutrição",
+    "direcao_arte": "Mesa editorial com lupa, checklist e artigo esquemático. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Como revisar uma informação antes de publicar”. Mesa editorial com lupa, checklist e artigo esquemático. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Como revisar uma informação antes de publicar",
+      "Defina a pergunta e procure fontes pertinentes, como diretrizes e revisões.",
+      "Leia os métodos, resultados e limites, sem depender só do título.",
+      "Registre a referência e peça revisão técnica antes de divulgar.",
+      "Salve para lembrar como checamos uma informação."
+    ],
+    "story": "Caixa de perguntas: Salve para lembrar como checamos uma informação. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Cochrane — Handbook for Systematic Reviews of Interventions",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+        "uso": "Métodos, risco de viés e interpretação de evidências; base para educação científica. Aplicação nesta pauta: Como revisar uma informação antes de publicar. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Como revisar uma informação antes de publicar. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Mesa editorial com lupa, checklist e artigo esquemático. Foco específico: Como revisar uma informação antes de publicar Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Mesa editorial com lupa, checklist e artigo esquemático. Foco específico: Defina a pergunta e procure fontes pertinentes, como diretrizes e revisões. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Mesa editorial com lupa, checklist e artigo esquemático. Foco específico: Leia os métodos, resultados e limites, sem depender só do título. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Mesa editorial com lupa, checklist e artigo esquemático. Foco específico: Registre a referência e peça revisão técnica antes de divulgar. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Mesa editorial com lupa, checklist e artigo esquemático. Foco específico: Salve para lembrar como checamos uma informação. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

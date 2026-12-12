@@ -1,0 +1,54 @@
+{
+  "id": "BN-P290",
+  "titulo": "Preparo de leguminosas: possibilidades culinárias",
+  "area": "Saúde intestinal",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Alimentos e tolerância",
+  "publico": "Saúde metabólica",
+  "prioridade": "Reserva",
+  "complexidade": "Intermediário",
+  "formato": "Fotografia",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Ministério da Saúde; revisões em gastroenterologia e nutrição",
+  "codigo": "BN-2027-181",
+  "data": "2027-11-12",
+  "hora": "12:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Leguminosas na cozinha",
+    "legenda": "Feijões, lentilhas e grão-de-bico permitem preparações variadas. Escolha o cozimento adequado ao ingrediente e conserve as sobras corretamente. Experimente variar temperos e acompanhamentos de acordo com a cultura da casa.\n\nQual leguminosa você gostaria de preparar de outro jeito?\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeIntestinal #NutriçãoNaVidaReal #SegurançaAlimentar",
+    "cta": "Qual leguminosa você gostaria de preparar de outro jeito?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeIntestinal #NutriçãoNaVidaReal #SegurançaAlimentar",
+    "direcao_arte": "Foto real de feijão, lentilha e grão-de-bico cozidos em tigelas. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Leguminosas na cozinha”. Foto real de feijão, lentilha e grão-de-bico cozidos em tigelas. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Leguminosas na cozinha",
+      "Imagem principal: Foto real de feijão, lentilha e grão-de-bico cozidos em tigelas",
+      "Texto complementar na legenda: Escolha o cozimento adequado ao ingrediente e conserve as sobras corretamente."
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual leguminosa você gostaria de preparar de outro jeito?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Leguminosas na cozinha. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Anvisa — Cartilha de boas práticas para serviços de alimentação",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/manuais-guias-e-orientacoes/cartilha-boas-praticas-para-servicos-de-alimentacao.pdf/",
+        "uso": "Higiene e conservação; adaptar ao contexto doméstico e conferir instruções específicas. Aplicação nesta pauta: Leguminosas na cozinha. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Conferir higiene, conservação, preparo e alergênicos antes da captação. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "BN-P091",
+  "titulo": "Fome e saciedade: quais sinais podemos observar?",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Fome e saciedade",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-007",
+  "data": "2027-01-11",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Fome e saciedade: escute os sinais",
+    "legenda": "A fome pode aparecer como sensação de estômago vazio, vontade de comer ou mudanças na disposição. A saciedade pode ser percebida como satisfação e conforto após a refeição. Esses sinais variam e nem sempre são fáceis de identificar. Experimente observá-los sem transformar a refeição em uma regra ou obrigação. Se perceber dificuldade persistente, converse com um profissional habilitado.\n\nSalve como lembrete para observar sua próxima refeição.\n\n#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "cta": "Salve como lembrete para observar sua próxima refeição.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas. Estética natural, limpa, contraste legível, espaço negativo para o título “Fome e saciedade: escute os sinais”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Antes: o que estou sentindo?",
+      "Durante: percebo sabor e conforto?",
+      "Depois: estou satisfeito?",
+      "Os sinais mudam de pessoa para pessoa.",
+      "Observar é diferente de controlar.",
+      "Sem nota, sem julgamento."
+    ],
+    "story": "Enquete: você costuma perceber quando está satisfeito? Frequentemente / Nem sempre.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas. Foco visual no conceito: Antes: o que estou sentindo? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas. Foco visual no conceito: Durante: percebo sabor e conforto? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas. Foco visual no conceito: Depois: estou satisfeito? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas. Foco visual no conceito: Os sinais mudam de pessoa para pessoa. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas. Foco visual no conceito: Observar é diferente de controlar. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Ilustração de pessoa à mesa em três momentos, sem escala de peso, com expressões discretas. Foco visual no conceito: Sem nota, sem julgamento. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

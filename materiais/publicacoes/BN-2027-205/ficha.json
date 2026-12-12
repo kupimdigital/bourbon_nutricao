@@ -1,0 +1,56 @@
+{
+  "id": "BN-P172",
+  "titulo": "Por que a evolução pode não seguir uma linha reta",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Continuidade",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-205",
+  "data": "2027-12-24",
+  "hora": "12:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Evolução não é uma linha reta",
+    "legenda": "Rotinas, sintomas e condições de vida podem variar ao longo do acompanhamento. Uma dificuldade não apaga as habilidades desenvolvidas anteriormente. A avaliação deve considerar o conjunto da trajetória e permitir ajustes.\n\nSalve para lembrar quando houver um imprevisto.\n\n#BourbonNutrição #EducaçãoAlimentar #CuidadoNaObesidade #MinutoNutricional",
+    "cta": "Salve para lembrar quando houver um imprevisto.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #CuidadoNaObesidade #MinutoNutricional",
+    "direcao_arte": "Luis mostra linha ondulada sem escala, depois agenda de revisão. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Evolução não é uma linha reta”. Luis mostra linha ondulada sem escala, depois agenda de revisão. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis mostra linha ondulada sem escala, depois agenda de revisão. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Evolução não é uma linha reta | 4–17s: Fala de Luis Felipe em captação real — Rotinas, sintomas e condições de vida podem variar ao longo do acompanhamento. | 17–30s: Fala de Luis Felipe em captação real — Uma dificuldade não apaga as habilidades desenvolvidas anteriormente. | 30–45s: Fala de Luis Felipe em captação real — A avaliação deve considerar o conjunto da trajetória e permitir ajustes. | 45–50s: fechamento — Salve para lembrar quando houver um imprevisto.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Evolução não é uma linha reta",
+      "4–17s: Fala de Luis Felipe em captação real — Rotinas, sintomas e condições de vida podem variar ao longo do acompanhamento.",
+      "17–30s: Fala de Luis Felipe em captação real — Uma dificuldade não apaga as habilidades desenvolvidas anteriormente.",
+      "30–45s: Fala de Luis Felipe em captação real — A avaliação deve considerar o conjunto da trajetória e permitir ajustes.",
+      "45–50s: fechamento — Salve para lembrar quando houver um imprevisto."
+    ],
+    "story": "Caixa de perguntas: Salve para lembrar quando houver um imprevisto. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: Evolução não é uma linha reta. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso. Aplicação nesta pauta: Evolução não é uma linha reta. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

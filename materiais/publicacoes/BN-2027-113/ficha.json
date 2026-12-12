@@ -1,0 +1,63 @@
+{
+  "id": "BN-P229",
+  "titulo": "Mudanças na tolerância alimentar: necessidade de avaliação individual",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Hidratação e desconfortos",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Reserva",
+  "complexidade": "Avançado",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-113",
+  "data": "2027-07-16",
+  "hora": "12:00",
+  "mes": 7,
+  "trimestre": 3,
+  "tema_mes": "Organização alimentar",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Quando a tolerância muda",
+    "legenda": "Um alimento antes bem tolerado pode coincidir com desconforto em outro contexto. Anote sintomas, frequência e circunstâncias, sem tirar conclusões por um episódio isolado. Persistência ou intensidade dos sintomas requer avaliação; evite excluir grupos por conta própria.\n\nLeve registros à avaliação em vez de adivinhar a causa.\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #BourbonExplica",
+    "cta": "Leve registros à avaliação em vez de adivinhar a causa.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #BourbonExplica",
+    "direcao_arte": "Diário simples de sintomas com campos fictícios sem dados médicos. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Quando a tolerância muda”. Diário simples de sintomas com campos fictícios sem dados médicos. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Quando a tolerância muda",
+      "Um alimento antes bem tolerado pode coincidir com desconforto em outro contexto.",
+      "Anote sintomas, frequência e circunstâncias, sem tirar conclusões por um episódio isolado.",
+      "Persistência ou intensidade dos sintomas requer avaliação; evite excluir grupos por conta própria.",
+      "Leve registros à avaliação em vez de adivinhar a causa."
+    ],
+    "story": "Caixa de perguntas: Leve registros à avaliação em vez de adivinhar a causa. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "NIDDK — Your Digestive System & How it Works",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+        "uso": "Fisiologia digestiva; complementar com referência anatômica específica para órgãos e vias. Aplicação nesta pauta: Quando a tolerância muda. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Quando a tolerância muda. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Diário simples de sintomas com campos fictícios sem dados médicos. Foco específico: Quando a tolerância muda Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Diário simples de sintomas com campos fictícios sem dados médicos. Foco específico: Um alimento antes bem tolerado pode coincidir com desconforto em outro contexto. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Diário simples de sintomas com campos fictícios sem dados médicos. Foco específico: Anote sintomas, frequência e circunstâncias, sem tirar conclusões por um episódio isolado. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Diário simples de sintomas com campos fictícios sem dados médicos. Foco específico: Persistência ou intensidade dos sintomas requer avaliação; evite excluir grupos por conta própria. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Diário simples de sintomas com campos fictícios sem dados médicos. Foco específico: Leve registros à avaliação em vez de adivinhar a causa. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

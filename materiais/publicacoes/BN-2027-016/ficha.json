@@ -1,0 +1,50 @@
+{
+  "id": "BN-P062",
+  "titulo": "Como escolher um hábito inicial que cabe na rotina",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Primeiros passos",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-016",
+  "data": "2027-01-27",
+  "hora": "19:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Escolha um hábito inicial",
+    "legenda": "Quer organizar a alimentação, mas não sabe por onde começar? Escolha algo específico e possível: separar a garrafa antes de sair ou planejar uma refeição em um dia corrido. Observe como funciona e ajuste se for necessário. Não tente mudar tudo ao mesmo tempo por obrigação.\n\nEscreva seu pequeno passo em um papel ou nas notas do celular.\n\n#BourbonNutrição #HábitosAlimentares #EducaçãoAlimentar",
+    "cta": "Escreva seu pequeno passo em um papel ou nas notas do celular.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe com agenda e garrafa; close em checklist sem metas numéricas de peso.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe com agenda e garrafa; close em checklist sem metas numéricas de peso. Estética natural, limpa, contraste legível, espaço negativo para o título “Escolha um hábito inicial”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe com agenda e garrafa; close em checklist sem metas numéricas de peso. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Não sabe por onde começar? | 5–16s: Escolha uma dificuldade concreta. | 16–28s: Pense em uma ação pequena que cabe no seu dia. | 28–40s: Observe, ajuste e retome quando precisar.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Não sabe por onde começar?",
+      "5–16s: Escolha uma dificuldade concreta.",
+      "16–28s: Pense em uma ação pequena que cabe no seu dia.",
+      "28–40s: Observe, ajuste e retome quando precisar."
+    ],
+    "story": "Caixa: qual pequeno passo cabe no seu dia?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

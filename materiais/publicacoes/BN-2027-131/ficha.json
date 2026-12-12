@@ -1,0 +1,56 @@
+{
+  "id": "BN-P042",
+  "titulo": "Por que o plano pode mudar durante o acompanhamento",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Retornos",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-131",
+  "data": "2027-08-16",
+  "hora": "12:00",
+  "mes": 8,
+  "trimestre": 3,
+  "tema_mes": "Nutrição baseada em ciência",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Por que um plano pode mudar?",
+    "legenda": "A rotina, os sintomas e a disponibilidade de alimentos podem mudar entre consultas. Acompanhar dificuldades ajuda a decidir quais ajustes são viáveis. Adaptar uma estratégia não significa que a pessoa falhou.\n\nLeve à consulta o que mudou na sua semana.\n\n#BourbonNutrição #EducaçãoAlimentar #AcompanhamentoNutricional #MinutoNutricional",
+    "cta": "Leve à consulta o que mudou na sua semana.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #AcompanhamentoNutricional #MinutoNutricional",
+    "direcao_arte": "Luis compara duas agendas e caderno de acompanhamento fictício. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Por que um plano pode mudar?”. Luis compara duas agendas e caderno de acompanhamento fictício. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis compara duas agendas e caderno de acompanhamento fictício. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Por que um plano pode mudar? | 4–17s: Fala de Luis Felipe em captação real — A rotina, os sintomas e a disponibilidade de alimentos podem mudar entre consultas. | 17–30s: Fala de Luis Felipe em captação real — Acompanhar dificuldades ajuda a decidir quais ajustes são viáveis. | 30–45s: Fala de Luis Felipe em captação real — Adaptar uma estratégia não significa que a pessoa falhou. | 45–50s: fechamento — Leve à consulta o que mudou na sua semana.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Por que um plano pode mudar?",
+      "4–17s: Fala de Luis Felipe em captação real — A rotina, os sintomas e a disponibilidade de alimentos podem mudar entre consultas.",
+      "17–30s: Fala de Luis Felipe em captação real — Acompanhar dificuldades ajuda a decidir quais ajustes são viáveis.",
+      "30–45s: Fala de Luis Felipe em captação real — Adaptar uma estratégia não significa que a pessoa falhou.",
+      "45–50s: fechamento — Leve à consulta o que mudou na sua semana."
+    ],
+    "story": "Caixa de perguntas: Leve à consulta o que mudou na sua semana. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Por que um plano pode mudar?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: Por que um plano pode mudar?. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

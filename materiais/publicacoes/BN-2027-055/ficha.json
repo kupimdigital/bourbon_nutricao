@@ -1,0 +1,49 @@
+{
+  "id": "BN-P191",
+  "titulo": "Composição de uma refeição variada: exemplo educativo",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Refeições",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Fotografia",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-055",
+  "data": "2027-04-05",
+  "hora": "12:00",
+  "mes": 4,
+  "trimestre": 2,
+  "tema_mes": "Saúde metabólica e prevenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Um prato, várias possibilidades",
+    "legenda": "Arroz, feijão, abóbora e folhas compõem uma combinação cotidiana. A variedade pode incluir diferentes cores, texturas e preparações. A quantidade e a composição precisam respeitar preferências, acesso e necessidades individuais.\n\nQual ingrediente regional você acrescentaria?\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #NutriçãoNaVidaReal",
+    "cta": "Qual ingrediente regional você acrescentaria?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #NutriçãoNaVidaReal",
+    "direcao_arte": "Foto real aérea de prato brasileiro com arroz, feijão, abóbora e couve, luz lateral. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Um prato, várias possibilidades”. Foto real aérea de prato brasileiro com arroz, feijão, abóbora e couve, luz lateral. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Um prato, várias possibilidades",
+      "Imagem principal: Foto real aérea de prato brasileiro com arroz, feijão, abóbora e couve, luz lateral",
+      "Texto complementar na legenda: A variedade pode incluir diferentes cores, texturas e preparações."
+    ],
+    "story": "Caixa de perguntas: Qual ingrediente regional você acrescentaria? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Um prato, várias possibilidades. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

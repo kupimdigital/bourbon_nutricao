@@ -1,0 +1,61 @@
+{
+  "id": "BN-P049",
+  "titulo": "Horários e canal oficial de agendamento",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Modalidades",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Arte estática",
+  "serie": "Institucional",
+  "objetivo": "Conversão",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-009",
+  "data": "2027-01-15",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Informações de atendimento",
+    "legenda": "A proposta da Bourbon é oferecer atendimento presencial e online com foco em educação alimentar e acompanhamento individualizado. O endereço informado é Av. Gov. Agamenon Magalhães, 2615, sala 1002, Recife–PE. Horário previsto: 8h às 18h, mediante agendamento. Consulte o canal oficial para confirmar disponibilidade.\n\nApós a habilitação e confirmação dos dados, fale pelo WhatsApp oficial indicado no perfil.\n\n#BourbonNutrição #AcompanhamentoNutricional #Recife #EducaçãoAlimentar",
+    "cta": "Após a habilitação e confirmação dos dados, fale pelo WhatsApp oficial indicado no perfil.",
+    "hashtags": "#BourbonNutrição #AcompanhamentoNutricional #Recife #EducaçãoAlimentar",
+    "direcao_arte": "Fotografia real do consultório ou arte tipográfica com ícones discretos de relógio, localização e contato; não inventar fachada.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Fotografia real do consultório ou arte tipográfica com ícones discretos de relógio, localização e contato; não inventar fachada. Estética natural, limpa, contraste legível, espaço negativo para o título “Informações de atendimento”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Atendimento Bourbon Nutrição",
+      "Presencial e online",
+      "Recife · Sala 1002",
+      "8h–18h · Mediante agendamento",
+      "WhatsApp oficial no perfil."
+    ],
+    "story": "Story de serviço com link de WhatsApp real somente após confirmação da habilitação e do número.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      },
+      {
+        "titulo": "CFN — Cadastro e-Nutricionista",
+        "url": "https://enutricionista.cfn.org.br/application/enutri/index",
+        "uso": "Confirmar cadastro para atendimento remoto antes de divulgar oferta efetiva."
+      },
+      {
+        "titulo": "CRN-8 — Perguntas frequentes sobre telenutrição",
+        "url": "https://crn8.org.br/perguntas-frequentes/",
+        "uso": "Orientação institucional sobre cadastro e telenutrição; confirmar aplicação com CRN-6."
+      }
+    ],
+    "pendencias": "Confirmar CRN, endereço, horário, disponibilidade presencial/online e número oficial do WhatsApp antes de publicar. Não há número confirmado. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

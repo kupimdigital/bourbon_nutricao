@@ -1,0 +1,63 @@
+{
+  "id": "BN-P080",
+  "titulo": "Como observar progresso sem exigir perfeição",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Constância",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-200",
+  "data": "2027-12-15",
+  "hora": "19:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Progresso sem perfeição",
+    "legenda": "Observe habilidades que ficaram mais fáceis, como preparar alimentos ou organizar compras. Considere disposição, autonomia e dificuldades reais, sem reduzir tudo a um número. A equipe pode ajudar a avaliar indicadores adequados ao seu objetivo clínico.\n\nQue habilidade você desenvolveu neste ano?\n\n#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #BourbonExplica",
+    "cta": "Que habilidade você desenvolveu neste ano?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #BourbonExplica",
+    "direcao_arte": "Carrossel com pequenos marcos de rotina, sem balança ou antes e depois. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Progresso sem perfeição”. Carrossel com pequenos marcos de rotina, sem balança ou antes e depois. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Progresso sem perfeição",
+      "Observe habilidades que ficaram mais fáceis, como preparar alimentos ou organizar compras.",
+      "Considere disposição, autonomia e dificuldades reais, sem reduzir tudo a um número.",
+      "A equipe pode ajudar a avaliar indicadores adequados ao seu objetivo clínico.",
+      "Que habilidade você desenvolveu neste ano?"
+    ],
+    "story": "Caixa de perguntas: Que habilidade você desenvolveu neste ano? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: Progresso sem perfeição. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Progresso sem perfeição. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Carrossel com pequenos marcos de rotina, sem balança ou antes e depois. Foco específico: Progresso sem perfeição Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Carrossel com pequenos marcos de rotina, sem balança ou antes e depois. Foco específico: Observe habilidades que ficaram mais fáceis, como preparar alimentos ou organizar compras. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Carrossel com pequenos marcos de rotina, sem balança ou antes e depois. Foco específico: Considere disposição, autonomia e dificuldades reais, sem reduzir tudo a um número. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Carrossel com pequenos marcos de rotina, sem balança ou antes e depois. Foco específico: A equipe pode ajudar a avaliar indicadores adequados ao seu objetivo clínico. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Carrossel com pequenos marcos de rotina, sem balança ou antes e depois. Foco específico: Que habilidade você desenvolveu neste ano? Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

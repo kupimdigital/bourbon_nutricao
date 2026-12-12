@@ -1,0 +1,49 @@
+{
+  "id": "BN-P002",
+  "titulo": "Quem é Luis Felipe Bourbon? Trajetória em uma fotografia",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Lançamento",
+  "publico": "Todos",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Institucional: verificar identificação e habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-002",
+  "data": "2027-01-03",
+  "hora": "18:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Conheça Luis Felipe",
+    "legenda": "Sou Luis Felipe Bourbon, graduado em Nutrição pela UNIBRA em 2025. Minha formação complementar inclui estudos sobre clínica, obesidade, dislipidemias, hidratação e suplementação esportiva. Quero aproximar conhecimento científico das situações que vivemos todos os dias, sem julgamentos e sem fórmulas milagrosas. É um prazer ter você por aqui.\n\nMe acompanhe para conhecer os próximos conteúdos da Bourbon.\n\n#BourbonNutrição #EducaçãoAlimentar",
+    "cta": "Me acompanhe para conhecer os próximos conteúdos da Bourbon.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar",
+    "direcao_arte": "Retrato real de Luis Felipe, sentado, luz natural lateral, camisa neutra, ambiente real organizado, enquadramento do peito para cima.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Retrato real de Luis Felipe, sentado, luz natural lateral, camisa neutra, ambiente real organizado, enquadramento do peito para cima. Estética natural, limpa, contraste legível, espaço negativo para o título “Conheça Luis Felipe”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Priorizar captação real; IA somente para referência de enquadramento ou apoio ilustrativo, nunca para representar pessoa ou local como real.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Conheça Luis Felipe Bourbon",
+      "Formação e trajetória",
+      "Conhecimento que conversa com a vida real."
+    ],
+    "story": "Foto de bastidor da sessão e caixa: o que você quer saber sobre minha trajetória?",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

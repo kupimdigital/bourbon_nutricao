@@ -1,0 +1,58 @@
+{
+  "id": "BN-P245",
+  "titulo": "Como a alimentação integra o cuidado das dislipidemias",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Colesterol",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-183",
+  "data": "2027-11-15",
+  "hora": "12:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Alimentação no cuidado das dislipidemias",
+    "legenda": "Dislipidemias envolvem alterações em parâmetros lipídicos avaliados pela equipe. O padrão alimentar pode integrar a estratégia de cuidado junto a outras medidas. A orientação deve considerar exames, risco cardiovascular e tratamento, sem substituir medicamentos.\n\nLeve dúvidas sobre alimentação e perfil lipídico à consulta.\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #BourbonExplica",
+    "cta": "Leve dúvidas sobre alimentação e perfil lipídico à consulta.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #BourbonExplica",
+    "direcao_arte": "Carrossel com alimentação variada, consulta e exames fictícios. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Alimentação no cuidado das dislipidemias”. Carrossel com alimentação variada, consulta e exames fictícios. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Alimentação no cuidado das dislipidemias",
+      "Dislipidemias envolvem alterações em parâmetros lipídicos avaliados pela equipe.",
+      "O padrão alimentar pode integrar a estratégia de cuidado junto a outras medidas.",
+      "A orientação deve considerar exames, risco cardiovascular e tratamento, sem substituir medicamentos.",
+      "Leve dúvidas sobre alimentação e perfil lipídico à consulta."
+    ],
+    "story": "Caixa de perguntas: Leve dúvidas sobre alimentação e perfil lipídico à consulta. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/",
+        "uso": "Conceitos lipídicos e padrão alimentar; não prescrever metas ou medicamentos. Aplicação nesta pauta: Alimentação no cuidado das dislipidemias. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Carrossel com alimentação variada, consulta e exames fictícios. Foco específico: Alimentação no cuidado das dislipidemias Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Carrossel com alimentação variada, consulta e exames fictícios. Foco específico: Dislipidemias envolvem alterações em parâmetros lipídicos avaliados pela equipe. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Carrossel com alimentação variada, consulta e exames fictícios. Foco específico: O padrão alimentar pode integrar a estratégia de cuidado junto a outras medidas. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Carrossel com alimentação variada, consulta e exames fictícios. Foco específico: A orientação deve considerar exames, risco cardiovascular e tratamento, sem substituir medicamentos. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Carrossel com alimentação variada, consulta e exames fictícios. Foco específico: Leve dúvidas sobre alimentação e perfil lipídico à consulta. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

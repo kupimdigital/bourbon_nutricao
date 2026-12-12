@@ -1,0 +1,49 @@
+{
+  "id": "BN-P379",
+  "titulo": "Sem terrorismo nutricional: um compromisso da Bourbon",
+  "area": "Mitos e desinformação",
+  "pilar": "Mitos e desinformação nutricional",
+  "subtema": "Culpa e moralização",
+  "publico": "Todos",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Arte estática",
+  "serie": "Sem Terrorismo Nutricional",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões; Anvisa",
+  "codigo": "BN-2027-005",
+  "data": "2027-01-08",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Alimentação sem medo",
+    "legenda": "Um alimento não precisa ser chamado de vilão para que possamos conversar sobre qualidade alimentar. O contexto, a frequência e as necessidades individuais importam. Na Bourbon, queremos trocar o medo por informação e a culpa por compreensão. Isso não significa ignorar condições de saúde; significa falar delas com responsabilidade.\n\nEnvie este post para alguém cansado de ouvir que tudo faz mal.\n\n#BourbonNutrição #SemTerrorismoNutricional #EducaçãoAlimentar",
+    "cta": "Envie este post para alguém cansado de ouvir que tudo faz mal.",
+    "hashtags": "#BourbonNutrição #SemTerrorismoNutricional #EducaçãoAlimentar",
+    "direcao_arte": "Pão, arroz, feijão e frutas sobre mesa, composição sem sinais de proibido ou alerta.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Pão, arroz, feijão e frutas sobre mesa, composição sem sinais de proibido ou alerta. Estética natural, limpa, contraste legível, espaço negativo para o título “Alimentação sem medo”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Sem terrorismo nutricional",
+      "Informação, não medo.",
+      "Contexto, não culpa."
+    ],
+    "story": "Enquete: já ouviu que pão é proibido? Sim / Já perdi a conta.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

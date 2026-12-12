@@ -1,0 +1,61 @@
+{
+  "id": "BN-P232",
+  "titulo": "O que discutir com a equipe sobre a continuidade do cuidado",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Continuidade",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-207",
+  "data": "2027-12-27",
+  "hora": "12:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O cuidado continua no próximo ano",
+    "legenda": "Reveja com a equipe o que funcionou, quais dificuldades persistiram e o que mudou na saúde. Combine objetivos e próximas avaliações de acordo com as necessidades atuais. Não interrompa tratamentos ou mude orientações clínicas por causa da virada do calendário.\n\nAnote três assuntos para conversar no próximo acompanhamento.\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "cta": "Anote três assuntos para conversar no próximo acompanhamento.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "direcao_arte": "Luis com agenda de fim de ano e perguntas para retorno, sem paciente real. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “O cuidado continua no próximo ano”. Luis com agenda de fim de ano e perguntas para retorno, sem paciente real. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis com agenda de fim de ano e perguntas para retorno, sem paciente real. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — O cuidado continua no próximo ano | 4–17s: Fala de Luis Felipe em captação real — Reveja com a equipe o que funcionou, quais dificuldades persistiram e o que mudou na saúde. | 17–30s: Fala de Luis Felipe em captação real — Combine objetivos e próximas avaliações de acordo com as necessidades atuais. | 30–45s: Fala de Luis Felipe em captação real — Não interrompa tratamentos ou mude orientações clínicas por causa da virada do calendário. | 45–50s: fechamento — Anote três assuntos para conversar no próximo acompanhamento.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — O cuidado continua no próximo ano",
+      "4–17s: Fala de Luis Felipe em captação real — Reveja com a equipe o que funcionou, quais dificuldades persistiram e o que mudou na saúde.",
+      "17–30s: Fala de Luis Felipe em captação real — Combine objetivos e próximas avaliações de acordo com as necessidades atuais.",
+      "30–45s: Fala de Luis Felipe em captação real — Não interrompa tratamentos ou mude orientações clínicas por causa da virada do calendário.",
+      "45–50s: fechamento — Anote três assuntos para conversar no próximo acompanhamento."
+    ],
+    "story": "Caixa de perguntas: Anote três assuntos para conversar no próximo acompanhamento. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: O cuidado continua no próximo ano. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos. Aplicação nesta pauta: O cuidado continua no próximo ano. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: O cuidado continua no próximo ano. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

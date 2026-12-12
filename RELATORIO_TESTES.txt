@@ -1,0 +1,21 @@
+BOURBON NUTRIÇÃO — RELATÓRIO DE ENTREGA v12.0
+Data de preparação: 12/12/2026
+Escopo: consolidação técnica; não equivale a aprovação profissional.
+
+APROVADO
+- Identidade visual: SHA-256 idêntico ao HTML fornecido no ZIP original.
+- Dados: 208 publicações com datas únicas e fichas, 365 datas consecutivas de stories, 420 pautas, 573 registros de auditoria, 36 referências.
+- 208 vínculos de pauta com o banco mestre; 212 pautas de reserva.
+- 1.273 layouts disponíveis no simulador e 1.273 pares SVG/PNG no kit.
+- 8 scripts do cronograma validados por node --check.
+- Chromium em memória: carregamento integral do HTML otimizado com as mídias reais incorporadas; navegação por calendário, stories, banco, visual, editor, gestão, auditoria, analytics, backup e início; conversão de SVG em PNG; viewport 390 px sem overflow horizontal na visão geral; zero erros JavaScript observados.
+- Links relativos da landing page e destinos conferidos estaticamente.
+- Redução de 93.689.216 bytes para 56.581.878 bytes no cronograma, removendo PNGs redundantes e mantendo os SVGs, a fotografia incorporada e o MP4. PNGs originais preservados no kit. PNG regenerado pelo navegador pode diferir em rasterização.
+- Textos e fichas exportadas sincronizados com a base v11.0; duas CTAs revistas na auditoria v10.1.
+
+PENDENTE / LIMITAÇÕES
+- Chromium bloqueou navegação por file:// e URL de teste; não foi possível testar clique entre documentos, recarga real, persistência IndexedDB/LocalStorage em origem válida, restauração e exportação ZIP ponta a ponta. Testar no ambiente de destino.
+- Teste de navegação em memória é smoke test, não cobertura exaustiva. Não houve teste em dispositivo físico.
+- Conteúdo profissional depende de inscrição ativa no CRN, cadastro aplicável à telenutrição e aprovação técnico-científica individual. Reconfirmar normas na data de publicação. 99 publicações têm pendência de mídia/arte indicada na auditoria; nenhuma aprovação final confirmada.
+- Artes são propostas gráficas; fotografias e gravações reais continuam pendentes. Storyboards não são vídeos. Duas CTAs revisadas exigem conferência das peças.
+- Dados são locais, sem autenticação, sincronização, API Instagram ou publicação automática.

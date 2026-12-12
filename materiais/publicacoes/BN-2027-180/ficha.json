@@ -1,0 +1,63 @@
+{
+  "id": "BN-P200",
+  "titulo": "Adoçantes: perguntas frequentes e limites das recomendações",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Rótulos",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-180",
+  "data": "2027-11-10",
+  "hora": "19:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Adoçantes: o que perguntar?",
+    "legenda": "Adoçantes não açucarados são uma categoria distinta dos açúcares. A OMS não recomenda seu uso como estratégia de controle de peso de longo prazo na população geral; essa recomendação não inclui pessoas com diabetes preexistente. Uso, segurança e contexto clínico precisam ser avaliados, sem generalizações.\n\nSalve para discutir o assunto com a equipe.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "cta": "Salve para discutir o assunto com a equipe.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "direcao_arte": "Carrossel com bebidas e embalagem neutra, quadro de escopo da diretriz. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Adoçantes: o que perguntar?”. Carrossel com bebidas e embalagem neutra, quadro de escopo da diretriz. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Adoçantes: o que perguntar?",
+      "Adoçantes não açucarados são uma categoria distinta dos açúcares.",
+      "A OMS não recomenda seu uso como estratégia de controle de peso de longo prazo na população geral; essa recomendação não inclui pessoas com diabetes preexistente.",
+      "Uso, segurança e contexto clínico precisam ser avaliados, sem generalizações.",
+      "Salve para discutir o assunto com a equipe."
+    ],
+    "story": "Caixa de perguntas: Salve para discutir o assunto com a equipe. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "OMS — Use of non-sugar sweeteners: guideline (2023)",
+        "url": "https://www.who.int/publications/i/item/9789240073616",
+        "uso": "Recomendação populacional sobre controle de peso; verificar escopo e exclusões. Aplicação nesta pauta: Adoçantes: o que perguntar?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Adoçantes: o que perguntar?. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Carrossel com bebidas e embalagem neutra, quadro de escopo da diretriz. Foco específico: Adoçantes: o que perguntar? Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Carrossel com bebidas e embalagem neutra, quadro de escopo da diretriz. Foco específico: Adoçantes não açucarados são uma categoria distinta dos açúcares. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Carrossel com bebidas e embalagem neutra, quadro de escopo da diretriz. Foco específico: A OMS não recomenda seu uso como estratégia de controle de peso de longo prazo na população geral; essa recomendação não inclui pessoas com diabetes preexistente. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Carrossel com bebidas e embalagem neutra, quadro de escopo da diretriz. Foco específico: Uso, segurança e contexto clínico precisam ser avaliados, sem generalizações. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Carrossel com bebidas e embalagem neutra, quadro de escopo da diretriz. Foco específico: Salve para discutir o assunto com a equipe. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

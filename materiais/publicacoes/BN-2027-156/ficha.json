@@ -1,0 +1,63 @@
+{
+  "id": "BN-P054",
+  "titulo": "Como conversamos sobre orçamento no atendimento",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Dúvidas comuns",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-156",
+  "data": "2027-09-29",
+  "hora": "19:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Orçamento também é assunto de consulta",
+    "legenda": "Conte quanto tempo e recursos você tem para comprar e preparar alimentos. A conversa pode explorar alternativas acessíveis e preparações que já fazem parte da sua rotina. Um plano que ignora a realidade da pessoa precisa ser revisto, não imposto.\n\nQual dificuldade prática você gostaria que fosse considerada?\n\n#BourbonNutrição #EducaçãoAlimentar #AcompanhamentoNutricional #BourbonExplica",
+    "cta": "Qual dificuldade prática você gostaria que fosse considerada?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #AcompanhamentoNutricional #BourbonExplica",
+    "direcao_arte": "Luis com lista de compras e alternativas locais sem preços inventados. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Orçamento também é assunto de consulta”. Luis com lista de compras e alternativas locais sem preços inventados. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Orçamento também é assunto de consulta",
+      "Conte quanto tempo e recursos você tem para comprar e preparar alimentos.",
+      "A conversa pode explorar alternativas acessíveis e preparações que já fazem parte da sua rotina.",
+      "Um plano que ignora a realidade da pessoa precisa ser revisto, não imposto.",
+      "Qual dificuldade prática você gostaria que fosse considerada?"
+    ],
+    "story": "Caixa de perguntas: Qual dificuldade prática você gostaria que fosse considerada? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Orçamento também é assunto de consulta. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Orçamento também é assunto de consulta. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Luis com lista de compras e alternativas locais sem preços inventados. Foco específico: Orçamento também é assunto de consulta Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Luis com lista de compras e alternativas locais sem preços inventados. Foco específico: Conte quanto tempo e recursos você tem para comprar e preparar alimentos. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Luis com lista de compras e alternativas locais sem preços inventados. Foco específico: A conversa pode explorar alternativas acessíveis e preparações que já fazem parte da sua rotina. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Luis com lista de compras e alternativas locais sem preços inventados. Foco específico: Um plano que ignora a realidade da pessoa precisa ser revisto, não imposto. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Luis com lista de compras e alternativas locais sem preços inventados. Foco específico: Qual dificuldade prática você gostaria que fosse considerada? Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

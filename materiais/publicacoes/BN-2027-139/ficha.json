@@ -1,0 +1,63 @@
+{
+  "id": "BN-P020",
+  "titulo": "Do artigo científico à linguagem do cotidiano",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Bastidores",
+  "publico": "Todos",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Bastidores da Nutrição",
+  "objetivo": "Confiança",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-139",
+  "data": "2027-08-30",
+  "hora": "12:00",
+  "mes": 8,
+  "trimestre": 3,
+  "tema_mes": "Nutrição baseada em ciência",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Do artigo para a linguagem cotidiana",
+    "legenda": "Comece pelo que o público precisa entender. Traduza termos técnicos sem apagar limites e incertezas. Use exemplos cotidianos, mantendo a distinção entre educação geral e orientação individual.\n\nQue termo técnico você quer ver explicado?\n\n#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #CiênciaDaNutrição",
+    "cta": "Que termo técnico você quer ver explicado?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #CiênciaDaNutrição",
+    "direcao_arte": "Carrossel com artigo, balão de tradução e prato cotidiano. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Do artigo para a linguagem cotidiana”. Carrossel com artigo, balão de tradução e prato cotidiano. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Do artigo para a linguagem cotidiana",
+      "Comece pelo que o público precisa entender.",
+      "Traduza termos técnicos sem apagar limites e incertezas.",
+      "Use exemplos cotidianos, mantendo a distinção entre educação geral e orientação individual.",
+      "Que termo técnico você quer ver explicado?"
+    ],
+    "story": "Caixa de perguntas: Que termo técnico você quer ver explicado? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Cochrane — Handbook for Systematic Reviews of Interventions",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+        "uso": "Métodos, risco de viés e interpretação de evidências; base para educação científica. Aplicação nesta pauta: Do artigo para a linguagem cotidiana. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Do artigo para a linguagem cotidiana. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Carrossel com artigo, balão de tradução e prato cotidiano. Foco específico: Do artigo para a linguagem cotidiana Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Carrossel com artigo, balão de tradução e prato cotidiano. Foco específico: Comece pelo que o público precisa entender. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Carrossel com artigo, balão de tradução e prato cotidiano. Foco específico: Traduza termos técnicos sem apagar limites e incertezas. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Carrossel com artigo, balão de tradução e prato cotidiano. Foco específico: Use exemplos cotidianos, mantendo a distinção entre educação geral e orientação individual. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Carrossel com artigo, balão de tradução e prato cotidiano. Foco específico: Que termo técnico você quer ver explicado? Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "BN-P070",
+  "titulo": "Organização alimentar sem depender de um cardápio rígido",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Planejamento",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-051",
+  "data": "2027-03-29",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Organize sem um cardápio rígido",
+    "legenda": "Você pode planejar refeições por possibilidades, não por uma lista inflexível. Confira os ingredientes disponíveis, pense em combinações que costuma fazer e considere alternativas para os dias corridos. Se houver uma orientação individual por condição de saúde, adapte o planejamento com sua equipe. Organização deve facilitar a vida.\n\nSalve este método para a próxima semana.\n\n#BourbonNutrição #HábitosAlimentares #AlimentaçãoSaudável #EducaçãoAlimentar",
+    "cta": "Salve este método para a próxima semana.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #AlimentaçãoSaudável #EducaçãoAlimentar",
+    "direcao_arte": "Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades. Estética natural, limpa, contraste legível, espaço negativo para o título “Organize sem um cardápio rígido”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Organização sem rigidez.",
+      "Veja o que já existe em casa.",
+      "Escolha algumas combinações possíveis.",
+      "Considere o tempo de preparo.",
+      "Tenha alternativas para imprevistos.",
+      "Adapte conforme suas necessidades."
+    ],
+    "story": "Story com caixa: qual ingrediente sempre tem na sua cozinha?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Portal do Servidor / Ministério da Saúde — Bons hábitos e planejamento ajudam na alimentação saudável",
+        "url": "https://www.gov.br/servidor/pt-br/assuntos/viverbem/saude-bucal-1/texto-tecnico-bons-habitos-e-planejamento-ajudam-na-alimentacao-saudavel",
+        "uso": "Planejamento e disponibilidade de alimentos."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades. Foco visual no conceito: Organização sem rigidez. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades. Foco visual no conceito: Veja o que já existe em casa. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades. Foco visual no conceito: Escolha algumas combinações possíveis. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades. Foco visual no conceito: Considere o tempo de preparo. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades. Foco visual no conceito: Tenha alternativas para imprevistos. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Carrossel com lista de compras, potes e combinações possíveis de ingredientes comuns, sem quantidades. Foco visual no conceito: Adapte conforme suas necessidades. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

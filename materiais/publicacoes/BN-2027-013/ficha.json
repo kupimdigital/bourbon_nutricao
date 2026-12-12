@@ -1,0 +1,60 @@
+{
+  "id": "BN-P061",
+  "titulo": "Reeducação alimentar não é começar tudo do zero",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Primeiros passos",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-013",
+  "data": "2027-01-22",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Reeducação alimentar não é zerar a rotina",
+    "legenda": "Você não precisa abandonar tudo o que gosta para começar a cuidar da alimentação. Observe o que já funciona, identifique um ponto que merece atenção e escolha uma mudança possível. A construção de hábitos pode incluir as refeições da sua cultura, preferências e orçamento. Ajustes realistas são diferentes de regras rígidas.\n\nSalve os passos e escolha um para começar.\n\n#BourbonNutrição #HábitosAlimentares #ReeducaçãoAlimentar #EducaçãoAlimentar",
+    "cta": "Salve os passos e escolha um para começar.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #ReeducaçãoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas. Estética natural, limpa, contraste legível, espaço negativo para o título “Reeducação alimentar não é zerar a rotina”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Reeducação não começa do zero.",
+      "1. Reconheça o que já funciona.",
+      "2. Escolha uma dificuldade concreta.",
+      "3. Pense em uma alternativa viável.",
+      "4. Ajuste conforme a rotina.",
+      "Comece pelo que faz sentido."
+    ],
+    "story": "Caixa: qual hábito alimentar você gostaria de reorganizar?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas. Foco visual no conceito: Reeducação não começa do zero. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas. Foco visual no conceito: 1. Reconheça o que já funciona. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas. Foco visual no conceito: 2. Escolha uma dificuldade concreta. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas. Foco visual no conceito: 3. Pense em uma alternativa viável. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas. Foco visual no conceito: 4. Ajuste conforme a rotina. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Mesa de família com alimentos cotidianos e pequenos cartões ilustrando etapas. Foco visual no conceito: Comece pelo que faz sentido. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

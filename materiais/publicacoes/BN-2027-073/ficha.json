@@ -1,0 +1,56 @@
+{
+  "id": "BN-P099",
+  "titulo": "Velocidade da refeição e percepção de saciedade",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Velocidade e atenção",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Avançado",
+  "formato": "Vídeo ilustrativo",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-073",
+  "data": "2027-05-07",
+  "hora": "12:00",
+  "mes": 5,
+  "trimestre": 2,
+  "tema_mes": "Comportamento e relação com a comida",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Comer rápido: vale observar",
+    "legenda": "O ritmo de comer é estudado em relação à ingestão e às sensações de fome. Não existe uma contagem de mastigações que funcione como regra universal. Experimente reduzir distrações quando for possível, sem transformar isso em cobrança.\n\nSalve para lembrar na próxima pausa de almoço.\n\n#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #BourbonExplica",
+    "cta": "Salve para lembrar na próxima pausa de almoço.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #BourbonExplica",
+    "direcao_arte": "Dois quadros de refeição, relógio sem meta e expressão neutra. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Comer rápido: vale observar”. Dois quadros de refeição, relógio sem meta e expressão neutra. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Dois quadros de refeição, relógio sem meta e expressão neutra. Ilustração animada com anatomia e setas revisadas, sem simulação enganosa de exame. Sequência: 0–4s: abertura — Comer rápido: vale observar | 4–17s: Narração com animação conceitual — O ritmo de comer é estudado em relação à ingestão e às sensações de fome. | 17–30s: Narração com animação conceitual — Não existe uma contagem de mastigações que funcione como regra universal. | 30–45s: Narração com animação conceitual — Experimente reduzir distrações quando for possível, sem transformar isso em cobrança. | 45–50s: fechamento — Salve para lembrar na próxima pausa de almoço.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Comer rápido: vale observar",
+      "4–17s: Narração com animação conceitual — O ritmo de comer é estudado em relação à ingestão e às sensações de fome.",
+      "17–30s: Narração com animação conceitual — Não existe uma contagem de mastigações que funcione como regra universal.",
+      "30–45s: Narração com animação conceitual — Experimente reduzir distrações quando for possível, sem transformar isso em cobrança.",
+      "45–50s: fechamento — Salve para lembrar na próxima pausa de almoço."
+    ],
+    "story": "Caixa de perguntas: Salve para lembrar na próxima pausa de almoço. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Robinson et al. A systematic review and meta-analysis examining the effect of eating rate on energy intake and hunger (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+        "uso": "Velocidade da alimentação; não estabelece número ideal de mastigações. Aplicação nesta pauta: Comer rápido: vale observar. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso. Aplicação nesta pauta: Comer rápido: vale observar. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

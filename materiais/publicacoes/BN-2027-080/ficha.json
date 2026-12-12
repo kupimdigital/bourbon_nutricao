@@ -1,0 +1,56 @@
+{
+  "id": "BN-P103",
+  "titulo": "Emoções, ambiente e hábitos: um mapa de influências",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Emoções",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-080",
+  "data": "2027-05-19",
+  "hora": "19:00",
+  "mes": 5,
+  "trimestre": 2,
+  "tema_mes": "Comportamento e relação com a comida",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O que influencia a vontade de comer?",
+    "legenda": "Ambiente: o que está disponível e quais estímulos aparecem. Rotina: horários, acesso e oportunidades de pausa. Emoções e necessidades físicas podem coexistir; nenhum fator define sozinho a pessoa.\n\nSalve o mapa como ponto de reflexão.\n\n#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #EntendaSeuCorpo",
+    "cta": "Salve o mapa como ponto de reflexão.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #EntendaSeuCorpo",
+    "direcao_arte": "Mapa radial com quatro núcleos, sem escala diagnóstica. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “O que influencia a vontade de comer?”. Mapa radial com quatro núcleos, sem escala diagnóstica. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "O que influencia a vontade de comer?",
+      "Ambiente: o que está disponível e quais estímulos aparecem.",
+      "Rotina: horários, acesso e oportunidades de pausa.",
+      "Emoções e necessidades físicas podem coexistir; nenhum fator define sozinho a pessoa.",
+      "Salve o mapa como ponto de reflexão."
+    ],
+    "story": "Caixa de perguntas: Salve o mapa como ponto de reflexão. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso. Aplicação nesta pauta: O que influencia a vontade de comer?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: O que influencia a vontade de comer?. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350 com título, três blocos explicativos e CTA; se necessário, simplificar sem alterar sentido. Inserir fonte discreta e exportar PNG/JPG."
+  }
+}

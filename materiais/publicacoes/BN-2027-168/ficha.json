@@ -1,0 +1,49 @@
+{
+  "id": "BN-P131",
+  "titulo": "Hidratação em um dia quente no Recife",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Calor e Recife",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Nutrição na Vida Real",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-168",
+  "data": "2027-10-20",
+  "hora": "19:00",
+  "mes": 10,
+  "trimestre": 4,
+  "tema_mes": "Tratamento da obesidade e suporte nutricional",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Um dia quente pede planejamento",
+    "legenda": "Em dias de calor, pense em acesso à água durante deslocamentos e atividades. A necessidade de líquidos varia; deixe oportunidades de beber disponíveis. Restrições hídricas ou outras condições requerem orientação individual.\n\nComo você organiza água nos dias mais quentes?\n\n#BourbonNutrição #EducaçãoAlimentar #Hidratação #NutriçãoNaVidaReal",
+    "cta": "Como você organiza água nos dias mais quentes?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #Hidratação #NutriçãoNaVidaReal",
+    "direcao_arte": "Foto real de garrafa em bolsa e cenário urbano do Recife autorizado. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Um dia quente pede planejamento”. Foto real de garrafa em bolsa e cenário urbano do Recife autorizado. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Um dia quente pede planejamento",
+      "Imagem principal: Foto real de garrafa em bolsa e cenário urbano do Recife autorizado",
+      "Texto complementar na legenda: A necessidade de líquidos varia; deixe oportunidades de beber disponíveis."
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Como você organiza água nos dias mais quentes?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas. Aplicação nesta pauta: Um dia quente pede planejamento. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

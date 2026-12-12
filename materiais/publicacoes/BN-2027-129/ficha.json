@@ -1,0 +1,61 @@
+{
+  "id": "BN-P363",
+  "titulo": "O personagem que ficou com medo do pão",
+  "area": "Mitos e desinformação",
+  "pilar": "Mitos e desinformação nutricional",
+  "subtema": "Carboidratos e frutas",
+  "publico": "Todos",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões; Anvisa",
+  "codigo": "BN-2027-129",
+  "data": "2027-08-13",
+  "hora": "12:00",
+  "mes": 8,
+  "trimestre": 3,
+  "tema_mes": "Nutrição baseada em ciência",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O personagem que tinha medo do pão",
+    "legenda": "O personagem recebe mensagens contraditórias sobre pão e imagina uma placa de alerta. Em vez de obedecer à manchete, procura informação sobre a alimentação como um todo. Ele aprende que escolhas e necessidades não cabem em um meme de proibição.\n\nMarque alguém que já ficou confuso com uma manchete.\n\n#BourbonNutrição #EducaçãoAlimentar #NutriçãoBaseadaEmEvidências #NutriçãoDePalito #CiênciaDaNutrição",
+    "cta": "Marque alguém que já ficou confuso com uma manchete.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #NutriçãoBaseadaEmEvidências #NutriçãoDePalito #CiênciaDaNutrição",
+    "direcao_arte": "Stickman, pão e celular com manchetes fictícias, expressão de alívio. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “O personagem que tinha medo do pão”. Stickman, pão e celular com manchetes fictícias, expressão de alívio. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Stickman, pão e celular com manchetes fictícias, expressão de alívio. Personagem de palito consistente, humor sobre a situação, sem estigmatizar corpos ou doenças. Sequência: 0–4s: abertura — O personagem que tinha medo do pão | 4–17s: Narração e ação do personagem — O personagem recebe mensagens contraditórias sobre pão e imagina uma placa de alerta. | 17–30s: Narração e ação do personagem — Em vez de obedecer à manchete, procura informação sobre a alimentação como um todo. | 30–45s: Narração e ação do personagem — Ele aprende que escolhas e necessidades não cabem em um meme de proibição. | 45–50s: fechamento — Marque alguém que já ficou confuso com uma manchete.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — O personagem que tinha medo do pão",
+      "4–17s: Narração e ação do personagem — O personagem recebe mensagens contraditórias sobre pão e imagina uma placa de alerta.",
+      "17–30s: Narração e ação do personagem — Em vez de obedecer à manchete, procura informação sobre a alimentação como um todo.",
+      "30–45s: Narração e ação do personagem — Ele aprende que escolhas e necessidades não cabem em um meme de proibição.",
+      "45–50s: fechamento — Marque alguém que já ficou confuso com uma manchete."
+    ],
+    "story": "Caixa de perguntas: Marque alguém que já ficou confuso com uma manchete. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: O personagem que tinha medo do pão. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: O personagem que tinha medo do pão. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Cochrane — Handbook for Systematic Reviews of Interventions",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+        "uso": "Métodos, risco de viés e interpretação de evidências; base para educação científica. Aplicação nesta pauta: O personagem que tinha medo do pão. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

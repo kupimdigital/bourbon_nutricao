@@ -1,0 +1,56 @@
+{
+  "id": "BN-P223",
+  "titulo": "O papel do acompanhamento multiprofissional na preservação muscular",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Massa muscular",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-111",
+  "data": "2027-07-12",
+  "hora": "12:00",
+  "mes": 7,
+  "trimestre": 3,
+  "tema_mes": "Organização alimentar",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Preservação muscular é trabalho em equipe",
+    "legenda": "Alterações de peso podem envolver diferentes tecidos do corpo. A equipe pode avaliar alimentação, função física e necessidades individuais. Exercícios devem ser orientados por profissional habilitado; o cuidado nutricional não substitui essa avaliação.\n\nLeve perguntas sobre função muscular à sua equipe.\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "cta": "Leve perguntas sobre função muscular à sua equipe.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "direcao_arte": "Luis com gráfico conceitual de função, prato e equipe, sem antes e depois. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Preservação muscular é trabalho em equipe”. Luis com gráfico conceitual de função, prato e equipe, sem antes e depois. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis com gráfico conceitual de função, prato e equipe, sem antes e depois. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Preservação muscular é trabalho em equipe | 4–17s: Fala de Luis Felipe em captação real — Alterações de peso podem envolver diferentes tecidos do corpo. | 17–30s: Fala de Luis Felipe em captação real — A equipe pode avaliar alimentação, função física e necessidades individuais. | 30–45s: Fala de Luis Felipe em captação real — Exercícios devem ser orientados por profissional habilitado; o cuidado nutricional não substitui essa avaliação. | 45–50s: fechamento — Leve perguntas sobre função muscular à sua equipe.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Preservação muscular é trabalho em equipe",
+      "4–17s: Fala de Luis Felipe em captação real — Alterações de peso podem envolver diferentes tecidos do corpo.",
+      "17–30s: Fala de Luis Felipe em captação real — A equipe pode avaliar alimentação, função física e necessidades individuais.",
+      "30–45s: Fala de Luis Felipe em captação real — Exercícios devem ser orientados por profissional habilitado; o cuidado nutricional não substitui essa avaliação.",
+      "45–50s: fechamento — Leve perguntas sobre função muscular à sua equipe."
+    ],
+    "story": "Caixa de perguntas: Leve perguntas sobre função muscular à sua equipe. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos. Aplicação nesta pauta: Preservação muscular é trabalho em equipe. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "AND/DC/ACSM — Nutrition and Athletic Performance (2016)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26920240/",
+        "uso": "Nutrição esportiva e recuperação; localizar atualizações e avaliar população. Aplicação nesta pauta: Preservação muscular é trabalho em equipe. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

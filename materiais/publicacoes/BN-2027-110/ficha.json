@@ -1,0 +1,56 @@
+{
+  "id": "BN-P069",
+  "titulo": "Como preparar um plano B para um dia corrido",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Planejamento",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-110",
+  "data": "2027-07-11",
+  "hora": "18:00",
+  "mes": 7,
+  "trimestre": 3,
+  "tema_mes": "Organização alimentar",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Qual é o seu plano B?",
+    "legenda": "Escolha uma refeição simples que possa preparar com pouco tempo. Mantenha ingredientes compatíveis com sua rotina e conservação. Se precisar comer fora, pense em opções acessíveis sem exigir que o plano original seja cumprido.\n\nQual é sua alternativa nos dias corridos?\n\n#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #MinutoNutricional",
+    "cta": "Qual é sua alternativa nos dias corridos?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #MinutoNutricional",
+    "direcao_arte": "Luis abre despensa e mostra uma alternativa com feijão e legumes. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Qual é o seu plano B?”. Luis abre despensa e mostra uma alternativa com feijão e legumes. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis abre despensa e mostra uma alternativa com feijão e legumes. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Qual é o seu plano B? | 4–17s: Fala de Luis Felipe em captação real — Escolha uma refeição simples que possa preparar com pouco tempo. | 17–30s: Fala de Luis Felipe em captação real — Mantenha ingredientes compatíveis com sua rotina e conservação. | 30–45s: Fala de Luis Felipe em captação real — Se precisar comer fora, pense em opções acessíveis sem exigir que o plano original seja cumprido. | 45–50s: fechamento — Qual é sua alternativa nos dias corridos?. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Qual é o seu plano B?",
+      "4–17s: Fala de Luis Felipe em captação real — Escolha uma refeição simples que possa preparar com pouco tempo.",
+      "17–30s: Fala de Luis Felipe em captação real — Mantenha ingredientes compatíveis com sua rotina e conservação.",
+      "30–45s: Fala de Luis Felipe em captação real — Se precisar comer fora, pense em opções acessíveis sem exigir que o plano original seja cumprido.",
+      "45–50s: fechamento — Qual é sua alternativa nos dias corridos?"
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual é sua alternativa nos dias corridos?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Qual é o seu plano B?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Portal do Servidor / Ministério da Saúde — Bons hábitos e planejamento ajudam na alimentação saudável",
+        "url": "https://www.gov.br/servidor/pt-br/assuntos/viverbem/saude-bucal-1/texto-tecnico-bons-habitos-e-planejamento-ajudam-na-alimentacao-saudavel",
+        "uso": "Planejamento e disponibilidade de alimentos. Aplicação nesta pauta: Qual é o seu plano B?. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

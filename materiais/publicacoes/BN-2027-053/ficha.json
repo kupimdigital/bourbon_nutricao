@@ -1,0 +1,63 @@
+{
+  "id": "BN-P181",
+  "titulo": "Diabetes tipo 1 e tipo 2: diferenças gerais",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Conceitos iniciais",
+  "publico": "Saúde metabólica",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-053",
+  "data": "2027-04-02",
+  "hora": "12:00",
+  "mes": 4,
+  "trimestre": 2,
+  "tema_mes": "Saúde metabólica e prevenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Diabetes: não existe um único tipo",
+    "legenda": "No tipo 1, a produção de insulina é gravemente comprometida por um processo autoimune na maioria dos casos. No tipo 2, há resistência à ação da insulina e alterações na sua produção. Ambos exigem acompanhamento; as estratégias de cuidado não são intercambiáveis.\n\nSalve para lembrar as diferenças.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "cta": "Salve para lembrar as diferenças.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "direcao_arte": "Dois caminhos ilustrados do pâncreas à célula, sem estereótipos de idade ou peso. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Diabetes: não existe um único tipo”. Dois caminhos ilustrados do pâncreas à célula, sem estereótipos de idade ou peso. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Diabetes: não existe um único tipo",
+      "No tipo 1, a produção de insulina é gravemente comprometida por um processo autoimune na maioria dos casos.",
+      "No tipo 2, há resistência à ação da insulina e alterações na sua produção.",
+      "Ambos exigem acompanhamento; as estratégias de cuidado não são intercambiáveis.",
+      "Salve para lembrar as diferenças."
+    ],
+    "story": "Quiz: verdadeiro ou falso? No tipo 1, a produção de insulina é gravemente comprometida por um processo autoimune na maioria dos casos. Resposta: verdadeiro. Explique com a ficha do feed, sem aconselhamento individual.",
+    "referencias": [
+      {
+        "titulo": "SBD — Diagnóstico de diabetes mellitus, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
+        "uso": "Critérios laboratoriais e risco de DM2. Aplicação nesta pauta: Diabetes: não existe um único tipo. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Diabetes: não existe um único tipo. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Dois caminhos ilustrados do pâncreas à célula, sem estereótipos de idade ou peso. Foco específico: Diabetes: não existe um único tipo Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Dois caminhos ilustrados do pâncreas à célula, sem estereótipos de idade ou peso. Foco específico: No tipo 1, a produção de insulina é gravemente comprometida por um processo autoimune na maioria dos casos. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Dois caminhos ilustrados do pâncreas à célula, sem estereótipos de idade ou peso. Foco específico: No tipo 2, há resistência à ação da insulina e alterações na sua produção. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Dois caminhos ilustrados do pâncreas à célula, sem estereótipos de idade ou peso. Foco específico: Ambos exigem acompanhamento; as estratégias de cuidado não são intercambiáveis. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Dois caminhos ilustrados do pâncreas à célula, sem estereótipos de idade ou peso. Foco específico: Salve para lembrar as diferenças. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

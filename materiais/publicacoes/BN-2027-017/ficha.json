@@ -1,0 +1,48 @@
+{
+  "id": "BN-P331",
+  "titulo": "Um prato com arroz, feijão, vegetais e uma fonte proteica",
+  "area": "Alimentação prática e compras",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Montagem de refeições",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Nutrição na Vida Real",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; Anvisa; TACO/TBCA",
+  "codigo": "BN-2027-017",
+  "data": "2027-01-29",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Arroz e feijão também fazem parte",
+    "legenda": "Um prato cotidiano pode reunir arroz, feijão, verduras, legumes e outra fonte de proteína conforme as preferências. Não é preciso transformar a alimentação em algo sofisticado para conversar sobre qualidade. A combinação é apenas um exemplo: proporções e escolhas dependem das necessidades de cada pessoa.\n\nSalve como inspiração para uma refeição da semana.\n\n#BourbonNutrição #AlimentaçãoSaudável #ReeducaçãoAlimentar #EducaçãoAlimentar",
+    "cta": "Salve como inspiração para uma refeição da semana.",
+    "hashtags": "#BourbonNutrição #AlimentaçãoSaudável #ReeducaçãoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Foto real ou ilustração fotográfica de prato brasileiro com arroz, feijão, couve, cenoura e ovo; sem porções padronizadas.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Foto real ou ilustração fotográfica de prato brasileiro com arroz, feijão, couve, cenoura e ovo; sem porções padronizadas. Estética natural, limpa, contraste legível, espaço negativo para o título “Arroz e feijão também fazem parte”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Priorizar captação real; IA somente para referência de enquadramento ou apoio ilustrativo, nunca para representar pessoa ou local como real.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Comida de verdade, na vida real.",
+      "Exemplo de combinação, não prescrição."
+    ],
+    "story": "Enquete: arroz e feijão aparecem na sua rotina? Quase sempre / Às vezes.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

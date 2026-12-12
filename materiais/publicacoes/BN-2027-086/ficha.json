@@ -1,0 +1,56 @@
+{
+  "id": "BN-P205",
+  "titulo": "Como conversar com a equipe sobre dificuldades na alimentação",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Rotina e segurança",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-086",
+  "data": "2027-05-30",
+  "hora": "18:00",
+  "mes": 5,
+  "trimestre": 2,
+  "tema_mes": "Comportamento e relação com a comida",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Como falar de dificuldades na consulta",
+    "legenda": "Descreva uma situação concreta: o que aconteceu, quando e como você se sentiu. Explique o que dificultou colocar a orientação em prática. Peça alternativas e combine próximos passos, sem omitir dificuldades por vergonha.\n\nAnote uma dúvida que gostaria de levar à equipe.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #MinutoNutricional",
+    "cta": "Anote uma dúvida que gostaria de levar à equipe.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #MinutoNutricional",
+    "direcao_arte": "Luis encena uma pergunta com cartões, sem representar paciente real. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Como falar de dificuldades na consulta”. Luis encena uma pergunta com cartões, sem representar paciente real. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis encena uma pergunta com cartões, sem representar paciente real. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Como falar de dificuldades na consulta | 4–17s: Fala de Luis Felipe em captação real — Descreva uma situação concreta: o que aconteceu, quando e como você se sentiu. | 17–30s: Fala de Luis Felipe em captação real — Explique o que dificultou colocar a orientação em prática. | 30–45s: Fala de Luis Felipe em captação real — Peça alternativas e combine próximos passos, sem omitir dificuldades por vergonha. | 45–50s: fechamento — Anote uma dúvida que gostaria de levar à equipe.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Como falar de dificuldades na consulta",
+      "4–17s: Fala de Luis Felipe em captação real — Descreva uma situação concreta: o que aconteceu, quando e como você se sentiu.",
+      "17–30s: Fala de Luis Felipe em captação real — Explique o que dificultou colocar a orientação em prática.",
+      "30–45s: Fala de Luis Felipe em captação real — Peça alternativas e combine próximos passos, sem omitir dificuldades por vergonha.",
+      "45–50s: fechamento — Anote uma dúvida que gostaria de levar à equipe."
+    ],
+    "story": "Caixa de perguntas: Anote uma dúvida que gostaria de levar à equipe. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Como falar de dificuldades na consulta. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Como falar de dificuldades na consulta. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

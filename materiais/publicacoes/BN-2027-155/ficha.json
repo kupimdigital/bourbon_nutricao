@@ -1,0 +1,56 @@
+{
+  "id": "BN-P262",
+  "titulo": "O que caracteriza um padrão alimentar cardioprotetor em diretrizes",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Fibras e padrões alimentares",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-155",
+  "data": "2027-09-27",
+  "hora": "12:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Padrão alimentar e saúde do coração",
+    "legenda": "Diretrizes valorizam um conjunto de escolhas alimentares, não um único alimento protetor. Variedade vegetal, fontes de gordura adequadas e atenção ao sódio podem integrar esse cuidado. A estratégia precisa considerar riscos, preferências e acesso, sem substituir medicamentos indicados.\n\nLeve suas dúvidas sobre saúde cardiovascular à equipe.\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #MinutoNutricional",
+    "cta": "Leve suas dúvidas sobre saúde cardiovascular à equipe.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #MinutoNutricional",
+    "direcao_arte": "Luis monta cartões vegetais, feijão, gorduras e acompanhamento. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Padrão alimentar e saúde do coração”. Luis monta cartões vegetais, feijão, gorduras e acompanhamento. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis monta cartões vegetais, feijão, gorduras e acompanhamento. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Padrão alimentar e saúde do coração | 4–17s: Fala de Luis Felipe em captação real — Diretrizes valorizam um conjunto de escolhas alimentares, não um único alimento protetor. | 17–30s: Fala de Luis Felipe em captação real — Variedade vegetal, fontes de gordura adequadas e atenção ao sódio podem integrar esse cuidado. | 30–45s: Fala de Luis Felipe em captação real — A estratégia precisa considerar riscos, preferências e acesso, sem substituir medicamentos indicados. | 45–50s: fechamento — Leve suas dúvidas sobre saúde cardiovascular à equipe.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Padrão alimentar e saúde do coração",
+      "4–17s: Fala de Luis Felipe em captação real — Diretrizes valorizam um conjunto de escolhas alimentares, não um único alimento protetor.",
+      "17–30s: Fala de Luis Felipe em captação real — Variedade vegetal, fontes de gordura adequadas e atenção ao sódio podem integrar esse cuidado.",
+      "30–45s: Fala de Luis Felipe em captação real — A estratégia precisa considerar riscos, preferências e acesso, sem substituir medicamentos indicados.",
+      "45–50s: fechamento — Leve suas dúvidas sobre saúde cardiovascular à equipe."
+    ],
+    "story": "Caixa de perguntas: Leve suas dúvidas sobre saúde cardiovascular à equipe. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/",
+        "uso": "Conceitos lipídicos e padrão alimentar; não prescrever metas ou medicamentos. Aplicação nesta pauta: Padrão alimentar e saúde do coração. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Diretriz Brasileira de Hipertensão Arterial (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "uso": "Sódio e padrão alimentar; individualização e equipe multiprofissional. Aplicação nesta pauta: Padrão alimentar e saúde do coração. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

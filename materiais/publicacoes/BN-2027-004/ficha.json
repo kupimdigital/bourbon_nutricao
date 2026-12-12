@@ -1,0 +1,50 @@
+{
+  "id": "BN-P006",
+  "titulo": "Por que escutar vem antes de orientar",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Valores",
+  "publico": "Todos",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-004",
+  "data": "2027-01-06",
+  "hora": "19:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Escutar antes de orientar",
+    "legenda": "Antes de pensar em um plano alimentar, é importante entender quem está do outro lado. Horários, preferências, orçamento, histórico e dificuldades fazem parte da conversa. A escuta ajuda a construir estratégias coerentes com a realidade, em vez de tentar encaixar pessoas em um modelo pronto.\n\nCompartilhe com quem valoriza um cuidado que começa pela escuta.\n\n#BourbonNutrição #EducaçãoAlimentar",
+    "cta": "Compartilhe com quem valoriza um cuidado que começa pela escuta.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe em consultório real, plano médio, caderno em branco e cadeira vazia, sem simular paciente.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe em consultório real, plano médio, caderno em branco e cadeira vazia, sem simular paciente. Estética natural, limpa, contraste legível, espaço negativo para o título “Escutar antes de orientar”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe em consultório real, plano médio, caderno em branco e cadeira vazia, sem simular paciente. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Antes de orientar, eu quero escutar. | 5–15s: Como é sua rotina? O que você gosta de comer? O que dificulta suas escolhas? | 15–30s: Conhecer esse contexto permite pensar em estratégias possíveis. | 30–40s: O ponto de partida é a pessoa, não um protocolo pronto.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Antes de orientar, eu quero escutar.",
+      "5–15s: Como é sua rotina? O que você gosta de comer? O que dificulta suas escolhas?",
+      "15–30s: Conhecer esse contexto permite pensar em estratégias possíveis.",
+      "30–40s: O ponto de partida é a pessoa, não um protocolo pronto."
+    ],
+    "story": "Enquete: o que mais interfere na sua alimentação? Tempo / Organização.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

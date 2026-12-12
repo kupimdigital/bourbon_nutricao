@@ -1,0 +1,60 @@
+{
+  "id": "BN-P192",
+  "titulo": "O papel das fibras na alimentação de pessoas com diabetes",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Refeições",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-044",
+  "data": "2027-03-17",
+  "hora": "19:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Fibras e diabetes",
+    "legenda": "Feijões, frutas, hortaliças e cereais integrais são exemplos de fontes de fibras. As fibras podem contribuir para o controle glicêmico e a qualidade da alimentação de pessoas com diabetes, dentro de um planejamento individualizado. A adaptação depende de tolerância, condições de saúde e orientações da equipe. Não existe uma receita única para todos.\n\nSalve os exemplos para conversar com seu nutricionista habilitado.\n\n#BourbonNutrição #Diabetes #FibrasAlimentares #EducaçãoAlimentar",
+    "cta": "Salve os exemplos para conversar com seu nutricionista habilitado.",
+    "hashtags": "#BourbonNutrição #Diabetes #FibrasAlimentares #EducaçãoAlimentar",
+    "direcao_arte": "Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas. Estética natural, limpa, contraste legível, espaço negativo para o título “Fibras e diabetes”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Fibras na alimentação e diabetes.",
+      "Onde estão: feijões, frutas e hortaliças.",
+      "Cereais integrais também podem contribuir.",
+      "Elas fazem parte de estratégias de controle glicêmico.",
+      "Adapte as escolhas às suas necessidades e tolerância.",
+      "Converse com sua equipe."
+    ],
+    "story": "Quiz: feijão contém fibras? Sim / Não. Resposta: sim.",
+    "referencias": [
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas. Foco visual no conceito: Fibras na alimentação e diabetes. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas. Foco visual no conceito: Onde estão: feijões, frutas e hortaliças. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas. Foco visual no conceito: Cereais integrais também podem contribuir. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas. Foco visual no conceito: Elas fazem parte de estratégias de controle glicêmico. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas. Foco visual no conceito: Adapte as escolhas às suas necessidades e tolerância. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Carrossel com fotografias de feijão, aveia, frutas e vegetais; sem quantidades de glicemia ou promessas. Foco visual no conceito: Converse com sua equipe. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

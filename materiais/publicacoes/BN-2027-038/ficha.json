@@ -1,0 +1,55 @@
+{
+  "id": "BN-P173",
+  "titulo": "O personagem que esperava mudar tudo em uma semana",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Continuidade",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-038",
+  "data": "2027-03-07",
+  "hora": "18:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Queria mudar tudo em uma semana",
+    "legenda": "O personagem monta uma lista enorme de mudanças para os próximos sete dias. Na terça, a lista já parece impossível. Então escolhe um ponto por vez e ajusta as expectativas. A brincadeira não mede sucesso por peso: valoriza metas realistas e espaço para recomeçar.\n\nEnvie a alguém que costuma colocar metas demais de uma vez.\n\n#BourbonNutrição #Obesidade #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Envie a alguém que costuma colocar metas demais de uma vez.",
+    "hashtags": "#BourbonNutrição #Obesidade #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Stickman com enorme checklist que se dobra, depois uma pequena nota com uma ação, sem balanças.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Stickman com enorme checklist que se dobra, depois uma pequena nota com uma ação, sem balanças. Estética natural, limpa, contraste legível, espaço negativo para o título “Queria mudar tudo em uma semana”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Stickman com enorme checklist que se dobra, depois uma pequena nota com uma ação, sem balanças. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–5s: Lista gigantesca de mudanças. | 5–12s: Personagem tenta dar conta de tudo. | 12–19s: Lista cai no chão. | 19–28s: Seleciona um passo viável, respira e continua.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Lista gigantesca de mudanças.",
+      "5–12s: Personagem tenta dar conta de tudo.",
+      "12–19s: Lista cai no chão.",
+      "19–28s: Seleciona um passo viável, respira e continua."
+    ],
+    "story": "Enquete: você prefere metas pequenas ou tudo de uma vez? Pequenas / Tento tudo.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      },
+      {
+        "titulo": "Portal do Servidor / Ministério da Saúde — Bons hábitos e planejamento ajudam na alimentação saudável",
+        "url": "https://www.gov.br/servidor/pt-br/assuntos/viverbem/saude-bucal-1/texto-tecnico-bons-habitos-e-planejamento-ajudam-na-alimentacao-saudavel",
+        "uso": "Planejamento e disponibilidade de alimentos."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

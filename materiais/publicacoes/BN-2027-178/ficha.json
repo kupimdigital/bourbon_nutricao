@@ -1,0 +1,56 @@
+{
+  "id": "BN-P199",
+  "titulo": "Como localizar carboidratos na tabela nutricional",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Rótulos",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-178",
+  "data": "2027-11-07",
+  "hora": "18:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Carboidratos na tabela nutricional",
+    "legenda": "Localize a linha de carboidratos e confira a quantidade de referência. Observe também açúcares totais e adicionados, que são informações distintas. Compare produtos equivalentes e siga a orientação individual quando necessário.\n\nSalve como guia de leitura de rótulos.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #EntendaSeuCorpo #RotulagemNutricional",
+    "cta": "Salve como guia de leitura de rótulos.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #EntendaSeuCorpo #RotulagemNutricional",
+    "direcao_arte": "Infográfico de tabela fictícia sem valores reais, setas para linhas e porção. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Carboidratos na tabela nutricional”. Infográfico de tabela fictícia sem valores reais, setas para linhas e porção. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Carboidratos na tabela nutricional",
+      "Localize a linha de carboidratos e confira a quantidade de referência.",
+      "Observe também açúcares totais e adicionados, que são informações distintas.",
+      "Compare produtos equivalentes e siga a orientação individual quando necessário.",
+      "Salve como guia de leitura de rótulos."
+    ],
+    "story": "Quiz: verdadeiro ou falso? Localize a linha de carboidratos e confira a quantidade de referência. Resposta: verdadeiro. Explique com a ficha do feed, sem aconselhamento individual.",
+    "referencias": [
+      {
+        "titulo": "Anvisa — Rotulagem nutricional",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem/rotulagem-nutricional/",
+        "uso": "Leitura de rótulos, açúcares e comparação por base equivalente. Aplicação nesta pauta: Carboidratos na tabela nutricional. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Carboidratos na tabela nutricional. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350 com título, três blocos explicativos e CTA; se necessário, simplificar sem alterar sentido. Inserir fonte discreta e exportar PNG/JPG."
+  }
+}

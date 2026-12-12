@@ -1,0 +1,56 @@
+{
+  "id": "BN-P095",
+  "titulo": "Por que a fome varia de um dia para outro",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Fome e saciedade",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-083",
+  "data": "2027-05-24",
+  "hora": "12:00",
+  "mes": 5,
+  "trimestre": 2,
+  "tema_mes": "Comportamento e relação com a comida",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "A fome varia",
+    "legenda": "Dias com atividades e horários diferentes podem trazer sensações diferentes. Sono, contexto emocional e necessidades do organismo também podem influenciar a experiência. Um plano de alimentação pode ser adaptado com a equipe, sem exigir que todos os dias sejam iguais.\n\nQual mudança de rotina você percebe mais?\n\n#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #MinutoNutricional",
+    "cta": "Qual mudança de rotina você percebe mais?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #MinutoNutricional",
+    "direcao_arte": "Luis compara dois calendários cotidianos, sem contagem calórica. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “A fome varia”. Luis compara dois calendários cotidianos, sem contagem calórica. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis compara dois calendários cotidianos, sem contagem calórica. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — A fome varia | 4–17s: Fala de Luis Felipe em captação real — Dias com atividades e horários diferentes podem trazer sensações diferentes. | 17–30s: Fala de Luis Felipe em captação real — Sono, contexto emocional e necessidades do organismo também podem influenciar a experiência. | 30–45s: Fala de Luis Felipe em captação real — Um plano de alimentação pode ser adaptado com a equipe, sem exigir que todos os dias sejam iguais. | 45–50s: fechamento — Qual mudança de rotina você percebe mais?. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — A fome varia",
+      "4–17s: Fala de Luis Felipe em captação real — Dias com atividades e horários diferentes podem trazer sensações diferentes.",
+      "17–30s: Fala de Luis Felipe em captação real — Sono, contexto emocional e necessidades do organismo também podem influenciar a experiência.",
+      "30–45s: Fala de Luis Felipe em captação real — Um plano de alimentação pode ser adaptado com a equipe, sem exigir que todos os dias sejam iguais.",
+      "45–50s: fechamento — Qual mudança de rotina você percebe mais?"
+    ],
+    "story": "Caixa de perguntas: Qual mudança de rotina você percebe mais? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: A fome varia. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso. Aplicação nesta pauta: A fome varia. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

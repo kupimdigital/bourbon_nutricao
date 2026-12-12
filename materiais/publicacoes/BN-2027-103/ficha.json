@@ -1,0 +1,56 @@
+{
+  "id": "BN-P411",
+  "titulo": "Milho cozido e suas formas de preparo",
+  "area": "Receitas e alimentação regional",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "São João e cultura",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Na Cozinha com Bourbon",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; TACO/TBCA; segurança alimentar",
+  "codigo": "BN-2027-103",
+  "data": "2027-06-28",
+  "hora": "12:00",
+  "mes": 6,
+  "trimestre": 2,
+  "tema_mes": "Alimentação regional e vida real",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Milho de diferentes jeitos",
+    "legenda": "Milho cozido é uma forma simples de preparo. A espiga também pode inspirar receitas tradicionais, conforme ingredientes disponíveis. O valor cultural da comida não depende de uma alegação de saúde.\n\nQual receita de milho você mais gosta?\n\n#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #MinutoNutricional #SegurançaAlimentar",
+    "cta": "Qual receita de milho você mais gosta?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #MinutoNutricional #SegurançaAlimentar",
+    "direcao_arte": "Luis mostra espiga, panela e milho servido, sem marcas. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Milho de diferentes jeitos”. Luis mostra espiga, panela e milho servido, sem marcas. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis mostra espiga, panela e milho servido, sem marcas. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Milho de diferentes jeitos | 4–17s: Fala de Luis Felipe em captação real — Milho cozido é uma forma simples de preparo. | 17–30s: Fala de Luis Felipe em captação real — A espiga também pode inspirar receitas tradicionais, conforme ingredientes disponíveis. | 30–45s: Fala de Luis Felipe em captação real — O valor cultural da comida não depende de uma alegação de saúde. | 45–50s: fechamento — Qual receita de milho você mais gosta?. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Milho de diferentes jeitos",
+      "4–17s: Fala de Luis Felipe em captação real — Milho cozido é uma forma simples de preparo.",
+      "17–30s: Fala de Luis Felipe em captação real — A espiga também pode inspirar receitas tradicionais, conforme ingredientes disponíveis.",
+      "30–45s: Fala de Luis Felipe em captação real — O valor cultural da comida não depende de uma alegação de saúde.",
+      "45–50s: fechamento — Qual receita de milho você mais gosta?"
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual receita de milho você mais gosta?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Milho de diferentes jeitos. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Anvisa — Cartilha de boas práticas para serviços de alimentação",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/manuais-guias-e-orientacoes/cartilha-boas-praticas-para-servicos-de-alimentacao.pdf/",
+        "uso": "Higiene e conservação; adaptar ao contexto doméstico e conferir instruções específicas. Aplicação nesta pauta: Milho de diferentes jeitos. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Conferir higiene, conservação, preparo e alergênicos antes da captação. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

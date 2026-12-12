@@ -1,0 +1,55 @@
+{
+  "id": "BN-P092",
+  "titulo": "Como perceber a fome antes de começar uma refeição",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Fome e saciedade",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-020",
+  "data": "2027-02-03",
+  "hora": "19:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Antes da refeição: o que sinto?",
+    "legenda": "Faça uma pergunta simples antes de comer: como estou me sentindo agora? Talvez haja fome, cansaço, vontade de saborear algo ou apenas o horário da refeição. Nenhuma dessas situações precisa ser julgada. A observação pode ajudar a conhecer sua relação com a comida, sem usar os sinais como condição para ter permissão de comer.\n\nExperimente essa pergunta na próxima refeição, sem cobrança.\n\n#BourbonNutrição #ComportamentoAlimentar #FomeESaciedade #EducaçãoAlimentar",
+    "cta": "Experimente essa pergunta na próxima refeição, sem cobrança.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #FomeESaciedade #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe em mesa real com prato; cortes para mãos, ambiente e refeição.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe em mesa real com prato; cortes para mãos, ambiente e refeição. Estética natural, limpa, contraste legível, espaço negativo para o título “Antes da refeição: o que sinto?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe em mesa real com prato; cortes para mãos, ambiente e refeição. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Antes de comer, experimente perguntar como você está. | 5–20s: Fome, cansaço, vontade de comer e rotina podem coexistir. | 20–32s: Observe sem precisar classificar tudo. | 32–45s: Você não precisa merecer a refeição.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Antes de comer, experimente perguntar como você está.",
+      "5–20s: Fome, cansaço, vontade de comer e rotina podem coexistir.",
+      "20–32s: Observe sem precisar classificar tudo.",
+      "32–45s: Você não precisa merecer a refeição."
+    ],
+    "story": "Enquete: você já reparou nas sensações antes de comer? Sim / Pouco.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

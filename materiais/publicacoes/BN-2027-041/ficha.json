@@ -1,0 +1,56 @@
+{
+  "id": "BN-P043",
+  "titulo": "Indicadores de evolução além do peso",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Retornos",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Infográfico",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-041",
+  "data": "2027-03-12",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Evolução além da balança",
+    "legenda": "O acompanhamento pode observar a autonomia para organizar refeições, a disposição, o bem-estar e indicadores clínicos quando indicados. O peso é apenas uma parte das informações que podem ser avaliadas. O significado de cada indicador depende dos objetivos e das necessidades da pessoa.\n\nSalve para refletir em particular sobre uma habilidade de autocuidado que deseja fortalecer.\n\n#BourbonNutrição #AcompanhamentoNutricional #Obesidade #EducaçãoAlimentar",
+    "cta": "Salve para refletir em particular sobre uma habilidade de autocuidado que deseja fortalecer.",
+    "hashtags": "#BourbonNutrição #AcompanhamentoNutricional #Obesidade #EducaçãoAlimentar",
+    "direcao_arte": "Infográfico de quatro cartões: organização, autonomia, bem-estar, indicadores clínicos; sem valores.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Infográfico de quatro cartões: organização, autonomia, bem-estar, indicadores clínicos; sem valores. Estética natural, limpa, contraste legível, espaço negativo para o título “Evolução além da balança”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Evolução não é só peso.",
+      "Autonomia nas escolhas.",
+      "Organização da rotina.",
+      "Bem-estar percebido.",
+      "Indicadores clínicos individualizados."
+    ],
+    "story": "Enquete: qual evolução você mais valoriza? Autonomia / Bem-estar.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      },
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

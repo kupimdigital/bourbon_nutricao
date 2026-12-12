@@ -1,0 +1,55 @@
+{
+  "id": "BN-P096",
+  "titulo": "O personagem que termina o almoço antes de todo mundo",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Velocidade e atenção",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-022",
+  "data": "2027-02-07",
+  "hora": "18:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O almoço terminou antes da conversa",
+    "legenda": "O personagem mal sentou e já terminou o almoço. Enquanto os amigos ainda conversam, ele olha o prato vazio, surpreso. A brincadeira é um convite a experimentar um ritmo mais confortável, quando possível. Não existe uma duração obrigatória de refeição nem uma competição para comer devagar.\n\nCompartilhe com quem sempre termina primeiro.\n\n#BourbonNutrição #ComportamentoAlimentar #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Compartilhe com quem sempre termina primeiro.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Stickman em mesa com amigos, relógio cômico, sem exagerar porções nem ridicularizar corpo.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Stickman em mesa com amigos, relógio cômico, sem exagerar porções nem ridicularizar corpo. Estética natural, limpa, contraste legível, espaço negativo para o título “O almoço terminou antes da conversa”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Stickman em mesa com amigos, relógio cômico, sem exagerar porções nem ridicularizar corpo. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–4s: Almoço com amigos começa. | 4–10s: Personagem termina enquanto os outros conversam. | 10–17s: Olha ao redor, espantado. | 17–25s: Próxima refeição, experimenta conversar e perceber o sabor.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: Almoço com amigos começa.",
+      "4–10s: Personagem termina enquanto os outros conversam.",
+      "10–17s: Olha ao redor, espantado.",
+      "17–25s: Próxima refeição, experimenta conversar e perceber o sabor."
+    ],
+    "story": "Enquete: você termina primeiro ou por último? Primeiro / Depende.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Robinson et al. A systematic review and meta-analysis examining the effect of eating rate on energy intake and hunger (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+        "uso": "Velocidade da alimentação; não estabelece número ideal de mastigações."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

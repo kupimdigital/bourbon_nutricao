@@ -1,0 +1,54 @@
+{
+  "id": "BN-P263",
+  "titulo": "Refeição com feijão, vegetais e grãos: composição ilustrativa",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Fibras e padrões alimentares",
+  "publico": "Saúde metabólica",
+  "prioridade": "Reserva",
+  "complexidade": "Intermediário",
+  "formato": "Fotografia",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-150",
+  "data": "2027-09-19",
+  "hora": "18:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Feijão, vegetais e grãos à mesa",
+    "legenda": "Uma refeição com feijão, arroz e vegetais pode ilustrar variedade e cultura alimentar. Existem outras combinações possíveis conforme disponibilidade e preferências. Não se trata de um cardápio para tratar colesterol ou qualquer condição individual.\n\nQual vegetal costuma acompanhar sua refeição?\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #NutriçãoNaVidaReal",
+    "cta": "Qual vegetal costuma acompanhar sua refeição?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #NutriçãoNaVidaReal",
+    "direcao_arte": "Foto real de prato com feijão, arroz e vegetais variados. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Feijão, vegetais e grãos à mesa”. Foto real de prato com feijão, arroz e vegetais variados. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Feijão, vegetais e grãos à mesa",
+      "Imagem principal: Foto real de prato com feijão, arroz e vegetais variados",
+      "Texto complementar na legenda: Existem outras combinações possíveis conforme disponibilidade e preferências."
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual vegetal costuma acompanhar sua refeição?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Feijão, vegetais e grãos à mesa. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/",
+        "uso": "Conceitos lipídicos e padrão alimentar; não prescrever metas ou medicamentos. Aplicação nesta pauta: Feijão, vegetais e grãos à mesa. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

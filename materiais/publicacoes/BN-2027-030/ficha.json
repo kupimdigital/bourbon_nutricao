@@ -1,0 +1,50 @@
+{
+  "id": "BN-P146",
+  "titulo": "Tentando compensar a água do dia inteiro à noite",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Mitos e obstáculos",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-030",
+  "data": "2027-02-21",
+  "hora": "18:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "A água que ficou para a noite",
+    "legenda": "O personagem passou o dia ocupado e, à noite, lembra que quase não bebeu água. Em vez de tentar compensar seguindo uma quantidade inventada, pode ser mais útil planejar oportunidades de acesso ao longo do dia seguinte. A hidratação depende de necessidades individuais; não force ingestão excessiva.\n\nSalve e deixe a garrafa pronta para amanhã.\n\n#BourbonNutrição #Hidratação #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Salve e deixe a garrafa pronta para amanhã.",
+    "hashtags": "#BourbonNutrição #Hidratação #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Stickman vê relógio noturno e garrafa; imagina um plano simples para o dia seguinte, sem mostrar ingestão exagerada.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Stickman vê relógio noturno e garrafa; imagina um plano simples para o dia seguinte, sem mostrar ingestão exagerada. Estética natural, limpa, contraste legível, espaço negativo para o título “A água que ficou para a noite”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Stickman vê relógio noturno e garrafa; imagina um plano simples para o dia seguinte, sem mostrar ingestão exagerada. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–6s: Dia corrido, garrafa esquecida. | 6–13s: À noite, susto ao olhar o relógio. | 13–20s: Em vez de exagerar, prepara a garrafa para amanhã. | 20–28s: Lembrete: organize oportunidades durante o dia.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–6s: Dia corrido, garrafa esquecida.",
+      "6–13s: À noite, susto ao olhar o relógio.",
+      "13–20s: Em vez de exagerar, prepara a garrafa para amanhã.",
+      "20–28s: Lembrete: organize oportunidades durante o dia."
+    ],
+    "story": "Enquete: já esqueceu água até a noite? Sim / Já aconteceu.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

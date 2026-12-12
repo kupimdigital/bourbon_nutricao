@@ -1,0 +1,48 @@
+{
+  "id": "BN-P124",
+  "titulo": "Preparando a garrafa antes de sair de casa",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Organização diária",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Nutrição na Vida Real",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-021",
+  "data": "2027-02-05",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "A garrafa vai junto",
+    "legenda": "Uma dica prática para os dias corridos: preparar a garrafa de água junto com os itens que você leva ao sair. Assim, a hidratação passa a fazer parte da organização, em vez de depender apenas da memória. Se houver recomendação de limitar líquidos, respeite a orientação individual.\n\nQue objeto você nunca esquece ao sair de casa?\n\n#BourbonNutrição #Hidratação #EducaçãoAlimentar",
+    "cta": "Que objeto você nunca esquece ao sair de casa?",
+    "hashtags": "#BourbonNutrição #Hidratação #EducaçãoAlimentar",
+    "direcao_arte": "Foto real de bolsa aberta com chaves, garrafa reutilizável e carteira, luz natural.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Foto real de bolsa aberta com chaves, garrafa reutilizável e carteira, luz natural. Estética natural, limpa, contraste legível, espaço negativo para o título “A garrafa vai junto”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Priorizar captação real; IA somente para referência de enquadramento ou apoio ilustrativo, nunca para representar pessoa ou local como real.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Chaves. Celular. Garrafa.",
+      "Facilite o acesso à água."
+    ],
+    "story": "Story de bastidor: garrafa e bolsa prontas; enquete Já preparou a sua? Sim / Vou preparar.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

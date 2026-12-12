@@ -1,0 +1,56 @@
+{
+  "id": "BN-P258",
+  "titulo": "Azeite: como contextualizar o uso sem prometer benefícios individuais",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Gorduras",
+  "publico": "Saúde metabólica",
+  "prioridade": "Reserva",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-153",
+  "data": "2027-09-24",
+  "hora": "12:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Azeite sem promessas milagrosas",
+    "legenda": "Azeite é uma gordura culinária com predominância de ácidos graxos insaturados. Seu papel deve ser entendido no conjunto das escolhas alimentares. Não é tratamento isolado e não precisa ser consumido como ritual ou suplemento.\n\nComo você costuma usar azeite na cozinha?\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #MinutoNutricional",
+    "cta": "Como você costuma usar azeite na cozinha?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #MinutoNutricional",
+    "direcao_arte": "Luis demonstra uso culinário em salada, sem marca nem dose. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Azeite sem promessas milagrosas”. Luis demonstra uso culinário em salada, sem marca nem dose. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis demonstra uso culinário em salada, sem marca nem dose. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Azeite sem promessas milagrosas | 4–17s: Fala de Luis Felipe em captação real — Azeite é uma gordura culinária com predominância de ácidos graxos insaturados. | 17–30s: Fala de Luis Felipe em captação real — Seu papel deve ser entendido no conjunto das escolhas alimentares. | 30–45s: Fala de Luis Felipe em captação real — Não é tratamento isolado e não precisa ser consumido como ritual ou suplemento. | 45–50s: fechamento — Como você costuma usar azeite na cozinha?. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Azeite sem promessas milagrosas",
+      "4–17s: Fala de Luis Felipe em captação real — Azeite é uma gordura culinária com predominância de ácidos graxos insaturados.",
+      "17–30s: Fala de Luis Felipe em captação real — Seu papel deve ser entendido no conjunto das escolhas alimentares.",
+      "30–45s: Fala de Luis Felipe em captação real — Não é tratamento isolado e não precisa ser consumido como ritual ou suplemento.",
+      "45–50s: fechamento — Como você costuma usar azeite na cozinha?"
+    ],
+    "story": "Caixa de perguntas: Como você costuma usar azeite na cozinha? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/",
+        "uso": "Conceitos lipídicos e padrão alimentar; não prescrever metas ou medicamentos. Aplicação nesta pauta: Azeite sem promessas milagrosas. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Azeite sem promessas milagrosas. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

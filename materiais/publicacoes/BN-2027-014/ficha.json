@@ -1,0 +1,50 @@
+{
+  "id": "BN-P003",
+  "titulo": "Por que escolhi a Nutrição?",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Lançamento",
+  "publico": "Todos",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Institucional: verificar identificação e habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-014",
+  "data": "2027-01-24",
+  "hora": "18:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Por que escolhi a Nutrição?",
+    "legenda": "Minha trajetória me aproximou da importância de ouvir pessoas e compreender dificuldades reais. Quero usar a formação em Nutrição para traduzir informações técnicas em estratégias que façam sentido na vida cotidiana. A educação alimentar e a autonomia são valores que desejo levar para esse trabalho. Esta é a direção que estou construindo.\n\nQue tema você gostaria que eu explicasse nos próximos vídeos?\n\n#BourbonNutrição #EducaçãoAlimentar",
+    "cta": "Que tema você gostaria que eu explicasse nos próximos vídeos?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe real, sentado em ambiente silencioso, B-roll de livros e materiais próprios; confirmar motivação pessoal antes de gravar.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe real, sentado em ambiente silencioso, B-roll de livros e materiais próprios; confirmar motivação pessoal antes de gravar. Estética natural, limpa, contraste legível, espaço negativo para o título “Por que escolhi a Nutrição?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe real, sentado em ambiente silencioso, B-roll de livros e materiais próprios; confirmar motivação pessoal antes de gravar. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–6s: O que me trouxe até a Nutrição? | 6–20s: Quero aproximar ciência e realidade, sem discursos prontos. | 20–35s: Educação e autonomia são valores que me orientam. | 35–45s: Quero ouvir o que você tem dificuldade de entender sobre alimentação.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–6s: O que me trouxe até a Nutrição?",
+      "6–20s: Quero aproximar ciência e realidade, sem discursos prontos.",
+      "20–35s: Educação e autonomia são valores que me orientam.",
+      "35–45s: Quero ouvir o que você tem dificuldade de entender sobre alimentação."
+    ],
+    "story": "Bastidor de gravação e caixa de sugestões de temas.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      }
+    ],
+    "pendencias": "Validar a motivação pessoal e a fala em primeira pessoa com Luis Felipe; roteiro sugerido, não transcrição. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

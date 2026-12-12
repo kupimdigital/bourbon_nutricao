@@ -1,0 +1,55 @@
+{
+  "id": "BN-P098",
+  "titulo": "Como experimentar uma refeição com menos distrações",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Velocidade e atenção",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-024",
+  "data": "2027-02-10",
+  "hora": "19:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Uma refeição sem notificações",
+    "legenda": "Você não precisa abandonar o celular para sempre. Se quiser experimentar, coloque-o de lado durante parte de uma refeição e repare no ambiente, nas texturas e no sabor. A proposta é perceber a experiência, e não criar mais uma obrigação alimentar. Se não der certo hoje, tudo bem.\n\nTeste quando puder e conte se percebeu alguma diferença na experiência.\n\n#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "cta": "Teste quando puder e conte se percebeu alguma diferença na experiência.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe à mesa, close em ativar silencioso e pousar o celular fora do campo de visão.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe à mesa, close em ativar silencioso e pousar o celular fora do campo de visão. Estética natural, limpa, contraste legível, espaço negativo para o título “Uma refeição sem notificações”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe à mesa, close em ativar silencioso e pousar o celular fora do campo de visão. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Quanto da sua refeição é acompanhada por notificações? | 5–18s: Experimente silenciar o celular por alguns minutos. | 18–30s: Repare no sabor, na textura e na conversa. | 30–40s: Não é regra, é uma experiência.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Quanto da sua refeição é acompanhada por notificações?",
+      "5–18s: Experimente silenciar o celular por alguns minutos.",
+      "18–30s: Repare no sabor, na textura e na conversa.",
+      "30–40s: Não é regra, é uma experiência."
+    ],
+    "story": "Enquete: celular à mesa? Quase sempre / Às vezes.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

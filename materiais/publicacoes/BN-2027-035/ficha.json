@@ -1,0 +1,50 @@
+{
+  "id": "BN-P152",
+  "titulo": "Obesidade como condição multifatorial: uma introdução",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Compreensão da obesidade",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-035",
+  "data": "2027-03-01",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Obesidade: um olhar mais amplo",
+    "legenda": "Quando falamos de obesidade, precisamos considerar mais do que a alimentação isoladamente. História de saúde, genética, ambiente, acesso a cuidados, sono e aspectos sociais podem fazer parte do quadro. Por isso, o tratamento é individualizado e pode envolver diferentes profissionais. Respeito deve estar presente em qualquer etapa.\n\nCompartilhe informação sem estigma.\n\n#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "cta": "Compartilhe informação sem estigma.",
+    "hashtags": "#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe em plano médio, B-roll ilustrado de sono, ambiente e equipe de cuidado, sem imagens de antes e depois.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe em plano médio, B-roll ilustrado de sono, ambiente e equipe de cuidado, sem imagens de antes e depois. Estética natural, limpa, contraste legível, espaço negativo para o título “Obesidade: um olhar mais amplo”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe em plano médio, B-roll ilustrado de sono, ambiente e equipe de cuidado, sem imagens de antes e depois. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Obesidade não tem uma única explicação. | 5–22s: Biologia, ambiente e contexto social podem contribuir. | 22–36s: O cuidado pode envolver diferentes profissionais. | 36–48s: Não é uma questão de valor pessoal.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Obesidade não tem uma única explicação.",
+      "5–22s: Biologia, ambiente e contexto social podem contribuir.",
+      "22–36s: O cuidado pode envolver diferentes profissionais.",
+      "36–48s: Não é uma questão de valor pessoal."
+    ],
+    "story": "Quiz: cuidado pode envolver várias áreas? Sim / Não.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "BN-P119",
+  "titulo": "Por que não existe um número universal de mastigações",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Consciência e autonomia",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-028",
+  "data": "2027-02-17",
+  "hora": "19:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Mastigar quantas vezes?",
+    "legenda": "Você já ouviu que existe um número certo de mastigações para cada garfada? A velocidade de comer pode influenciar a experiência da refeição, mas a textura dos alimentos e o conforto individual mudam bastante. Não há uma contagem universal que sirva como regra. Experimente um ritmo confortável, respeitando eventuais dificuldades de mastigação ou deglutição.\n\nCompartilhe com quem já tentou contar cada mastigação.\n\n#BourbonNutrição #ComportamentoAlimentar #SemTerrorismoNutricional #EducaçãoAlimentar",
+    "cta": "Compartilhe com quem já tentou contar cada mastigação.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #SemTerrorismoNutricional #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe com pedaços de alimentos de texturas diferentes, sem demonstração clínica de deglutição.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe com pedaços de alimentos de texturas diferentes, sem demonstração clínica de deglutição. Estética natural, limpa, contraste legível, espaço negativo para o título “Mastigar quantas vezes?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe com pedaços de alimentos de texturas diferentes, sem demonstração clínica de deglutição. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Preciso mastigar exatamente 30 vezes? | 5–17s: Alimentos têm texturas diferentes, e pessoas também têm necessidades diferentes. | 17–31s: Estudos investigam velocidade, não uma regra universal. | 31–42s: Priorize conforto e, se houver dificuldade, procure avaliação.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Preciso mastigar exatamente 30 vezes?",
+      "5–17s: Alimentos têm texturas diferentes, e pessoas também têm necessidades diferentes.",
+      "17–31s: Estudos investigam velocidade, não uma regra universal.",
+      "31–42s: Priorize conforto e, se houver dificuldade, procure avaliação."
+    ],
+    "story": "Quiz: existe contagem universal? Não / Sim.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Robinson et al. A systematic review and meta-analysis examining the effect of eating rate on energy intake and hunger (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+        "uso": "Velocidade da alimentação; não estabelece número ideal de mastigações."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

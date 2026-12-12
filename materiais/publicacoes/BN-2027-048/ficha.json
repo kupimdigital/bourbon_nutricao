@@ -1,0 +1,55 @@
+{
+  "id": "BN-P168",
+  "titulo": "Preservação muscular durante o emagrecimento: visão geral",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Composição corporal",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-048",
+  "data": "2027-03-24",
+  "hora": "19:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Preservação muscular e emagrecimento",
+    "legenda": "Durante o emagrecimento, a composição corporal e a função muscular merecem atenção. Alimentação suficiente e adequada, incluindo proteínas conforme necessidade, e atividade física orientada por profissional habilitado podem integrar o cuidado. As estratégias variam conforme idade, condição clínica e tratamento. Não há uma meta proteica universal.\n\nSalve para conversar com sua equipe sobre composição corporal.\n\n#BourbonNutrição #Obesidade #Proteínas #EducaçãoAlimentar",
+    "cta": "Salve para conversar com sua equipe sobre composição corporal.",
+    "hashtags": "#BourbonNutrição #Obesidade #Proteínas #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe com ilustração neutra de músculo e alimentos fontes de proteína, sem poses de transformação corporal.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe com ilustração neutra de músculo e alimentos fontes de proteína, sem poses de transformação corporal. Estética natural, limpa, contraste legível, espaço negativo para o título “Preservação muscular e emagrecimento”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe com ilustração neutra de músculo e alimentos fontes de proteína, sem poses de transformação corporal. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Emagrecer não significa olhar apenas para a balança. | 5–18s: Massa e função muscular também importam. | 18–32s: Alimentação e atividade física podem fazer parte da estratégia. | 32–45s: Quantidades e exercícios devem ser individualizados.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Emagrecer não significa olhar apenas para a balança.",
+      "5–18s: Massa e função muscular também importam.",
+      "18–32s: Alimentação e atividade física podem fazer parte da estratégia.",
+      "32–45s: Quantidades e exercícios devem ser individualizados."
+    ],
+    "story": "Quiz: o peso conta toda a história da composição corporal? Não / Sim.",
+    "referencias": [
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos."
+      },
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

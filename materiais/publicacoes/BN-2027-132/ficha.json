@@ -1,0 +1,54 @@
+{
+  "id": "BN-P023",
+  "titulo": "Nosso compromisso com uma comunicação sem culpa",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Qualidade e confiança",
+  "publico": "Todos",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Arte estática",
+  "serie": "Bastidores da Nutrição",
+  "objetivo": "Confiança",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-132",
+  "data": "2027-08-18",
+  "hora": "19:00",
+  "mes": 8,
+  "trimestre": 3,
+  "tema_mes": "Nutrição baseada em ciência",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Comunicar sem culpa",
+    "legenda": "A Bourbon pretende explicar alimentação sem ridicularizar corpos ou escolhas. Orientação pode ser clara e técnica sem recorrer ao medo. Nosso compromisso editorial é respeitar a autonomia e os limites da atuação profissional.\n\nCompartilhe se esse tipo de comunicação faz sentido para você.\n\n#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #ConstânciaNãoPerfeição",
+    "cta": "Compartilhe se esse tipo de comunicação faz sentido para você.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #ConstânciaNãoPerfeição",
+    "direcao_arte": "Arte tipográfica em creme, monograma oficial e linha terracota. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Comunicar sem culpa”. Arte tipográfica em creme, monograma oficial e linha terracota. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Comunicar sem culpa",
+      "A Bourbon pretende explicar alimentação sem ridicularizar corpos ou escolhas.",
+      "Compartilhe se esse tipo de comunicação faz sentido para você."
+    ],
+    "story": "Caixa de perguntas: Compartilhe se esse tipo de comunicação faz sentido para você. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Comunicar sem culpa. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Lei nº 8.234/1991, art. 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/1989_1994/l8234.htm",
+        "uso": "Exercício e designação profissional condicionados à inscrição regular. Aplicação nesta pauta: Comunicar sem culpa. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

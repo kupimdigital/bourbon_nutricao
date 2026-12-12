@@ -1,0 +1,50 @@
+{
+  "id": "BN-P078",
+  "titulo": "A segunda-feira perfeita que nunca chega",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Constância",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-018",
+  "data": "2027-01-31",
+  "hora": "18:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "A segunda-feira perfeita",
+    "legenda": "O personagem tem um plano: começar na segunda, desde que acorde cedo, tenha tempo e a geladeira esteja perfeita. A segunda passa. A próxima também. Talvez o problema seja esperar condições ideais. Escolher uma pequena ação hoje pode ser mais viável do que esperar um dia sem imprevistos.\n\nEnvie para aquele amigo que sempre começa na próxima segunda.\n\n#BourbonNutrição #HábitosAlimentares #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Envie para aquele amigo que sempre começa na próxima segunda.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Stickman diante de calendário cujas segundas passam, geladeira e lista simples.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Stickman diante de calendário cujas segundas passam, geladeira e lista simples. Estética natural, limpa, contraste legível, espaço negativo para o título “A segunda-feira perfeita”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Stickman diante de calendário cujas segundas passam, geladeira e lista simples. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–5s: Segunda eu começo! | 5–12s: Surge um imprevisto, calendário vira. | 12–19s: Outra segunda, outro adiamento. | 19–28s: Personagem escolhe uma ação simples hoje: não precisa ser perfeito.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Segunda eu começo!",
+      "5–12s: Surge um imprevisto, calendário vira.",
+      "12–19s: Outra segunda, outro adiamento.",
+      "19–28s: Personagem escolhe uma ação simples hoje: não precisa ser perfeito."
+    ],
+    "story": "Enquete: você também espera segunda? Já fiz isso / Hoje eu tento.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "BN-P121",
+  "titulo": "A garrafa de água esquecida durante o expediente",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Organização diária",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-011",
+  "data": "2027-01-18",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "A garrafa que passou o dia intacta",
+    "legenda": "O plano era beber água ao longo do expediente. A garrafa, porém, virou decoração da mesa. Se essa cena parece familiar, teste deixá-la ao alcance das mãos e criar lembretes associados às pausas. A ideia não é cumprir uma quantidade fixa para todo mundo, e sim facilitar o acesso à água.\n\nMarque quem tem uma garrafa que trabalha mais do que ele.\n\n#BourbonNutrição #Hidratação #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Marque quem tem uma garrafa que trabalha mais do que ele.",
+    "hashtags": "#BourbonNutrição #Hidratação #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Personagem de palito com laptop e garrafa visível, humor de repetição, relógio avança, final com pausa.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Personagem de palito com laptop e garrafa visível, humor de repetição, relógio avança, final com pausa. Estética natural, limpa, contraste legível, espaço negativo para o título “A garrafa que passou o dia intacta”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Personagem de palito com laptop e garrafa visível, humor de repetição, relógio avança, final com pausa. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–5s: Personagem coloca a garrafa na mesa, animado. | 5–12s: Trabalha, atende chamadas, relógio avança. | 12–18s: Olha a garrafa intacta com surpresa. | 18–25s: Dia seguinte, faz uma pausa e bebe água |  texto: facilite o acesso.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Personagem coloca a garrafa na mesa, animado.",
+      "5–12s: Trabalha, atende chamadas, relógio avança.",
+      "12–18s: Olha a garrafa intacta com surpresa.",
+      "18–25s: Dia seguinte, faz uma pausa e bebe água",
+      " texto: facilite o acesso."
+    ],
+    "story": "Enquete divertida: sua garrafa é decoração? Às vezes / Demais.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

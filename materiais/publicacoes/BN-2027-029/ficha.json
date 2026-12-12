@@ -1,0 +1,53 @@
+{
+  "id": "BN-P118",
+  "titulo": "Uma pausa à mesa: convite à percepção do momento",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Consciência e autonomia",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Fotografia",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-029",
+  "data": "2027-02-19",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Uma pausa à mesa",
+    "legenda": "Às vezes, a refeição é mais um item da lista de tarefas. Quando houver espaço, experimente sentar em um lugar confortável, olhar o prato e perceber os primeiros sabores. Não é uma técnica obrigatória nem um teste de autocontrole. É só uma forma de dar atenção a um momento do dia.\n\nSalve este lembrete para uma refeição mais tranquila.\n\n#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "cta": "Salve este lembrete para uma refeição mais tranquila.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Foto real de mesa simples com luz de janela, pessoa de mãos relaxadas e prato cotidiano.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Foto real de mesa simples com luz de janela, pessoa de mãos relaxadas e prato cotidiano. Estética natural, limpa, contraste legível, espaço negativo para o título “Uma pausa à mesa”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Priorizar captação real; IA somente para referência de enquadramento ou apoio ilustrativo, nunca para representar pessoa ou local como real.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Uma pausa à mesa.",
+      "Perceber, sem julgar."
+    ],
+    "story": "Story com foto do almoço real e pergunta: qual detalhe da refeição chamou sua atenção?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

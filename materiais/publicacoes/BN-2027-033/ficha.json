@@ -1,0 +1,55 @@
+{
+  "id": "BN-P067",
+  "titulo": "Um exemplo de planejamento semanal flexível",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Planejamento",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-033",
+  "data": "2027-02-26",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Planejamento flexível",
+    "legenda": "Planejar a semana não exige um cardápio fechado para todos os dias. Você pode listar algumas refeições possíveis, conferir o que já tem em casa e deixar alternativas para mudanças de horário. A ideia é diminuir decisões de última hora sem perder liberdade para ajustar o plano.\n\nSalve para usar na próxima ida ao mercado.\n\n#BourbonNutrição #HábitosAlimentares #NutriçãoNaVidaReal #EducaçãoAlimentar",
+    "cta": "Salve para usar na próxima ida ao mercado.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #NutriçãoNaVidaReal #EducaçãoAlimentar",
+    "direcao_arte": "Foto real de agenda semanal com três ideias de refeição e espaço em branco, ingredientes ao lado.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Foto real de agenda semanal com três ideias de refeição e espaço em branco, ingredientes ao lado. Estética natural, limpa, contraste legível, espaço negativo para o título “Planejamento flexível”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Priorizar captação real; IA somente para referência de enquadramento ou apoio ilustrativo, nunca para representar pessoa ou local como real.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Ideias para a semana",
+      "Veja o que tem.",
+      "Escolha algumas opções.",
+      "Deixe espaço para imprevistos."
+    ],
+    "story": "Story: mostre três ideias de refeições e pergunte qual o público faria primeiro.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Portal do Servidor / Ministério da Saúde — Bons hábitos e planejamento ajudam na alimentação saudável",
+        "url": "https://www.gov.br/servidor/pt-br/assuntos/viverbem/saude-bucal-1/texto-tecnico-bons-habitos-e-planejamento-ajudam-na-alimentacao-saudavel",
+        "uso": "Planejamento e disponibilidade de alimentos."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

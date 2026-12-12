@@ -1,0 +1,68 @@
+{
+  "id": "BN-P291",
+  "titulo": "Probióticos e prebióticos: conceitos e diferenças",
+  "area": "Saúde intestinal",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Probióticos e alegações",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Ministério da Saúde; revisões em gastroenterologia e nutrição",
+  "codigo": "BN-2027-112",
+  "data": "2027-07-14",
+  "hora": "19:00",
+  "mes": 7,
+  "trimestre": 3,
+  "tema_mes": "Organização alimentar",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Probióticos e prebióticos: não são a mesma coisa",
+    "legenda": "Probióticos são microrganismos vivos que, em quantidades adequadas, conferem benefício demonstrado ao hospedeiro. Prebióticos são substratos utilizados seletivamente por microrganismos do hospedeiro, com benefício à saúde. Nem todo fermentado é probiótico e nem toda fibra é prebiótica.\n\nSalve para lembrar a diferença entre os termos.\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeIntestinal #BourbonExplica",
+    "cta": "Salve para lembrar a diferença entre os termos.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeIntestinal #BourbonExplica",
+    "direcao_arte": "Dois painéis de microrganismos e substratos, sem marcas de suplementos. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Probióticos e prebióticos: não são a mesma coisa”. Dois painéis de microrganismos e substratos, sem marcas de suplementos. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Probióticos e prebióticos: não são a mesma coisa",
+      "Probióticos são microrganismos vivos que, em quantidades adequadas, conferem benefício demonstrado ao hospedeiro.",
+      "Prebióticos são substratos utilizados seletivamente por microrganismos do hospedeiro, com benefício à saúde.",
+      "Nem todo fermentado é probiótico e nem toda fibra é prebiótica.",
+      "Salve para lembrar a diferença entre os termos."
+    ],
+    "story": "Quiz: verdadeiro ou falso? Probióticos são microrganismos vivos que, em quantidades adequadas, conferem benefício demonstrado ao hospedeiro. Resposta: verdadeiro. Explique com a ficha do feed, sem aconselhamento individual.",
+    "referencias": [
+      {
+        "titulo": "ISAPP — Consensos sobre probióticos, prebióticos e fermentados",
+        "url": "https://isappscience.org/a-roundup-of-the-isapp-consensus-definitions-probiotics-prebiotics-synbiotics-postbiotics-and-fermented-foods/",
+        "uso": "Definições e limites de aplicação; verificar os consensos originais. Aplicação nesta pauta: Probióticos e prebióticos: não são a mesma coisa. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "ISAPP — Consenso sobre prebióticos (2017)",
+        "url": "https://www.nature.com/articles/nrgastro.2017.75",
+        "uso": "Definição de prebióticos; não extrapolar benefícios. Aplicação nesta pauta: Probióticos e prebióticos: não são a mesma coisa. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "ISAPP — Consenso sobre probióticos (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24912386/",
+        "uso": "Definição de probióticos e necessidade de benefício demonstrado. Aplicação nesta pauta: Probióticos e prebióticos: não são a mesma coisa. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Dois painéis de microrganismos e substratos, sem marcas de suplementos. Foco específico: Probióticos e prebióticos: não são a mesma coisa Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Dois painéis de microrganismos e substratos, sem marcas de suplementos. Foco específico: Probióticos são microrganismos vivos que, em quantidades adequadas, conferem benefício demonstrado ao hospedeiro. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Dois painéis de microrganismos e substratos, sem marcas de suplementos. Foco específico: Prebióticos são substratos utilizados seletivamente por microrganismos do hospedeiro, com benefício à saúde. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Dois painéis de microrganismos e substratos, sem marcas de suplementos. Foco específico: Nem todo fermentado é probiótico e nem toda fibra é prebiótica. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Dois painéis de microrganismos e substratos, sem marcas de suplementos. Foco específico: Salve para lembrar a diferença entre os termos. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "BN-P122",
+  "titulo": "Como distribuir momentos de hidratação ao longo do dia",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Organização diária",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Nutrição na Vida Real",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-023",
+  "data": "2027-02-08",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Hidratação distribuída no dia",
+    "legenda": "Organizar oportunidades para beber água pode ajudar quem passa muito tempo ocupado. Pense em momentos acessíveis: antes de sair, nas pausas e ao chegar em casa. A quantidade necessária varia; não imponha uma meta igual à de outra pessoa. Em caso de restrição de líquidos, siga a recomendação da equipe que acompanha você.\n\nSalve as ideias e adapte à sua rotina.\n\n#BourbonNutrição #Hidratação #EducaçãoAlimentar",
+    "cta": "Salve as ideias e adapte à sua rotina.",
+    "hashtags": "#BourbonNutrição #Hidratação #EducaçãoAlimentar",
+    "direcao_arte": "Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos. Estética natural, limpa, contraste legível, espaço negativo para o título “Hidratação distribuída no dia”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Hidratação ao longo do dia.",
+      "Manhã: deixe água disponível.",
+      "Expediente: aproveite pausas.",
+      "Deslocamentos: leve uma garrafa quando possível.",
+      "Em casa: mantenha acesso fácil.",
+      "Necessidades variam. Adapte à sua orientação."
+    ],
+    "story": "Quiz: todos precisam da mesma quantidade de água? Não / Sim.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos. Foco visual no conceito: Hidratação ao longo do dia. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos. Foco visual no conceito: Manhã: deixe água disponível. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos. Foco visual no conceito: Expediente: aproveite pausas. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos. Foco visual no conceito: Deslocamentos: leve uma garrafa quando possível. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos. Foco visual no conceito: Em casa: mantenha acesso fácil. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Linha do tempo ilustrada com manhã, tarde e noite, copo e garrafa, sem volumes fixos. Foco visual no conceito: Necessidades variam. Adapte à sua orientação. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

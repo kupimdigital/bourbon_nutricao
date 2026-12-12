@@ -1,0 +1,60 @@
+{
+  "id": "BN-P186",
+  "titulo": "Quem tem diabetes precisa excluir todos os carboidratos?",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Carboidratos",
+  "publico": "Saúde metabólica",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-046",
+  "data": "2027-03-21",
+  "hora": "18:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Diabetes: preciso excluir carboidratos?",
+    "legenda": "Não existe uma exigência universal de eliminar todos os carboidratos para pessoas com diabetes. Qualidade, quantidade, distribuição ao longo do dia e tratamento em uso podem influenciar as orientações. Alimentos como feijão, frutas e cereais podem integrar estratégias individualizadas. Mudanças importantes devem ser discutidas com a equipe, especialmente se houver risco de hipoglicemia.\n\nCompartilhe informação sem criar medo de alimentos.\n\n#BourbonNutrição #Diabetes #Carboidratos #EducaçãoAlimentar",
+    "cta": "Compartilhe informação sem criar medo de alimentos.",
+    "hashtags": "#BourbonNutrição #Diabetes #Carboidratos #EducaçãoAlimentar",
+    "direcao_arte": "Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos. Estética natural, limpa, contraste legível, espaço negativo para o título “Diabetes: preciso excluir carboidratos?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Diabetes exige excluir todos os carboidratos?",
+      "Não existe uma regra universal.",
+      "Tipo e quantidade merecem atenção.",
+      "Tratamento e rotina influenciam as escolhas.",
+      "Mudanças devem ser avaliadas pela equipe.",
+      "Informação, não medo."
+    ],
+    "story": "Quiz: carboidrato é automaticamente proibido? Não / Sim.",
+    "referencias": [
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos. Foco visual no conceito: Diabetes exige excluir todos os carboidratos? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos. Foco visual no conceito: Não existe uma regra universal. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos. Foco visual no conceito: Tipo e quantidade merecem atenção. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos. Foco visual no conceito: Tratamento e rotina influenciam as escolhas. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos. Foco visual no conceito: Mudanças devem ser avaliadas pela equipe. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Carrossel de alimentos com carboidratos e diferentes refeições, sem ranking de proibidos. Foco visual no conceito: Informação, não medo. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

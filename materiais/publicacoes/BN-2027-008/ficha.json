@@ -1,0 +1,58 @@
+{
+  "id": "BN-P151",
+  "titulo": "Por que obesidade não se resume à força de vontade",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Compreensão da obesidade",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-008",
+  "data": "2027-01-13",
+  "hora": "19:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Obesidade não é falta de força de vontade",
+    "legenda": "A obesidade envolve fatores biológicos, ambientais, sociais e comportamentais. Reduzir tudo a disciplina ignora parte importante dessa complexidade e pode reforçar o preconceito. O cuidado deve considerar saúde, contexto e necessidades individuais, sem humilhação. Não existe uma única trajetória de tratamento válida para todos.\n\nCompartilhe para ajudar a construir uma conversa mais respeitosa.\n\n#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "cta": "Compartilhe para ajudar a construir uma conversa mais respeitosa.",
+    "hashtags": "#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "direcao_arte": "Ilustração editorial de pessoas diversas em cenário cotidiano, círculos representando ambiente, biologia e acesso a cuidados, sem balança.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Ilustração editorial de pessoas diversas em cenário cotidiano, círculos representando ambiente, biologia e acesso a cuidados, sem balança. Estética natural, limpa, contraste legível, espaço negativo para o título “Obesidade não é falta de força de vontade”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Obesidade não é uma falha moral.",
+      "Biologia e história de saúde importam.",
+      "Ambiente e acesso a alimentos importam.",
+      "Rotina e condições sociais também.",
+      "Cuidado exige respeito e avaliação individual."
+    ],
+    "story": "Quiz: obesidade tem uma única causa? Não / Sim. Resposta: não.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/5: Ilustração editorial de pessoas diversas em cenário cotidiano, círculos representando ambiente, biologia e acesso a cuidados, sem balança. Foco visual no conceito: Obesidade não é uma falha moral. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/5: Ilustração editorial de pessoas diversas em cenário cotidiano, círculos representando ambiente, biologia e acesso a cuidados, sem balança. Foco visual no conceito: Biologia e história de saúde importam. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/5: Ilustração editorial de pessoas diversas em cenário cotidiano, círculos representando ambiente, biologia e acesso a cuidados, sem balança. Foco visual no conceito: Ambiente e acesso a alimentos importam. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/5: Ilustração editorial de pessoas diversas em cenário cotidiano, círculos representando ambiente, biologia e acesso a cuidados, sem balança. Foco visual no conceito: Rotina e condições sociais também. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/5: Ilustração editorial de pessoas diversas em cenário cotidiano, círculos representando ambiente, biologia e acesso a cuidados, sem balança. Foco visual no conceito: Cuidado exige respeito e avaliação individual. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BN-P415",
+  "titulo": "O personagem que achava que precisava fugir da festa junina",
+  "area": "Receitas e alimentação regional",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "São João e cultura",
+  "publico": "Rotina e organização",
+  "prioridade": "Reserva",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; TACO/TBCA; segurança alimentar",
+  "codigo": "BN-2027-095",
+  "data": "2027-06-14",
+  "hora": "12:00",
+  "mes": 6,
+  "trimestre": 2,
+  "tema_mes": "Alimentação regional e vida real",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O personagem que quase perdeu o São João",
+    "legenda": "O personagem recebe convite e imagina uma placa de alimentos proibidos. Ao chegar, percebe que pode conversar, dançar e escolher o que deseja comer. Ele participa da festa sem compensações; necessidades clínicas continuam individuais.\n\nMarque quem gosta de uma festa junina sem cobranças.\n\n#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #NutriçãoDePalito",
+    "cta": "Marque quem gosta de uma festa junina sem cobranças.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #NutriçãoDePalito",
+    "direcao_arte": "Stickman com chapéu de palha, convite e bandeirolas, humor sobre regras. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “O personagem que quase perdeu o São João”. Stickman com chapéu de palha, convite e bandeirolas, humor sobre regras. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Stickman com chapéu de palha, convite e bandeirolas, humor sobre regras. Personagem de palito consistente, humor sobre a situação, sem estigmatizar corpos ou doenças. Sequência: 0–4s: abertura — O personagem que quase perdeu o São João | 4–17s: Narração e ação do personagem — O personagem recebe convite e imagina uma placa de alimentos proibidos. | 17–30s: Narração e ação do personagem — Ao chegar, percebe que pode conversar, dançar e escolher o que deseja comer. | 30–45s: Narração e ação do personagem — Ele participa da festa sem compensações; necessidades clínicas continuam individuais. | 45–50s: fechamento — Marque quem gosta de uma festa junina sem cobranças.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — O personagem que quase perdeu o São João",
+      "4–17s: Narração e ação do personagem — O personagem recebe convite e imagina uma placa de alimentos proibidos.",
+      "17–30s: Narração e ação do personagem — Ao chegar, percebe que pode conversar, dançar e escolher o que deseja comer.",
+      "30–45s: Narração e ação do personagem — Ele participa da festa sem compensações; necessidades clínicas continuam individuais.",
+      "45–50s: fechamento — Marque quem gosta de uma festa junina sem cobranças."
+    ],
+    "story": "Caixa de perguntas: Marque quem gosta de uma festa junina sem cobranças. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: O personagem que quase perdeu o São João. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso. Aplicação nesta pauta: O personagem que quase perdeu o São João. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

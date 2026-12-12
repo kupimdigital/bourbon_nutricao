@@ -1,0 +1,55 @@
+{
+  "id": "BN-P157",
+  "titulo": "Por que o peso pode variar ao longo do tempo",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Expectativas",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-040",
+  "data": "2027-03-10",
+  "hora": "19:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O peso não é uma linha reta",
+    "legenda": "O peso corporal pode variar em diferentes momentos, inclusive por mudanças na quantidade de líquidos e no conteúdo do trato digestivo. Uma medida isolada não descreve toda a saúde nem permite concluir o que aconteceu com a gordura corporal. A interpretação deve considerar a trajetória e a avaliação individual.\n\nSalve para lembrar de não tirar conclusões a partir de uma medida isolada.\n\n#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "cta": "Salve para lembrar de não tirar conclusões a partir de uma medida isolada.",
+    "hashtags": "#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe com gráfico ilustrativo de linha ondulada sem números; evitar pesagem real e imagens de corpo.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe com gráfico ilustrativo de linha ondulada sem números; evitar pesagem real e imagens de corpo. Estética natural, limpa, contraste legível, espaço negativo para o título “O peso não é uma linha reta”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe com gráfico ilustrativo de linha ondulada sem números; evitar pesagem real e imagens de corpo. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: O peso de hoje pode ser diferente do de ontem. | 5–19s: Líquidos e conteúdo digestivo podem influenciar medidas. | 19–33s: Uma medida não explica toda a composição corporal. | 33–43s: Avalie tendências e contexto com a equipe.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: O peso de hoje pode ser diferente do de ontem.",
+      "5–19s: Líquidos e conteúdo digestivo podem influenciar medidas.",
+      "19–33s: Uma medida não explica toda a composição corporal.",
+      "33–43s: Avalie tendências e contexto com a equipe."
+    ],
+    "story": "Quiz: uma medida isolada mostra toda a saúde? Não / Sim.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      },
+      {
+        "titulo": "Cleveland Clinic — Why Does My Weight Fluctuate So Much? (2024)",
+        "url": "https://health.clevelandclinic.org/weight-fluctuations",
+        "uso": "Líquidos, digestão e variação do peso; fonte educativa complementar."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

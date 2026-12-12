@@ -1,0 +1,63 @@
+{
+  "id": "BN-P161",
+  "titulo": "Por que dietas muito restritivas podem ser difíceis de manter",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Alimentação e tratamento",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-157",
+  "data": "2027-10-01",
+  "hora": "12:00",
+  "mes": 10,
+  "trimestre": 4,
+  "tema_mes": "Tratamento da obesidade e suporte nutricional",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Restrições que não cabem na vida",
+    "legenda": "Uma estratégia muito rígida pode criar dificuldades em viagens, trabalho e convívio. A adequação nutricional e as necessidades clínicas precisam ser consideradas antes de excluir alimentos. Busque alternativas que possam ser sustentadas e ajustadas em acompanhamento.\n\nQual regra alimentar você acha difícil manter?\n\n#BourbonNutrição #EducaçãoAlimentar #CuidadoNaObesidade #BourbonExplica",
+    "cta": "Qual regra alimentar você acha difícil manter?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #CuidadoNaObesidade #BourbonExplica",
+    "direcao_arte": "Agenda apertada, prato e caminhos flexíveis sem fita métrica. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Restrições que não cabem na vida”. Agenda apertada, prato e caminhos flexíveis sem fita métrica. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Restrições que não cabem na vida",
+      "Uma estratégia muito rígida pode criar dificuldades em viagens, trabalho e convívio.",
+      "A adequação nutricional e as necessidades clínicas precisam ser consideradas antes de excluir alimentos.",
+      "Busque alternativas que possam ser sustentadas e ajustadas em acompanhamento.",
+      "Qual regra alimentar você acha difícil manter?"
+    ],
+    "story": "Caixa de perguntas: Qual regra alimentar você acha difícil manter? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: Restrições que não cabem na vida. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Restrições que não cabem na vida. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Agenda apertada, prato e caminhos flexíveis sem fita métrica. Foco específico: Restrições que não cabem na vida Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Agenda apertada, prato e caminhos flexíveis sem fita métrica. Foco específico: Uma estratégia muito rígida pode criar dificuldades em viagens, trabalho e convívio. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Agenda apertada, prato e caminhos flexíveis sem fita métrica. Foco específico: A adequação nutricional e as necessidades clínicas precisam ser consideradas antes de excluir alimentos. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Agenda apertada, prato e caminhos flexíveis sem fita métrica. Foco específico: Busque alternativas que possam ser sustentadas e ajustadas em acompanhamento. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Agenda apertada, prato e caminhos flexíveis sem fita métrica. Foco específico: Qual regra alimentar você acha difícil manter? Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

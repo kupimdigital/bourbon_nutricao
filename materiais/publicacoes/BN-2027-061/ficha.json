@@ -1,0 +1,58 @@
+{
+  "id": "BN-P189",
+  "titulo": "Frutas e diabetes: como abordar dúvidas sem regras universais",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Carboidratos",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-061",
+  "data": "2027-04-16",
+  "hora": "12:00",
+  "mes": 4,
+  "trimestre": 2,
+  "tema_mes": "Saúde metabólica e prevenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Fruta e diabetes: sem lista de proibidos",
+    "legenda": "Frutas inteiras fornecem carboidratos e outros componentes, como fibras. A quantidade e a forma de consumo podem influenciar a resposta glicêmica. A escolha deve considerar o plano individual, sem excluir frutas por uma regra genérica.\n\nCompartilhe para reduzir o medo de frutas.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "cta": "Compartilhe para reduzir o medo de frutas.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "direcao_arte": "Fruteira com manga, mamão e laranja; comparar fruta inteira e suco sem equivalências. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Fruta e diabetes: sem lista de proibidos”. Fruteira com manga, mamão e laranja; comparar fruta inteira e suco sem equivalências. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Fruta e diabetes: sem lista de proibidos",
+      "Frutas inteiras fornecem carboidratos e outros componentes, como fibras.",
+      "A quantidade e a forma de consumo podem influenciar a resposta glicêmica.",
+      "A escolha deve considerar o plano individual, sem excluir frutas por uma regra genérica.",
+      "Compartilhe para reduzir o medo de frutas."
+    ],
+    "story": "Caixa de perguntas: Compartilhe para reduzir o medo de frutas. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Fruta e diabetes: sem lista de proibidos. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Fruteira com manga, mamão e laranja; comparar fruta inteira e suco sem equivalências. Foco específico: Fruta e diabetes: sem lista de proibidos Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Fruteira com manga, mamão e laranja; comparar fruta inteira e suco sem equivalências. Foco específico: Frutas inteiras fornecem carboidratos e outros componentes, como fibras. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Fruteira com manga, mamão e laranja; comparar fruta inteira e suco sem equivalências. Foco específico: A quantidade e a forma de consumo podem influenciar a resposta glicêmica. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Fruteira com manga, mamão e laranja; comparar fruta inteira e suco sem equivalências. Foco específico: A escolha deve considerar o plano individual, sem excluir frutas por uma regra genérica. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Fruteira com manga, mamão e laranja; comparar fruta inteira e suco sem equivalências. Foco específico: Compartilhe para reduzir o medo de frutas. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

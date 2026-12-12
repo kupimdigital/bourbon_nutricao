@@ -1,0 +1,60 @@
+{
+  "id": "BN-P226",
+  "titulo": "Hidratação no tratamento medicamentoso: perguntas para discutir com a equipe",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Hidratação e desconfortos",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-025",
+  "data": "2027-02-12",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Hidratação durante tratamento médico",
+    "legenda": "Durante o tratamento medicamentoso da obesidade, mudanças no apetite e desconfortos digestivos podem dificultar a ingestão de líquidos. Vale conversar com a equipe sobre necessidades individuais, estratégias para manter a hidratação e sinais que merecem atenção. Vômitos persistentes ou dificuldade de manter líquidos exigem avaliação médica. Não altere o medicamento por conta própria.\n\nSalve estas perguntas para levar à equipe que acompanha seu tratamento.\n\n#BourbonNutrição #Hidratação #SaúdeMetabólica #EducaçãoAlimentar",
+    "cta": "Salve estas perguntas para levar à equipe que acompanha seu tratamento.",
+    "hashtags": "#BourbonNutrição #Hidratação #SaúdeMetabólica #EducaçãoAlimentar",
+    "direcao_arte": "Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos. Estética natural, limpa, contraste legível, espaço negativo para o título “Hidratação durante tratamento médico”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Em tratamento médico? Converse sobre hidratação.",
+      "Qual quantidade é adequada para mim?",
+      "Como lidar com dificuldade de beber?",
+      "Que sintomas exigem avaliação?",
+      "Se não consegue manter líquidos, procure atendimento.",
+      "Não ajuste doses por conta própria."
+    ],
+    "story": "Caixa temática: que dúvida geral sobre hidratação você quer ver explicada? Sem relatos clínicos pessoais.",
+    "referencias": [
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos."
+      }
+    ],
+    "pendencias": "Revisar sinais de alerta e orientar atendimento médico se a pessoa não consegue manter líquidos; não sugerir dose ou produto. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos. Foco visual no conceito: Em tratamento médico? Converse sobre hidratação. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos. Foco visual no conceito: Qual quantidade é adequada para mim? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos. Foco visual no conceito: Como lidar com dificuldade de beber? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos. Foco visual no conceito: Que sintomas exigem avaliação? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos. Foco visual no conceito: Se não consegue manter líquidos, procure atendimento. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Ilustração clínica neutra com copo de água e bloco de perguntas, sem embalagens ou marcas de medicamentos. Foco visual no conceito: Não ajuste doses por conta própria. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

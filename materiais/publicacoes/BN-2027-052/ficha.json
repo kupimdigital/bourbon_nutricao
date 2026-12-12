@@ -1,0 +1,50 @@
+{
+  "id": "BN-P028",
+  "titulo": "Pergunte ao Bourbon: apresentação do quadro",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Relação com o público",
+  "publico": "Todos",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Pergunte ao Bourbon",
+  "objetivo": "Confiança",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-052",
+  "data": "2027-03-31",
+  "hora": "19:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Pergunte ao Bourbon",
+    "legenda": "Quero abrir um espaço para conversar sobre dúvidas gerais de alimentação e saúde: mitos, organização, hábitos e conceitos científicos. Envie sugestões de temas para os próximos conteúdos. Questões individuais, diagnósticos, medicamentos e planos alimentares precisam de avaliação adequada e não serão respondidos como consulta por comentários ou stories.\n\nEnvie uma pergunta geral na caixa dos stories.\n\n#BourbonNutrição #EducaçãoAlimentar",
+    "cta": "Envie uma pergunta geral na caixa dos stories.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe real apresentando o quadro, espaço lateral para inserir perguntas fictícias, sem capturas de pacientes.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe real apresentando o quadro, espaço lateral para inserir perguntas fictícias, sem capturas de pacientes. Estética natural, limpa, contraste legível, espaço negativo para o título “Pergunte ao Bourbon”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe real apresentando o quadro, espaço lateral para inserir perguntas fictícias, sem capturas de pacientes. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Está no ar o Pergunte ao Bourbon! | 5–18s: Quais dúvidas gerais sobre alimentação você quer entender? | 18–32s: Vou selecionar assuntos para explicar com base em fontes confiáveis. | 32–45s: Perguntas individuais exigem avaliação. Envie sua sugestão nos stories.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Está no ar o Pergunte ao Bourbon!",
+      "5–18s: Quais dúvidas gerais sobre alimentação você quer entender?",
+      "18–32s: Vou selecionar assuntos para explicar com base em fontes confiáveis.",
+      "32–45s: Perguntas individuais exigem avaliação. Envie sua sugestão nos stories."
+    ],
+    "story": "Caixa: qual dúvida geral sobre alimentação você quer ver no próximo vídeo? Não envie exames, medicamentos ou dados pessoais.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

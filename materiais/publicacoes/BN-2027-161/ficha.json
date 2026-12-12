@@ -1,0 +1,58 @@
+{
+  "id": "BN-P216",
+  "titulo": "Redução do apetite: quando a alimentação merece atenção da equipe",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Ingestão alimentar",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-161",
+  "data": "2027-10-08",
+  "hora": "12:00",
+  "mes": 10,
+  "trimestre": 4,
+  "tema_mes": "Tratamento da obesidade e suporte nutricional",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Quando o apetite diminui",
+    "legenda": "Durante determinados tratamentos, comer ou beber o suficiente pode se tornar mais difícil. Observe mudanças persistentes na ingestão e sintomas que prejudiquem a alimentação. Comunique a equipe; dor intensa, vômitos persistentes ou incapacidade de manter líquidos exigem avaliação médica rápida.\n\nLeve dificuldades de alimentação à equipe que acompanha você.\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #BourbonExplica #CuidadoIndividualizado",
+    "cta": "Leve dificuldades de alimentação à equipe que acompanha você.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #BourbonExplica #CuidadoIndividualizado",
+    "direcao_arte": "Carrossel com diário de refeições, copo, conversa e sinal de alerta. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Quando o apetite diminui”. Carrossel com diário de refeições, copo, conversa e sinal de alerta. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Quando o apetite diminui",
+      "Durante determinados tratamentos, comer ou beber o suficiente pode se tornar mais difícil.",
+      "Observe mudanças persistentes na ingestão e sintomas que prejudiquem a alimentação.",
+      "Comunique a equipe; dor intensa, vômitos persistentes ou incapacidade de manter líquidos exigem avaliação médica rápida.",
+      "Leve dificuldades de alimentação à equipe que acompanha você."
+    ],
+    "story": "Caixa de perguntas: Leve dificuldades de alimentação à equipe que acompanha você. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos. Aplicação nesta pauta: Quando o apetite diminui. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Carrossel com diário de refeições, copo, conversa e sinal de alerta. Foco específico: Quando o apetite diminui Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Carrossel com diário de refeições, copo, conversa e sinal de alerta. Foco específico: Durante determinados tratamentos, comer ou beber o suficiente pode se tornar mais difícil. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Carrossel com diário de refeições, copo, conversa e sinal de alerta. Foco específico: Observe mudanças persistentes na ingestão e sintomas que prejudiquem a alimentação. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Carrossel com diário de refeições, copo, conversa e sinal de alerta. Foco específico: Comunique a equipe; dor intensa, vômitos persistentes ou incapacidade de manter líquidos exigem avaliação médica rápida. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Carrossel com diário de refeições, copo, conversa e sinal de alerta. Foco específico: Leve dificuldades de alimentação à equipe que acompanha você. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

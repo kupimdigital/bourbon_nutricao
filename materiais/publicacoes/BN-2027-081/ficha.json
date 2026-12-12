@@ -1,0 +1,56 @@
+{
+  "id": "BN-P190",
+  "titulo": "Digestão dos carboidratos e absorção da glicose",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Carboidratos",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Vídeo ilustrativo",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-081",
+  "data": "2027-05-21",
+  "hora": "12:00",
+  "mes": 5,
+  "trimestre": 2,
+  "tema_mes": "Comportamento e relação com a comida",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Do carboidrato à glicose",
+    "legenda": "A digestão de vários carboidratos começa na boca e continua no intestino delgado. A glicose absorvida pode entrar na circulação. A regulação posterior envolve vários órgãos e hormônios; o desenho não representa todos os carboidratos.\n\nCompartilhe com quem gosta de fisiologia visual.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "cta": "Compartilhe com quem gosta de fisiologia visual.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "direcao_arte": "Animação boca, intestino delgado e vasos com setas simples. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Do carboidrato à glicose”. Animação boca, intestino delgado e vasos com setas simples. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Animação boca, intestino delgado e vasos com setas simples. Ilustração animada com anatomia e setas revisadas, sem simulação enganosa de exame. Sequência: 0–4s: abertura — Do carboidrato à glicose | 4–17s: Narração com animação conceitual — A digestão de vários carboidratos começa na boca e continua no intestino delgado. | 17–30s: Narração com animação conceitual — A glicose absorvida pode entrar na circulação. | 30–45s: Narração com animação conceitual — A regulação posterior envolve vários órgãos e hormônios; o desenho não representa todos os carboidratos. | 45–50s: fechamento — Compartilhe com quem gosta de fisiologia visual.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Do carboidrato à glicose",
+      "4–17s: Narração com animação conceitual — A digestão de vários carboidratos começa na boca e continua no intestino delgado.",
+      "17–30s: Narração com animação conceitual — A glicose absorvida pode entrar na circulação.",
+      "30–45s: Narração com animação conceitual — A regulação posterior envolve vários órgãos e hormônios; o desenho não representa todos os carboidratos.",
+      "45–50s: fechamento — Compartilhe com quem gosta de fisiologia visual."
+    ],
+    "story": "Caixa de perguntas: Compartilhe com quem gosta de fisiologia visual. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "NIDDK — Your Digestive System & How it Works",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+        "uso": "Fisiologia digestiva; complementar com referência anatômica específica para órgãos e vias. Aplicação nesta pauta: Do carboidrato à glicose. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Do carboidrato à glicose. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

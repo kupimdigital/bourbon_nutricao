@@ -1,0 +1,63 @@
+{
+  "id": "BN-P004",
+  "titulo": "Ciência, equilíbrio e constância: o que significam para a marca",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Lançamento",
+  "publico": "Todos",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-003",
+  "data": "2027-01-04",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Ciência, equilíbrio e constância",
+    "legenda": "Ciência significa buscar informações confiáveis. Equilíbrio significa considerar necessidades, preferências e contexto. Constância significa construir uma rotina que possa ser retomada quando surgem imprevistos. Esses três princípios guiam a proposta da Bourbon Nutrição. Não precisamos transformar cada refeição em um teste de perfeição.\n\nQual desses três princípios você mais precisa fortalecer hoje?\n\n#BourbonNutrição #HábitosAlimentares #EducaçãoAlimentar",
+    "cta": "Qual desses três princípios você mais precisa fortalecer hoje?",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #EducaçãoAlimentar",
+    "direcao_arte": "Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Estética natural, limpa, contraste legível, espaço negativo para o título “Ciência, equilíbrio e constância”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Três palavras, uma proposta",
+      "Ciência: conferir a informação antes de orientar",
+      "Equilíbrio: respeitar a realidade de cada pessoa",
+      "Constância: ajustar e retomar",
+      "O cuidado não exige perfeição."
+    ],
+    "story": "Enquete: qual parece mais difícil? Equilíbrio / Constância.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Três palavras, uma proposta . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Ciência: conferir a informação antes de orientar . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Equilíbrio: respeitar a realidade de cada pessoa . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Constância: ajustar e retomar . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: O cuidado não exige perfeição. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

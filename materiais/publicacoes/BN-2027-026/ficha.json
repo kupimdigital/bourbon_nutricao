@@ -1,0 +1,55 @@
+{
+  "id": "BN-P114",
+  "titulo": "Comer no automático enquanto olha o celular",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Gatilhos e contexto",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-026",
+  "data": "2027-02-14",
+  "hora": "18:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O celular comeu junto",
+    "legenda": "O personagem começou o almoço e, entre vídeos, mensagens e notificações, percebeu que quase não se lembra do sabor. Não é sobre proibir tecnologia, mas sobre criar espaço para a refeição. Quando for possível, experimente alguns minutos com menos estímulos e veja como se sente.\n\nMarque alguém que já deixou o almoço esfriar vendo vídeos.\n\n#BourbonNutrição #ComportamentoAlimentar #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Marque alguém que já deixou o almoço esfriar vendo vídeos.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Stickman com tela brilhante e ícones de notificações, prato sem exagero; cena final de pausa tranquila.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Stickman com tela brilhante e ícones de notificações, prato sem exagero; cena final de pausa tranquila. Estética natural, limpa, contraste legível, espaço negativo para o título “O celular comeu junto”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Stickman com tela brilhante e ícones de notificações, prato sem exagero; cena final de pausa tranquila. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–5s: Prato servido, celular na mão. | 5–13s: Notificações ocupam o quadro. | 13–19s: Personagem olha o prato, sem lembrar do sabor. | 19–27s: Silencia o aparelho e observa a refeição.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Prato servido, celular na mão.",
+      "5–13s: Notificações ocupam o quadro.",
+      "13–19s: Personagem olha o prato, sem lembrar do sabor.",
+      "19–27s: Silencia o aparelho e observa a refeição."
+    ],
+    "story": "Enquete: já se distraiu tanto que esqueceu o sabor? Sim / Não lembro.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

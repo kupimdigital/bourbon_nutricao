@@ -1,0 +1,54 @@
+{
+  "id": "BN-P079",
+  "titulo": "Um dia diferente não define toda a sua trajetória",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Constância",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Arte estática",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-208",
+  "data": "2027-12-29",
+  "hora": "19:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Um dia não define sua trajetória",
+    "legenda": "O ano foi feito de dias diferentes, não de uma sequência perfeita. Aprendizados e escolhas possíveis podem orientar o próximo ciclo. Retome o cuidado de forma gentil, respeitando necessidades e orientações individuais.\n\nQual aprendizado você deseja levar para o próximo ano?\n\n#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #ConstânciaNãoPerfeição",
+    "cta": "Qual aprendizado você deseja levar para o próximo ano?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #ConstânciaNãoPerfeição",
+    "direcao_arte": "Arte tipográfica Caslon em verde profundo, monograma e caminho terracota. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Um dia não define sua trajetória”. Arte tipográfica Caslon em verde profundo, monograma e caminho terracota. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Um dia não define sua trajetória",
+      "O ano foi feito de dias diferentes, não de uma sequência perfeita.",
+      "Qual aprendizado você deseja levar para o próximo ano?"
+    ],
+    "story": "Caixa de perguntas: Qual aprendizado você deseja levar para o próximo ano? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Um dia não define sua trajetória. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso. Aplicação nesta pauta: Um dia não define sua trajetória. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

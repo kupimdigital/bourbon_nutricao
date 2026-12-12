@@ -1,0 +1,64 @@
+{
+  "id": "BN-P056",
+  "titulo": "Como agendar seu primeiro atendimento na Bourbon",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Agendamento e relacionamento",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Arte estática",
+  "serie": "Institucional",
+  "objetivo": "Conversão",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-194",
+  "data": "2027-12-05",
+  "hora": "18:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Primeiro contato com a Bourbon",
+    "legenda": "O primeiro contato pode servir para esclarecer a modalidade de atendimento e disponibilidade. Confirme os canais oficiais, horários e identificação profissional antes de enviar informações. Não compartilhe exames ou dados de saúde em comentários públicos.\n\nConsulte o canal oficial após a liberação do atendimento.\n\n#BourbonNutrição #EducaçãoAlimentar #AcompanhamentoNutricional #ConstânciaNãoPerfeição",
+    "cta": "Consulte o canal oficial após a liberação do atendimento.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #AcompanhamentoNutricional #ConstânciaNãoPerfeição",
+    "direcao_arte": "Arte institucional com logo oficial e espaço para CRN, contato e horários confirmados; não inventar dados. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Primeiro contato com a Bourbon”. Arte institucional com logo oficial e espaço para CRN, contato e horários confirmados; não inventar dados. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Primeiro contato com a Bourbon",
+      "O primeiro contato pode servir para esclarecer a modalidade de atendimento e disponibilidade.",
+      "Consulte o canal oficial após a liberação do atendimento."
+    ],
+    "story": "Caixa de perguntas: Consulte o canal oficial após a liberação do atendimento. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Primeiro contato com a Bourbon. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Lei nº 8.234/1991, art. 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/1989_1994/l8234.htm",
+        "uso": "Exercício e designação profissional condicionados à inscrição regular. Aplicação nesta pauta: Primeiro contato com a Bourbon. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "CFN — Cadastro e-Nutricionista",
+        "url": "https://enutricionista.cfn.org.br/application/enutri/index",
+        "uso": "Confirmar cadastro para atendimento remoto antes de divulgar oferta efetiva."
+      },
+      {
+        "titulo": "CRN-8 — Perguntas frequentes sobre telenutrição",
+        "url": "https://crn8.org.br/perguntas-frequentes/",
+        "uso": "Orientação institucional sobre cadastro e telenutrição; confirmar aplicação com CRN-6."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe. WhatsApp, CRN, modalidade e horários não confirmados; preencher somente após validação.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

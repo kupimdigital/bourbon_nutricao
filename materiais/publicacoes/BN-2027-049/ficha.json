@@ -1,0 +1,60 @@
+{
+  "id": "BN-P041",
+  "titulo": "O que acontece em uma consulta de retorno",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Retornos",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-049",
+  "data": "2027-03-26",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O que acontece no retorno?",
+    "legenda": "O retorno é uma oportunidade para conversar sobre o que funcionou, quais obstáculos apareceram e quais ajustes fazem sentido. Medidas, sintomas e exames podem ser revisitados quando pertinentes. Na proposta de atendimento da Bourbon, o primeiro retorno é combinado entre 15 e 30 dias e os seguintes conforme necessidade, geralmente a cada 30 dias.\n\nSalve para entender a importância do acompanhamento.\n\n#BourbonNutrição #AcompanhamentoNutricional #EducaçãoAlimentar",
+    "cta": "Salve para entender a importância do acompanhamento.",
+    "hashtags": "#BourbonNutrição #AcompanhamentoNutricional #EducaçãoAlimentar",
+    "direcao_arte": "Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real. Estética natural, limpa, contraste legível, espaço negativo para o título “O que acontece no retorno?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Consulta de retorno: para que serve?",
+      "Conversar sobre o que aconteceu.",
+      "Revisar dificuldades e estratégias.",
+      "Reavaliar informações quando necessário.",
+      "Ajustar metas de forma conjunta.",
+      "Combinar o próximo contato."
+    ],
+    "story": "Caixa: o que você considera importante em um acompanhamento? Sem dados de saúde.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real. Foco visual no conceito: Consulta de retorno: para que serve? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real. Foco visual no conceito: Conversar sobre o que aconteceu. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real. Foco visual no conceito: Revisar dificuldades e estratégias. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real. Foco visual no conceito: Reavaliar informações quando necessário. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real. Foco visual no conceito: Ajustar metas de forma conjunta. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Mesa real com calendário, notas fictícias sem nomes e caneta, sem encenar consulta real. Foco visual no conceito: Combinar o próximo contato. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

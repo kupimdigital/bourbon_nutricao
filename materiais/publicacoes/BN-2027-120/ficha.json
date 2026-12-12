@@ -1,0 +1,56 @@
+{
+  "id": "BN-P081",
+  "titulo": "Quando o almoço atrasa: pensando em alternativas",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Imprevistos",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-120",
+  "data": "2027-07-28",
+  "hora": "19:00",
+  "mes": 7,
+  "trimestre": 3,
+  "tema_mes": "Organização alimentar",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O almoço atrasou. E agora?",
+    "legenda": "Observe o motivo do atraso e a próxima oportunidade de comer. Ter uma alternativa disponível pode reduzir a dependência de improviso. Se houver diabetes ou outra condição com risco associado ao atraso, siga o plano da equipe.\n\nPense em um plano B para seus dias mais imprevisíveis.\n\n#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #MinutoNutricional",
+    "cta": "Pense em um plano B para seus dias mais imprevisíveis.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #HábitosAlimentares #MinutoNutricional",
+    "direcao_arte": "Luis consulta agenda e mostra bolsa com alternativa alimentar. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “O almoço atrasou. E agora?”. Luis consulta agenda e mostra bolsa com alternativa alimentar. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis consulta agenda e mostra bolsa com alternativa alimentar. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — O almoço atrasou. E agora? | 4–17s: Fala de Luis Felipe em captação real — Observe o motivo do atraso e a próxima oportunidade de comer. | 17–30s: Fala de Luis Felipe em captação real — Ter uma alternativa disponível pode reduzir a dependência de improviso. | 30–45s: Fala de Luis Felipe em captação real — Se houver diabetes ou outra condição com risco associado ao atraso, siga o plano da equipe. | 45–50s: fechamento — Pense em um plano B para seus dias mais imprevisíveis.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — O almoço atrasou. E agora?",
+      "4–17s: Fala de Luis Felipe em captação real — Observe o motivo do atraso e a próxima oportunidade de comer.",
+      "17–30s: Fala de Luis Felipe em captação real — Ter uma alternativa disponível pode reduzir a dependência de improviso.",
+      "30–45s: Fala de Luis Felipe em captação real — Se houver diabetes ou outra condição com risco associado ao atraso, siga o plano da equipe.",
+      "45–50s: fechamento — Pense em um plano B para seus dias mais imprevisíveis."
+    ],
+    "story": "Caixa de perguntas: Pense em um plano B para seus dias mais imprevisíveis. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: O almoço atrasou. E agora?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: O almoço atrasou. E agora?. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

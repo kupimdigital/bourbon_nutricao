@@ -1,0 +1,50 @@
+{
+  "id": "BN-P123",
+  "titulo": "Como associar água a hábitos que você já possui",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Organização diária",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-010",
+  "data": "2027-01-17",
+  "hora": "18:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Água e os hábitos que você já tem",
+    "legenda": "Se lembrar de beber água é difícil, experimente associar a garrafa a algo que já acontece no seu dia: começar o expediente, fazer uma pausa ou chegar em casa. Não é preciso seguir um relógio perfeito. A necessidade de líquidos varia conforme a pessoa, o clima e a atividade; siga eventual orientação de restrição hídrica da sua equipe.\n\nEscolha um momento da sua rotina para testar essa ideia.\n\n#BourbonNutrição #Hidratação #HábitosAlimentares #EducaçãoAlimentar",
+    "cta": "Escolha um momento da sua rotina para testar essa ideia.",
+    "hashtags": "#BourbonNutrição #Hidratação #HábitosAlimentares #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe ao lado de garrafa real, três inserts de mesa de trabalho, pausa e bolsa.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe ao lado de garrafa real, três inserts de mesa de trabalho, pausa e bolsa. Estética natural, limpa, contraste legível, espaço negativo para o título “Água e os hábitos que você já tem”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe ao lado de garrafa real, três inserts de mesa de trabalho, pausa e bolsa. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–4s: Esquece de beber água? | 4–15s: Associe a um hábito que já existe. | 15–28s: Deixe a garrafa à vista ao chegar ao trabalho ou fazer uma pausa. | 28–40s: Adapte à sua necessidade e às orientações da sua equipe.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: Esquece de beber água?",
+      "4–15s: Associe a um hábito que já existe.",
+      "15–28s: Deixe a garrafa à vista ao chegar ao trabalho ou fazer uma pausa.",
+      "28–40s: Adapte à sua necessidade e às orientações da sua equipe."
+    ],
+    "story": "Enquete: em qual momento você mais esquece? Manhã / Tarde.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

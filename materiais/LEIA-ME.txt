@@ -1,0 +1,7 @@
+BOURBON NUTRIÇÃO • KIT VISUAL ANUAL 2027 — v9.2
+
+1.273 layouts em SVG e PNG, organizados por pauta. O manifesto associa cada story à data.
+Os novos PNGs são exportados em resolução nativa 1080 × 1350 ou 1080 × 1920. Os SVGs usam contornos vetoriais de texto para preservar a tipografia.
+Capas fotográficas e de reels com pessoa dependem de captação real. Storyboards estáticos não são vídeos. A animação MP4 original permanece no kit.
+As peças são rascunhos, não liberadas para publicação. Revisar conteúdo e confirmar habilitação profissional. Stickers devem ser inseridos no Instagram. Não há fotos novas de pessoas/consultório.
+O HTML principal é fornecido separadamente. A exportação em PNG no HTML usa renderização local do SVG.

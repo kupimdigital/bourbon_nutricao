@@ -1,0 +1,23 @@
+Texto por slide
+
+Três palavras, uma proposta
+
+Ciência: conferir a informação antes de orientar
+
+Equilíbrio: respeitar a realidade de cada pessoa
+
+Constância: ajustar e retomar
+
+O cuidado não exige perfeição.
+
+Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Estética natural, limpa, contraste legível, espaço negativo para o título “Ciência, equilíbrio e constância”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.
+
+Slide 1/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Três palavras, uma proposta . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.
+
+Slide 2/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Ciência: conferir a informação antes de orientar . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.
+
+Slide 3/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Equilíbrio: respeitar a realidade de cada pessoa . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.
+
+Slide 4/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: Constância: ajustar e retomar . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.
+
+Slide 5/5: Três naturezas-mortas: livro aberto, mesa de refeição e calendário com pequenas marcas. Foco visual no conceito: O cuidado não exige perfeição. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.

@@ -1,0 +1,48 @@
+{
+  "id": "BN-P008",
+  "titulo": "Uma rotina possível vale mais que um plano idealizado",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Valores",
+  "publico": "Todos",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-015",
+  "data": "2027-01-25",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O plano precisa caber na rotina",
+    "legenda": "Um plano ideal no papel pode não combinar com horários de trabalho, orçamento ou preferências. Pensar na realidade é parte do processo, não um detalhe. Antes de imaginar mudanças enormes, observe quais refeições são mais difíceis e quais recursos você já tem. O que é possível hoje pode ser diferente do que será possível daqui a um mês.\n\nQual parte da sua rotina alimentar você gostaria de simplificar?\n\n#BourbonNutrição #HábitosAlimentares #NutriçãoNaVidaReal #EducaçãoAlimentar",
+    "cta": "Qual parte da sua rotina alimentar você gostaria de simplificar?",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #NutriçãoNaVidaReal #EducaçãoAlimentar",
+    "direcao_arte": "Foto real de bancada, agenda, bolsa de trabalho e refeição doméstica simples; luz de manhã.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Foto real de bancada, agenda, bolsa de trabalho e refeição doméstica simples; luz de manhã. Estética natural, limpa, contraste legível, espaço negativo para o título “O plano precisa caber na rotina”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Priorizar captação real; IA somente para referência de enquadramento ou apoio ilustrativo, nunca para representar pessoa ou local como real.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Uma rotina possível vale mais que um plano idealizado.",
+      "Tempo, recursos e preferências importam."
+    ],
+    "story": "Enquete: maior obstáculo na semana? Horários / Preparo.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

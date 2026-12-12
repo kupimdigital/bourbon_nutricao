@@ -1,0 +1,59 @@
+{
+  "id": "BN-P143",
+  "titulo": "Água aromatizada: ideias sem promessa de efeito terapêutico",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Bebidas e escolhas",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Nutrição na Vida Real",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-206",
+  "data": "2027-12-26",
+  "hora": "18:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Água aromatizada sem promessa de detox",
+    "legenda": "Adicionar rodelas de frutas ou ervas higienizadas pode variar o sabor da água. Prepare com água potável e conserve adequadamente. Não atribua efeito de emagrecimento, desintoxicação ou tratamento à bebida.\n\nQual combinação de sabor você gostaria de experimentar?\n\n#BourbonNutrição #EducaçãoAlimentar #Hidratação #NutriçãoNaVidaReal #SegurançaAlimentar",
+    "cta": "Qual combinação de sabor você gostaria de experimentar?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #Hidratação #NutriçãoNaVidaReal #SegurançaAlimentar",
+    "direcao_arte": "Foto real de jarra transparente com limão e hortelã, luz natural. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Água aromatizada sem promessa de detox”. Foto real de jarra transparente com limão e hortelã, luz natural. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Água aromatizada sem promessa de detox",
+      "Imagem principal: Foto real de jarra transparente com limão e hortelã, luz natural",
+      "Texto complementar na legenda: Prepare com água potável e conserve adequadamente."
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual combinação de sabor você gostaria de experimentar?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas. Aplicação nesta pauta: Água aromatizada sem promessa de detox. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Anvisa — Cartilha de boas práticas para serviços de alimentação",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/manuais-guias-e-orientacoes/cartilha-boas-praticas-para-servicos-de-alimentacao.pdf/",
+        "uso": "Higiene e conservação; adaptar ao contexto doméstico e conferir instruções específicas. Aplicação nesta pauta: Água aromatizada sem promessa de detox. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Anvisa — Vinagre e detergente não desinfetam verduras e frutas (2026)",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/vinagre-e-detergente-nao-desinfetam-verduras-e-frutas",
+        "uso": "Higienização de vegetais; seguir rótulo de produto autorizado e instruções oficiais. Aplicação nesta pauta: Água aromatizada sem promessa de detox. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Conferir higiene, conservação, preparo e alergênicos antes da captação. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

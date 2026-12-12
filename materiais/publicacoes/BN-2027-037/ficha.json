@@ -1,0 +1,52 @@
+{
+  "id": "BN-P153",
+  "titulo": "Fatores biológicos, sociais e ambientais associados à obesidade",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Compreensão da obesidade",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-037",
+  "data": "2027-03-05",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O que pode influenciar a obesidade?",
+    "legenda": "A obesidade é uma condição complexa. Fatores genéticos e biológicos, condições de trabalho e renda, acesso a alimentos e a serviços de saúde, ambiente e comportamento podem interagir. Não existe um único fator capaz de explicar todas as situações. Essa compreensão ajuda a evitar julgamentos e buscar cuidado adequado.\n\nSalve este mapa de fatores para lembrar da complexidade.\n\n#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "cta": "Salve este mapa de fatores para lembrar da complexidade.",
+    "hashtags": "#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "direcao_arte": "Infográfico radial com pessoa abstrata central e cinco grupos de fatores, sem hierarquia causal numérica.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Infográfico radial com pessoa abstrata central e cinco grupos de fatores, sem hierarquia causal numérica. Estética natural, limpa, contraste legível, espaço negativo para o título “O que pode influenciar a obesidade?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Obesidade: fatores que podem interagir",
+      "Biologia e genética",
+      "Ambiente e acesso",
+      "Condições sociais",
+      "Rotina e comportamento",
+      "Histórico de saúde."
+    ],
+    "story": "Quiz: fatores sociais podem influenciar o cuidado? Sim / Não.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

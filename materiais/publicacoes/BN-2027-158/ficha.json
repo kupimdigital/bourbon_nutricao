@@ -1,0 +1,56 @@
+{
+  "id": "BN-P212",
+  "titulo": "Por que medicamento não substitui o acompanhamento individualizado",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Contexto do tratamento",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-158",
+  "data": "2027-10-03",
+  "hora": "18:00",
+  "mes": 10,
+  "trimestre": 4,
+  "tema_mes": "Tratamento da obesidade e suporte nutricional",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Medicamento não substitui cuidado individual",
+    "legenda": "Tratamentos medicamentosos podem modificar o apetite e a ingestão. A equipe avalia necessidades nutricionais, tolerância e mudanças na rotina. Não ajuste nem suspenda a medicação sem conversar com o prescritor.\n\nSalve para conversar com a equipe sobre suporte nutricional.\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "cta": "Salve para conversar com a equipe sobre suporte nutricional.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "direcao_arte": "Luis com calendário de acompanhamento e prato, sem marca de medicamento. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Medicamento não substitui cuidado individual”. Luis com calendário de acompanhamento e prato, sem marca de medicamento. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis com calendário de acompanhamento e prato, sem marca de medicamento. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Medicamento não substitui cuidado individual | 4–17s: Fala de Luis Felipe em captação real — Tratamentos medicamentosos podem modificar o apetite e a ingestão. | 17–30s: Fala de Luis Felipe em captação real — A equipe avalia necessidades nutricionais, tolerância e mudanças na rotina. | 30–45s: Fala de Luis Felipe em captação real — Não ajuste nem suspenda a medicação sem conversar com o prescritor. | 45–50s: fechamento — Salve para conversar com a equipe sobre suporte nutricional.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Medicamento não substitui cuidado individual",
+      "4–17s: Fala de Luis Felipe em captação real — Tratamentos medicamentosos podem modificar o apetite e a ingestão.",
+      "17–30s: Fala de Luis Felipe em captação real — A equipe avalia necessidades nutricionais, tolerância e mudanças na rotina.",
+      "30–45s: Fala de Luis Felipe em captação real — Não ajuste nem suspenda a medicação sem conversar com o prescritor.",
+      "45–50s: fechamento — Salve para conversar com a equipe sobre suporte nutricional."
+    ],
+    "story": "Caixa de perguntas: Salve para conversar com a equipe sobre suporte nutricional. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos. Aplicação nesta pauta: Medicamento não substitui cuidado individual. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: Medicamento não substitui cuidado individual. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

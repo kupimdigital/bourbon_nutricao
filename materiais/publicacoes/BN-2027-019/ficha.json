@@ -1,0 +1,65 @@
+{
+  "id": "BN-P097",
+  "titulo": "Comer com atenção: o que isso significa na prática?",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Velocidade e atenção",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-019",
+  "data": "2027-02-01",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Comer com atenção",
+    "legenda": "Comer com atenção é experimentar estar presente durante a refeição: perceber aromas, sabores, texturas e como você se sente. Não precisa virar uma técnica complicada, nem uma estratégia para obrigar o corpo a comer menos. Se quiser, escolha uma refeição e diminua algumas distrações para experimentar.\n\nSalve este convite e teste quando se sentir confortável.\n\n#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "cta": "Salve este convite e teste quando se sentir confortável.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Ilustração de mesa tranquila, talheres, alimentos e celular afastado.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Ilustração de mesa tranquila, talheres, alimentos e celular afastado. Estética natural, limpa, contraste legível, espaço negativo para o título “Comer com atenção”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "O que é comer com atenção?",
+      "Perceber o ambiente e os alimentos.",
+      "Dar espaço ao sabor e à textura.",
+      "Observar sensações sem julgamento.",
+      "Não existe uma obrigação de fazer tudo perfeito.",
+      "Experimente uma refeição com menos distrações."
+    ],
+    "story": "Caixa: qual distração aparece mais nas suas refeições?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Ilustração de mesa tranquila, talheres, alimentos e celular afastado. Foco visual no conceito: O que é comer com atenção? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Ilustração de mesa tranquila, talheres, alimentos e celular afastado. Foco visual no conceito: Perceber o ambiente e os alimentos. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Ilustração de mesa tranquila, talheres, alimentos e celular afastado. Foco visual no conceito: Dar espaço ao sabor e à textura. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Ilustração de mesa tranquila, talheres, alimentos e celular afastado. Foco visual no conceito: Observar sensações sem julgamento. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Ilustração de mesa tranquila, talheres, alimentos e celular afastado. Foco visual no conceito: Não existe uma obrigação de fazer tudo perfeito. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Ilustração de mesa tranquila, talheres, alimentos e celular afastado. Foco visual no conceito: Experimente uma refeição com menos distrações. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "BN-P327",
+  "titulo": "Como levar alimentos para uma rotina de trabalho e atividade física",
+  "area": "Nutrição esportiva",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Praticidade e segurança",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBAN; revisões e consensos de nutrição esportiva",
+  "codigo": "BN-2027-118",
+  "data": "2027-07-25",
+  "hora": "18:00",
+  "mes": 7,
+  "trimestre": 3,
+  "tema_mes": "Organização alimentar",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Alimentação que acompanha o deslocamento",
+    "legenda": "Pense no tempo fora de casa e em onde poderá fazer refeições. Escolha alimentos fáceis de transportar, com conservação apropriada. Treino, trabalho e alimentação podem ser planejados juntos, sem metas universais.\n\nQual parte do deslocamento exige mais planejamento?\n\n#BourbonNutrição #EducaçãoAlimentar #NutriçãoEsportiva #MinutoNutricional #SegurançaAlimentar",
+    "cta": "Qual parte do deslocamento exige mais planejamento?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #NutriçãoEsportiva #MinutoNutricional #SegurançaAlimentar",
+    "direcao_arte": "Luis arruma bolsa térmica, garrafa e agenda real. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Alimentação que acompanha o deslocamento”. Luis arruma bolsa térmica, garrafa e agenda real. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis arruma bolsa térmica, garrafa e agenda real. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Alimentação que acompanha o deslocamento | 4–17s: Fala de Luis Felipe em captação real — Pense no tempo fora de casa e em onde poderá fazer refeições. | 17–30s: Fala de Luis Felipe em captação real — Escolha alimentos fáceis de transportar, com conservação apropriada. | 30–45s: Fala de Luis Felipe em captação real — Treino, trabalho e alimentação podem ser planejados juntos, sem metas universais. | 45–50s: fechamento — Qual parte do deslocamento exige mais planejamento?. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Alimentação que acompanha o deslocamento",
+      "4–17s: Fala de Luis Felipe em captação real — Pense no tempo fora de casa e em onde poderá fazer refeições.",
+      "17–30s: Fala de Luis Felipe em captação real — Escolha alimentos fáceis de transportar, com conservação apropriada.",
+      "30–45s: Fala de Luis Felipe em captação real — Treino, trabalho e alimentação podem ser planejados juntos, sem metas universais.",
+      "45–50s: fechamento — Qual parte do deslocamento exige mais planejamento?"
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual parte do deslocamento exige mais planejamento?",
+    "referencias": [
+      {
+        "titulo": "AND/DC/ACSM — Nutrition and Athletic Performance (2016)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26920240/",
+        "uso": "Nutrição esportiva e recuperação; localizar atualizações e avaliar população. Aplicação nesta pauta: Alimentação que acompanha o deslocamento. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Anvisa — Cartilha de boas práticas para serviços de alimentação",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/manuais-guias-e-orientacoes/cartilha-boas-praticas-para-servicos-de-alimentacao.pdf/",
+        "uso": "Higiene e conservação; adaptar ao contexto doméstico e conferir instruções específicas. Aplicação nesta pauta: Alimentação que acompanha o deslocamento. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Alimentação que acompanha o deslocamento. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Conferir higiene, conservação, preparo e alergênicos antes da captação. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BN-P108",
+  "titulo": "Por que classificar alimentos como bons e ruins pode atrapalhar",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Flexibilidade",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-075",
+  "data": "2027-05-10",
+  "hora": "12:00",
+  "mes": 5,
+  "trimestre": 2,
+  "tema_mes": "Comportamento e relação com a comida",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Alimentos não têm caráter moral",
+    "legenda": "Chamar alimentos de bons ou ruins pode confundir escolha alimentar com valor pessoal. Frequência, contexto e composição da alimentação são mais informativos do que rótulos morais. Orientação clínica pode incluir limites específicos sem culpa ou punição.\n\nCompartilhe se prefere informação a julgamento.\n\n#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #MinutoNutricional",
+    "cta": "Compartilhe se prefere informação a julgamento.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComportamentoAlimentar #MinutoNutricional",
+    "direcao_arte": "Luis retira etiquetas bom e ruim de cartões de alimentos. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Alimentos não têm caráter moral”. Luis retira etiquetas bom e ruim de cartões de alimentos. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis retira etiquetas bom e ruim de cartões de alimentos. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Alimentos não têm caráter moral | 4–17s: Fala de Luis Felipe em captação real — Chamar alimentos de bons ou ruins pode confundir escolha alimentar com valor pessoal. | 17–30s: Fala de Luis Felipe em captação real — Frequência, contexto e composição da alimentação são mais informativos do que rótulos morais. | 30–45s: Fala de Luis Felipe em captação real — Orientação clínica pode incluir limites específicos sem culpa ou punição. | 45–50s: fechamento — Compartilhe se prefere informação a julgamento.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Alimentos não têm caráter moral",
+      "4–17s: Fala de Luis Felipe em captação real — Chamar alimentos de bons ou ruins pode confundir escolha alimentar com valor pessoal.",
+      "17–30s: Fala de Luis Felipe em captação real — Frequência, contexto e composição da alimentação são mais informativos do que rótulos morais.",
+      "30–45s: Fala de Luis Felipe em captação real — Orientação clínica pode incluir limites específicos sem culpa ou punição.",
+      "45–50s: fechamento — Compartilhe se prefere informação a julgamento."
+    ],
+    "story": "Caixa de perguntas: Compartilhe se prefere informação a julgamento. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Alimentos não têm caráter moral. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso. Aplicação nesta pauta: Alimentos não têm caráter moral. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

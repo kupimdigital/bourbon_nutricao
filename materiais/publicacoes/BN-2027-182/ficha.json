@@ -1,0 +1,51 @@
+{
+  "id": "BN-P273",
+  "titulo": "Órgãos e funções do sistema digestório",
+  "area": "Saúde intestinal",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Conceitos",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Ministério da Saúde; revisões em gastroenterologia e nutrição",
+  "codigo": "BN-2027-182",
+  "data": "2027-11-14",
+  "hora": "18:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Órgãos da digestão",
+    "legenda": "Boca, esôfago, estômago e intestinos participam do trajeto dos alimentos. Fígado, pâncreas e vesícula biliar contribuem com substâncias relacionadas à digestão. Cada órgão tem funções específicas; o desenho é uma simplificação educativa.\n\nSalve para revisar a anatomia básica.\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeIntestinal #EntendaSeuCorpo",
+    "cta": "Salve para revisar a anatomia básica.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeIntestinal #EntendaSeuCorpo",
+    "direcao_arte": "Infográfico anatômico revisável, rótulos inseridos na edição. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Órgãos da digestão”. Infográfico anatômico revisável, rótulos inseridos na edição. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Órgãos da digestão",
+      "Boca, esôfago, estômago e intestinos participam do trajeto dos alimentos.",
+      "Fígado, pâncreas e vesícula biliar contribuem com substâncias relacionadas à digestão.",
+      "Cada órgão tem funções específicas; o desenho é uma simplificação educativa.",
+      "Salve para revisar a anatomia básica."
+    ],
+    "story": "Quiz: verdadeiro ou falso? Boca, esôfago, estômago e intestinos participam do trajeto dos alimentos. Resposta: verdadeiro. Explique com a ficha do feed, sem aconselhamento individual.",
+    "referencias": [
+      {
+        "titulo": "NIDDK — Your Digestive System & How it Works",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+        "uso": "Fisiologia digestiva; complementar com referência anatômica específica para órgãos e vias. Aplicação nesta pauta: Órgãos da digestão. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350 com título, três blocos explicativos e CTA; se necessário, simplificar sem alterar sentido. Inserir fonte discreta e exportar PNG/JPG."
+  }
+}

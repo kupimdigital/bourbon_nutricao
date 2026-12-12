@@ -1,0 +1,56 @@
+{
+  "id": "BN-P233",
+  "titulo": "Planejamento de longo prazo: alimentação, rotina e acompanhamento",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Continuidade",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Reserva",
+  "complexidade": "Avançado",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-179",
+  "data": "2027-11-08",
+  "hora": "12:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Planejamento de longo prazo",
+    "legenda": "Defina objetivos que possam ser revisitados, não uma regra imutável. Organize hábitos de alimentação e oportunidades de acompanhamento. Reavalie estratégias quando a saúde, a rotina ou os recursos mudarem.\n\nQual hábito você gostaria de reavaliar no próximo mês?\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #EntendaSeuCorpo",
+    "cta": "Qual hábito você gostaria de reavaliar no próximo mês?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #EntendaSeuCorpo",
+    "direcao_arte": "Infográfico com ciclo definir, testar, observar e revisar. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Planejamento de longo prazo”. Infográfico com ciclo definir, testar, observar e revisar. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Planejamento de longo prazo",
+      "Defina objetivos que possam ser revisitados, não uma regra imutável.",
+      "Organize hábitos de alimentação e oportunidades de acompanhamento.",
+      "Reavalie estratégias quando a saúde, a rotina ou os recursos mudarem.",
+      "Qual hábito você gostaria de reavaliar no próximo mês?"
+    ],
+    "story": "Caixa de perguntas: Qual hábito você gostaria de reavaliar no próximo mês? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: Planejamento de longo prazo. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Planejamento de longo prazo. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350 com título, três blocos explicativos e CTA; se necessário, simplificar sem alterar sentido. Inserir fonte discreta e exportar PNG/JPG."
+  }
+}

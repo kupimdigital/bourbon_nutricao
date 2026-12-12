@@ -1,0 +1,60 @@
+{
+  "id": "BN-P156",
+  "titulo": "Como estabelecer metas de saúde sem prometer resultados rápidos",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Expectativas",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-039",
+  "data": "2027-03-08",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Metas de saúde realistas",
+    "legenda": "Uma meta de saúde não precisa ser um número na balança ou uma promessa com prazo curto. Ela pode envolver organizar refeições, melhorar a autonomia ou acompanhar indicadores clínicos quando pertinentes. Metas devem ser construídas com a pessoa e revisadas conforme sua realidade. Resultados variam, e ninguém deve receber garantias de emagrecimento.\n\nSalve e pense em uma meta que faça sentido para sua saúde.\n\n#BourbonNutrição #Obesidade #HábitosAlimentares #EducaçãoAlimentar",
+    "cta": "Salve e pense em uma meta que faça sentido para sua saúde.",
+    "hashtags": "#BourbonNutrição #Obesidade #HábitosAlimentares #EducaçãoAlimentar",
+    "direcao_arte": "Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais. Estética natural, limpa, contraste legível, espaço negativo para o título “Metas de saúde realistas”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Metas sem promessas rápidas.",
+      "Escolha algo relevante para sua saúde.",
+      "Considere sua rotina e seus recursos.",
+      "Combine critérios de acompanhamento.",
+      "Reavalie sem culpa.",
+      "Resultados não são garantidos."
+    ],
+    "story": "Caixa: qual hábito você gostaria de melhorar?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais. Foco visual no conceito: Metas sem promessas rápidas. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais. Foco visual no conceito: Escolha algo relevante para sua saúde. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais. Foco visual no conceito: Considere sua rotina e seus recursos. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais. Foco visual no conceito: Combine critérios de acompanhamento. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais. Foco visual no conceito: Reavalie sem culpa. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Carrossel com cartões de metas qualitativas e calendário flexível, sem pesos ou comparações corporais. Foco visual no conceito: Resultados não são garantidos. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

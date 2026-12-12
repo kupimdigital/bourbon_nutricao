@@ -1,0 +1,63 @@
+{
+  "id": "BN-P036",
+  "titulo": "Por que dois pacientes podem receber orientações diferentes",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Individualização",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-036",
+  "data": "2027-03-03",
+  "hora": "19:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Por que o plano muda de pessoa para pessoa?",
+    "legenda": "Duas pessoas podem ter objetivos parecidos e necessidades diferentes. Horários, preferências, condições de saúde, medicamentos e orçamento influenciam as escolhas que precisam ser avaliadas. O acompanhamento individualizado considera essas diferenças, em vez de copiar uma orientação que funcionou para outra pessoa.\n\nSalve antes de copiar um plano alimentar encontrado na internet.\n\n#BourbonNutrição #AcompanhamentoNutricional #EducaçãoAlimentar",
+    "cta": "Salve antes de copiar um plano alimentar encontrado na internet.",
+    "hashtags": "#BourbonNutrição #AcompanhamentoNutricional #EducaçãoAlimentar",
+    "direcao_arte": "Ilustração de duas rotinas fictícias: trabalho diurno e noturno, alimentos e horários diferentes, sem prontuários.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Ilustração de duas rotinas fictícias: trabalho diurno e noturno, alimentos e horários diferentes, sem prontuários. Estética natural, limpa, contraste legível, espaço negativo para o título “Por que o plano muda de pessoa para pessoa?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Mesmo objetivo, rotinas diferentes.",
+      "Pessoa A: horários mais previsíveis.",
+      "Pessoa B: trabalho em turnos.",
+      "Histórico e condições de saúde também variam.",
+      "As estratégias são definidas em avaliação individual."
+    ],
+    "story": "Enquete: seus horários mudam muito? Sim / Não.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      },
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/5: Ilustração de duas rotinas fictícias: trabalho diurno e noturno, alimentos e horários diferentes, sem prontuários. Foco visual no conceito: Mesmo objetivo, rotinas diferentes. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/5: Ilustração de duas rotinas fictícias: trabalho diurno e noturno, alimentos e horários diferentes, sem prontuários. Foco visual no conceito: Pessoa A: horários mais previsíveis. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/5: Ilustração de duas rotinas fictícias: trabalho diurno e noturno, alimentos e horários diferentes, sem prontuários. Foco visual no conceito: Pessoa B: trabalho em turnos. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/5: Ilustração de duas rotinas fictícias: trabalho diurno e noturno, alimentos e horários diferentes, sem prontuários. Foco visual no conceito: Histórico e condições de saúde também variam. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/5: Ilustração de duas rotinas fictícias: trabalho diurno e noturno, alimentos e horários diferentes, sem prontuários. Foco visual no conceito: As estratégias são definidas em avaliação individual. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

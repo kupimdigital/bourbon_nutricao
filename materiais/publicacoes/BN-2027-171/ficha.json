@@ -1,0 +1,58 @@
+{
+  "id": "BN-P194",
+  "titulo": "Café da manhã e glicemia: questões para avaliação individual",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Refeições",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-171",
+  "data": "2027-10-25",
+  "hora": "12:00",
+  "mes": 10,
+  "trimestre": 4,
+  "tema_mes": "Tratamento da obesidade e suporte nutricional",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Café da manhã e glicemia",
+    "legenda": "A resposta glicêmica a uma refeição depende de sua composição e de fatores individuais. O horário e o tratamento também podem influenciar a orientação. Não há um café da manhã universal para todas as pessoas com diabetes.\n\nQuais dúvidas você levaria à consulta sobre o café da manhã?\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "cta": "Quais dúvidas você levaria à consulta sobre o café da manhã?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "direcao_arte": "Três cafés da manhã ilustrativos, sem sugerir equivalência ou porções. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Café da manhã e glicemia”. Três cafés da manhã ilustrativos, sem sugerir equivalência ou porções. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Café da manhã e glicemia",
+      "A resposta glicêmica a uma refeição depende de sua composição e de fatores individuais.",
+      "O horário e o tratamento também podem influenciar a orientação.",
+      "Não há um café da manhã universal para todas as pessoas com diabetes.",
+      "Quais dúvidas você levaria à consulta sobre o café da manhã?"
+    ],
+    "story": "Caixa de perguntas: Quais dúvidas você levaria à consulta sobre o café da manhã? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Café da manhã e glicemia. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Três cafés da manhã ilustrativos, sem sugerir equivalência ou porções. Foco específico: Café da manhã e glicemia Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Três cafés da manhã ilustrativos, sem sugerir equivalência ou porções. Foco específico: A resposta glicêmica a uma refeição depende de sua composição e de fatores individuais. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Três cafés da manhã ilustrativos, sem sugerir equivalência ou porções. Foco específico: O horário e o tratamento também podem influenciar a orientação. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Três cafés da manhã ilustrativos, sem sugerir equivalência ou porções. Foco específico: Não há um café da manhã universal para todas as pessoas com diabetes. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Três cafés da manhã ilustrativos, sem sugerir equivalência ou porções. Foco específico: Quais dúvidas você levaria à consulta sobre o café da manhã? Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

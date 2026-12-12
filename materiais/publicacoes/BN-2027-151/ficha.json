@@ -1,0 +1,56 @@
+{
+  "id": "BN-P253",
+  "titulo": "Onde localizar sódio nos rótulos",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Hipertensão",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-151",
+  "data": "2027-09-20",
+  "hora": "12:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Onde o sódio aparece no rótulo?",
+    "legenda": "Localize a linha sódio na tabela nutricional. Compare alimentos semelhantes utilizando a mesma base de quantidade. Observe também a rotulagem frontal, quando presente, sem interpretar um único número isoladamente.\n\nSalve para comparar rótulos no mercado.\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #EntendaSeuCorpo #RotulagemNutricional",
+    "cta": "Salve para comparar rótulos no mercado.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #EntendaSeuCorpo #RotulagemNutricional",
+    "direcao_arte": "Infográfico com tabela fictícia e lupa frontal, sem produto comercial. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Onde o sódio aparece no rótulo?”. Infográfico com tabela fictícia e lupa frontal, sem produto comercial. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Onde o sódio aparece no rótulo?",
+      "Localize a linha sódio na tabela nutricional.",
+      "Compare alimentos semelhantes utilizando a mesma base de quantidade.",
+      "Observe também a rotulagem frontal, quando presente, sem interpretar um único número isoladamente.",
+      "Salve para comparar rótulos no mercado."
+    ],
+    "story": "Quiz: verdadeiro ou falso? Localize a linha sódio na tabela nutricional. Resposta: verdadeiro. Explique com a ficha do feed, sem aconselhamento individual.",
+    "referencias": [
+      {
+        "titulo": "Anvisa — Rotulagem nutricional",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem/rotulagem-nutricional/",
+        "uso": "Leitura de rótulos, açúcares e comparação por base equivalente. Aplicação nesta pauta: Onde o sódio aparece no rótulo?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Diretriz Brasileira de Hipertensão Arterial (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "uso": "Sódio e padrão alimentar; individualização e equipe multiprofissional. Aplicação nesta pauta: Onde o sódio aparece no rótulo?. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350 com título, três blocos explicativos e CTA; se necessário, simplificar sem alterar sentido. Inserir fonte discreta e exportar PNG/JPG."
+  }
+}

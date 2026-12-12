@@ -1,0 +1,49 @@
+{
+  "id": "BN-P001",
+  "titulo": "Bem-vindo à Bourbon Nutrição: apresentação da marca",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Lançamento",
+  "publico": "Todos",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Arte estática",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Institucional: verificar identificação e habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-001",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Bem-vindo à Bourbon Nutrição",
+    "legenda": "A Bourbon nasce com uma ideia simples: aproximar a ciência da vida cotidiana. Aqui, alimentação não será tratada como uma lista de proibições. Vamos conversar sobre saúde, escolhas possíveis e hábitos que fazem sentido na rotina, com respeito às diferenças de cada pessoa. Este é o começo de uma nova história.\n\nAcompanhe a página e conte qual assunto você gostaria de ver por aqui.\n\n#BourbonNutrição #EducaçãoAlimentar",
+    "cta": "Acompanhe a página e conte qual assunto você gostaria de ver por aqui.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar",
+    "direcao_arte": "Composição editorial com logo oficial fornecida, fundo da marca e detalhe de ingredientes naturais desfocados, sem pessoas.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Composição editorial com logo oficial fornecida, fundo da marca e detalhe de ingredientes naturais desfocados, sem pessoas. Estética natural, limpa, contraste legível, espaço negativo para o título “Bem-vindo à Bourbon Nutrição”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "BOURBON NUTRIÇÃO",
+      "Ciência, equilíbrio e constância.",
+      "Uma nova história começa aqui."
+    ],
+    "story": "Caixa: qual assunto de alimentação você gostaria de entender melhor?",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

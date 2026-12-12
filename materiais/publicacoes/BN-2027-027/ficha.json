@@ -1,0 +1,65 @@
+{
+  "id": "BN-P101",
+  "titulo": "Fome física e vontade de comer: diferenças e sobreposições",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Emoções",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-027",
+  "data": "2027-02-15",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Fome física e vontade de comer",
+    "legenda": "Fome e vontade de comer não são categorias perfeitamente separadas. Sensações do corpo, emoções, disponibilidade de alimentos, prazer e horários podem se misturar. Não há motivo para sentir culpa por ter vontade de comer. Quando essas experiências geram sofrimento ou perda de controle recorrente, procure acompanhamento especializado.\n\nSalve para lembrar que observar não significa julgar.\n\n#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "cta": "Salve para lembrar que observar não significa julgar.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral. Estética natural, limpa, contraste legível, espaço negativo para o título “Fome física e vontade de comer”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Fome ou vontade? Nem sempre é tão simples.",
+      "O corpo dá sinais que variam.",
+      "Prazer e contexto também influenciam.",
+      "As experiências podem coexistir.",
+      "Não é preciso justificar cada refeição.",
+      "Sofrimento recorrente merece cuidado especializado."
+    ],
+    "story": "Quiz: fome e vontade podem coexistir? Sim / Não. Resposta: sim.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral. Foco visual no conceito: Fome ou vontade? Nem sempre é tão simples. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral. Foco visual no conceito: O corpo dá sinais que variam. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral. Foco visual no conceito: Prazer e contexto também influenciam. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral. Foco visual no conceito: As experiências podem coexistir. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral. Foco visual no conceito: Não é preciso justificar cada refeição. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Diagrama com círculos sobrepostos: sensações físicas, prazer, emoções e contexto, sem classificação moral. Foco visual no conceito: Sofrimento recorrente merece cuidado especializado. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

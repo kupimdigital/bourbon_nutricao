@@ -1,0 +1,50 @@
+{
+  "id": "BN-P106",
+  "titulo": "A armadilha do tudo ou nada em um aniversário",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Flexibilidade",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-034",
+  "data": "2027-02-28",
+  "hora": "18:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Um aniversário não estraga tudo",
+    "legenda": "O personagem recebe um convite para um aniversário e imagina que precisa escolher entre seguir uma rotina ou participar da festa. Mas uma refeição ou ocasião social não define toda a alimentação. Flexibilidade permite considerar prazer e convívio sem punições ou compensações. Condições de saúde podem exigir adaptações individuais.\n\nCompartilhe com quem precisa ouvir que vida social também importa.\n\n#BourbonNutrição #HábitosAlimentares #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Compartilhe com quem precisa ouvir que vida social também importa.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Stickman recebe convite, imagina dois caminhos dramáticos e finalmente participa da festa, sem foco em quantidade ou corpo.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Stickman recebe convite, imagina dois caminhos dramáticos e finalmente participa da festa, sem foco em quantidade ou corpo. Estética natural, limpa, contraste legível, espaço negativo para o título “Um aniversário não estraga tudo”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Stickman recebe convite, imagina dois caminhos dramáticos e finalmente participa da festa, sem foco em quantidade ou corpo. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–5s: Convite para o aniversário. | 5–13s: Personagem imagina um dilema exagerado. | 13–21s: Vai à festa, conversa e aproveita. | 21–28s: Texto: uma ocasião não define toda a trajetória.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Convite para o aniversário.",
+      "5–13s: Personagem imagina um dilema exagerado.",
+      "13–21s: Vai à festa, conversa e aproveita.",
+      "21–28s: Texto: uma ocasião não define toda a trajetória."
+    ],
+    "story": "Enquete: festas costumam bagunçar sua rotina? Às vezes / Depende.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "BN-P248",
+  "titulo": "Diferenças entre colesterol e triglicerídeos",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Triglicerídeos",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-147",
+  "data": "2027-09-13",
+  "hora": "12:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Colesterol e triglicerídeos: diferenças",
+    "legenda": "Colesterol participa de estruturas celulares e de outras funções biológicas. Triglicerídeos representam uma forma importante de armazenamento de energia. Ambos podem ser avaliados em exames, mas têm significados diferentes.\n\nSalve para lembrar as diferenças antes da consulta.\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #EntendaSeuCorpo",
+    "cta": "Salve para lembrar as diferenças antes da consulta.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #EntendaSeuCorpo",
+    "direcao_arte": "Infográfico em duas colunas, ícones celulares e energia. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Colesterol e triglicerídeos: diferenças”. Infográfico em duas colunas, ícones celulares e energia. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Colesterol e triglicerídeos: diferenças",
+      "Colesterol participa de estruturas celulares e de outras funções biológicas.",
+      "Triglicerídeos representam uma forma importante de armazenamento de energia.",
+      "Ambos podem ser avaliados em exames, mas têm significados diferentes.",
+      "Salve para lembrar as diferenças antes da consulta."
+    ],
+    "story": "Quiz: verdadeiro ou falso? Colesterol participa de estruturas celulares e de outras funções biológicas. Resposta: verdadeiro. Explique com a ficha do feed, sem aconselhamento individual.",
+    "referencias": [
+      {
+        "titulo": "SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/",
+        "uso": "Conceitos lipídicos e padrão alimentar; não prescrever metas ou medicamentos. Aplicação nesta pauta: Colesterol e triglicerídeos: diferenças. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350 com título, três blocos explicativos e CTA; se necessário, simplificar sem alterar sentido. Inserir fonte discreta e exportar PNG/JPG."
+  }
+}

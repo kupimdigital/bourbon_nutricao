@@ -1,0 +1,70 @@
+{
+  "id": "BN-P031",
+  "titulo": "Como funciona a primeira consulta nutricional",
+  "area": "Serviços e acompanhamento",
+  "pilar": "Serviços e conversão",
+  "subtema": "Primeira consulta",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Institucional",
+  "objetivo": "Confiança",
+  "revisao": "Serviço: CRN confirmado",
+  "fonte": "Briefing editorial; CFN/CRN",
+  "codigo": "BN-2027-006",
+  "data": "2027-01-10",
+  "hora": "18:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O que acontece na primeira consulta?",
+    "legenda": "A primeira consulta é um momento para conhecer sua realidade: objetivos, histórico, alimentação, rotina e exames, quando pertinentes. A avaliação física é feita conforme a necessidade. Depois, são combinadas metas e orientações compatíveis com o contexto. A data de retorno e o canal de suporte também são alinhados. Não é necessário chegar com uma rotina perfeita.\n\nSalve para saber o que esperar de uma primeira consulta.\n\n#BourbonNutrição #AcompanhamentoNutricional #EducaçãoAlimentar",
+    "cta": "Salve para saber o que esperar de uma primeira consulta.",
+    "hashtags": "#BourbonNutrição #AcompanhamentoNutricional #EducaçãoAlimentar",
+    "direcao_arte": "Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário. Estética natural, limpa, contraste legível, espaço negativo para o título “O que acontece na primeira consulta?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Primeira consulta: por onde começamos?",
+      "Escuta: objetivos, histórico e dificuldades",
+      "Anamnese: rotina, refeições e preferências",
+      "Avaliação: medidas e exames quando pertinentes",
+      "Metas e orientações iniciais",
+      "Acompanhamento: retorno e suporte combinados."
+    ],
+    "story": "Caixa: qual dúvida você tem sobre a primeira consulta? Não envie informações clínicas pessoais.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe."
+      },
+      {
+        "titulo": "CFN — Cadastro e-Nutricionista",
+        "url": "https://enutricionista.cfn.org.br/application/enutri/index",
+        "uso": "Confirmar cadastro para atendimento remoto antes de divulgar oferta efetiva."
+      },
+      {
+        "titulo": "CRN-8 — Perguntas frequentes sobre telenutrição",
+        "url": "https://crn8.org.br/perguntas-frequentes/",
+        "uso": "Orientação institucional sobre cadastro e telenutrição; confirmar aplicação com CRN-6."
+      }
+    ],
+    "pendencias": "Conferir informações institucionais e autorização de uso de imagem. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário. Foco visual no conceito: Primeira consulta: por onde começamos? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário. Foco visual no conceito: Escuta: objetivos, histórico e dificuldades . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário. Foco visual no conceito: Anamnese: rotina, refeições e preferências . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário. Foco visual no conceito: Avaliação: medidas e exames quando pertinentes . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário. Foco visual no conceito: Metas e orientações iniciais . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Objetos reais do consultório: cadeira, prontuário fictício sem dados, fita métrica e calendário. Foco visual no conceito: Acompanhamento: retorno e suporte combinados. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

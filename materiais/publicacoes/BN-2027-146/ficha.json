@@ -1,0 +1,54 @@
+{
+  "id": "BN-P257",
+  "titulo": "Exemplos culinários de fontes de diferentes gorduras",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Gorduras",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Fotografia",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-146",
+  "data": "2027-09-12",
+  "hora": "18:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Gorduras na cozinha: exemplos",
+    "legenda": "Azeite e algumas sementes fornecem diferentes tipos de gorduras em suas composições. Alimentos como manteiga também contêm misturas de ácidos graxos. O padrão alimentar e o contexto clínico orientam escolhas; a foto não é uma lista de permitidos.\n\nQual dessas opções faz parte da sua cozinha?\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #NutriçãoNaVidaReal",
+    "cta": "Qual dessas opções faz parte da sua cozinha?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #NutriçãoNaVidaReal",
+    "direcao_arte": "Foto real de azeite, castanhas e manteiga em porções ilustrativas. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Gorduras na cozinha: exemplos”. Foto real de azeite, castanhas e manteiga em porções ilustrativas. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Gorduras na cozinha: exemplos",
+      "Imagem principal: Foto real de azeite, castanhas e manteiga em porções ilustrativas",
+      "Texto complementar na legenda: Alimentos como manteiga também contêm misturas de ácidos graxos."
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual dessas opções faz parte da sua cozinha?",
+    "referencias": [
+      {
+        "titulo": "SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/",
+        "uso": "Conceitos lipídicos e padrão alimentar; não prescrever metas ou medicamentos. Aplicação nesta pauta: Gorduras na cozinha: exemplos. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Gorduras na cozinha: exemplos. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

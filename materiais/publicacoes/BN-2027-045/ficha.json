@@ -1,0 +1,48 @@
+{
+  "id": "BN-P160",
+  "titulo": "Cada trajetória de cuidado é diferente",
+  "area": "Obesidade e emagrecimento",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Expectativas",
+  "publico": "Emagrecimento sustentável",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Arte estática",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "ABESO; OMS; revisões científicas",
+  "codigo": "BN-2027-045",
+  "data": "2027-03-19",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Cada trajetória é diferente",
+    "legenda": "Duas pessoas não precisam evoluir no mesmo ritmo. História de saúde, recursos, dificuldades e prioridades mudam de uma pessoa para outra. Comparações constantes podem apagar essas diferenças. O cuidado deve respeitar a individualidade e construir objetivos coerentes com cada contexto.\n\nEnvie a alguém que está se comparando demais.\n\n#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "cta": "Envie a alguém que está se comparando demais.",
+    "hashtags": "#BourbonNutrição #Obesidade #EducaçãoAlimentar",
+    "direcao_arte": "Arte tipográfica com duas trajetórias curvas e distintas que avançam sem linha de chegada ou números.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Arte tipográfica com duas trajetórias curvas e distintas que avançam sem linha de chegada ou números. Estética natural, limpa, contraste legível, espaço negativo para o título “Cada trajetória é diferente”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Cada trajetória de cuidado é diferente.",
+      "Menos comparação. Mais contexto."
+    ],
+    "story": "Story: lembrete de que não precisamos comparar trajetórias; enquete Você sente pressão para mudar rápido? Sim / Às vezes.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "BN-P207",
+  "titulo": "Por que o pré-diabetes merece acompanhamento",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Prevenção e acompanhamento",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-062",
+  "data": "2027-04-18",
+  "hora": "18:00",
+  "mes": 4,
+  "trimestre": 2,
+  "tema_mes": "Saúde metabólica e prevenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Pré-diabetes merece atenção",
+    "legenda": "Pré-diabetes é uma alteração identificada por critérios laboratoriais. Ele sinaliza maior risco de diabetes tipo 2, mas não determina inevitavelmente o futuro. A equipe avalia exames, contexto e possibilidades de prevenção e acompanhamento.\n\nLeve suas dúvidas de exames à equipe de saúde.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #MinutoNutricional",
+    "cta": "Leve suas dúvidas de exames à equipe de saúde.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #MinutoNutricional",
+    "direcao_arte": "Luis com prancheta sem exames reais, cartões risco e acompanhamento. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Pré-diabetes merece atenção”. Luis com prancheta sem exames reais, cartões risco e acompanhamento. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis com prancheta sem exames reais, cartões risco e acompanhamento. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Pré-diabetes merece atenção | 4–17s: Fala de Luis Felipe em captação real — Pré-diabetes é uma alteração identificada por critérios laboratoriais. | 17–30s: Fala de Luis Felipe em captação real — Ele sinaliza maior risco de diabetes tipo 2, mas não determina inevitavelmente o futuro. | 30–45s: Fala de Luis Felipe em captação real — A equipe avalia exames, contexto e possibilidades de prevenção e acompanhamento. | 45–50s: fechamento — Leve suas dúvidas de exames à equipe de saúde.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Pré-diabetes merece atenção",
+      "4–17s: Fala de Luis Felipe em captação real — Pré-diabetes é uma alteração identificada por critérios laboratoriais.",
+      "17–30s: Fala de Luis Felipe em captação real — Ele sinaliza maior risco de diabetes tipo 2, mas não determina inevitavelmente o futuro.",
+      "30–45s: Fala de Luis Felipe em captação real — A equipe avalia exames, contexto e possibilidades de prevenção e acompanhamento.",
+      "45–50s: fechamento — Leve suas dúvidas de exames à equipe de saúde."
+    ],
+    "story": "Caixa de perguntas: Leve suas dúvidas de exames à equipe de saúde. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "SBD — Diagnóstico de diabetes mellitus, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
+        "uso": "Critérios laboratoriais e risco de DM2. Aplicação nesta pauta: Pré-diabetes merece atenção. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Pré-diabetes merece atenção. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "NIDDK — Insulin Resistance & Prediabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
+        "uso": "Fisiologia e conceitos gerais de resistência à insulina e pré-diabetes. Aplicação nesta pauta: Pré-diabetes merece atenção. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

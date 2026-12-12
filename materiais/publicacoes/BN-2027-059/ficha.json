@@ -1,0 +1,51 @@
+{
+  "id": "BN-P218",
+  "titulo": "Pontos de avaliação nutricional durante o uso de medicamentos",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Ingestão alimentar",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-059",
+  "data": "2027-04-12",
+  "hora": "12:00",
+  "mes": 4,
+  "trimestre": 2,
+  "tema_mes": "Saúde metabólica e prevenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O que observar durante tratamento medicamentoso",
+    "legenda": "A equipe pode investigar o que a pessoa consegue comer e beber no cotidiano. Sintomas digestivos, mudanças de apetite e função muscular merecem atenção. Não altere medicamentos por conta própria: comunique dificuldades ao prescritor.\n\nSalve como lembrete para conversar com a equipe.\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #EntendaSeuCorpo #CuidadoIndividualizado",
+    "cta": "Salve como lembrete para conversar com a equipe.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #EntendaSeuCorpo #CuidadoIndividualizado",
+    "direcao_arte": "Mapa visual com prato, copo, diálogo e músculo, sem marcas ou canetas. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “O que observar durante tratamento medicamentoso”. Mapa visual com prato, copo, diálogo e músculo, sem marcas ou canetas. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "O que observar durante tratamento medicamentoso",
+      "A equipe pode investigar o que a pessoa consegue comer e beber no cotidiano.",
+      "Sintomas digestivos, mudanças de apetite e função muscular merecem atenção.",
+      "Não altere medicamentos por conta própria: comunique dificuldades ao prescritor.",
+      "Salve como lembrete para conversar com a equipe."
+    ],
+    "story": "Caixa de perguntas: Salve como lembrete para conversar com a equipe. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos. Aplicação nesta pauta: O que observar durante tratamento medicamentoso. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350 com título, três blocos explicativos e CTA; se necessário, simplificar sem alterar sentido. Inserir fonte discreta e exportar PNG/JPG."
+  }
+}

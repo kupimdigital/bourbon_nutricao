@@ -1,0 +1,60 @@
+{
+  "id": "BN-P211",
+  "titulo": "Qual é o papel do suporte nutricional durante o tratamento médico da obesidade?",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Contexto do tratamento",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-043",
+  "data": "2027-03-15",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Suporte nutricional no tratamento da obesidade",
+    "legenda": "O acompanhamento nutricional pode integrar o tratamento médico da obesidade, inclusive quando medicamentos são prescritos. A equipe avalia ingestão de nutrientes, mudanças do apetite, tolerância alimentar, hidratação e preservação da massa muscular, entre outros aspectos. Cada plano deve respeitar as necessidades individuais. Medicamentos e ajustes de dose são assunto para o profissional prescritor.\n\nSalve para conversar sobre acompanhamento com sua equipe.\n\n#BourbonNutrição #Obesidade #SaúdeMetabólica #EducaçãoAlimentar",
+    "cta": "Salve para conversar sobre acompanhamento com sua equipe.",
+    "hashtags": "#BourbonNutrição #Obesidade #SaúdeMetabólica #EducaçãoAlimentar",
+    "direcao_arte": "Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade. Estética natural, limpa, contraste legível, espaço negativo para o título “Suporte nutricional no tratamento da obesidade”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Tratamento médico e suporte nutricional.",
+      "Avaliar a ingestão e a tolerância alimentar.",
+      "Discutir hidratação e necessidades de nutrientes.",
+      "Acompanhar a função e a massa muscular.",
+      "Ajustar estratégias com a equipe.",
+      "Nunca modifique medicamentos por conta própria."
+    ],
+    "story": "Quiz: acompanhamento nutricional pode integrar o tratamento? Sim / Não.",
+    "referencias": [
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade. Foco visual no conceito: Tratamento médico e suporte nutricional. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade. Foco visual no conceito: Avaliar a ingestão e a tolerância alimentar. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade. Foco visual no conceito: Discutir hidratação e necessidades de nutrientes. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade. Foco visual no conceito: Acompanhar a função e a massa muscular. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade. Foco visual no conceito: Ajustar estratégias com a equipe. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Diagrama de equipe de cuidado, prato, água e músculo estilizado; sem canetas, marcas ou publicidade. Foco visual no conceito: Nunca modifique medicamentos por conta própria. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

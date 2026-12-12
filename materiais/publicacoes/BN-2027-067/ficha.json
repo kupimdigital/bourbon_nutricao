@@ -1,0 +1,61 @@
+{
+  "id": "BN-P217",
+  "titulo": "Por que a qualidade da alimentação continua relevante",
+  "area": "Tratamento medicamentoso da obesidade",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Ingestão alimentar",
+  "publico": "Tratamento medicamentoso",
+  "prioridade": "Média",
+  "complexidade": "Avançado",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Anvisa; ABESO; bulas oficiais; diretrizes clínicas",
+  "codigo": "BN-2027-067",
+  "data": "2027-04-26",
+  "hora": "12:00",
+  "mes": 4,
+  "trimestre": 2,
+  "tema_mes": "Saúde metabólica e prevenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Qualidade da alimentação continua importante",
+    "legenda": "Mudanças de peso não descrevem toda a qualidade da alimentação. Variedade, preparações, acesso e adequação às necessidades também importam. Durante qualquer tratamento, converse com a equipe sobre dificuldades para manter a ingestão adequada.\n\nSalve para lembrar que cuidado vai além da balança.\n\n#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "cta": "Salve para lembrar que cuidado vai além da balança.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SuporteNutricional #MinutoNutricional #CuidadoIndividualizado",
+    "direcao_arte": "Luis alterna pratos variados e calendário de acompanhamento. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Qualidade da alimentação continua importante”. Luis alterna pratos variados e calendário de acompanhamento. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis alterna pratos variados e calendário de acompanhamento. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Qualidade da alimentação continua importante | 4–17s: Fala de Luis Felipe em captação real — Mudanças de peso não descrevem toda a qualidade da alimentação. | 17–30s: Fala de Luis Felipe em captação real — Variedade, preparações, acesso e adequação às necessidades também importam. | 30–45s: Fala de Luis Felipe em captação real — Durante qualquer tratamento, converse com a equipe sobre dificuldades para manter a ingestão adequada. | 45–50s: fechamento — Salve para lembrar que cuidado vai além da balança.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Qualidade da alimentação continua importante",
+      "4–17s: Fala de Luis Felipe em captação real — Mudanças de peso não descrevem toda a qualidade da alimentação.",
+      "17–30s: Fala de Luis Felipe em captação real — Variedade, preparações, acesso e adequação às necessidades também importam.",
+      "30–45s: Fala de Luis Felipe em captação real — Durante qualquer tratamento, converse com a equipe sobre dificuldades para manter a ingestão adequada.",
+      "45–50s: fechamento — Salve para lembrar que cuidado vai além da balança."
+    ],
+    "story": "Caixa de perguntas: Salve para lembrar que cuidado vai além da balança. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — PCDT Sobrepeso e Obesidade em Adultos (anexo atualizado em 2024)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "uso": "Complexidade do cuidado e individualização. Conferir trecho específico na revisão técnica. Aplicação nesta pauta: Qualidade da alimentação continua importante. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Nutritional priorities to support GLP-1 therapy for obesity: joint advisory (2025), AJCN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+        "uso": "Suporte nutricional, hidratação, ingestão, efeitos gastrointestinais e músculo; não prescreve medicamentos. Aplicação nesta pauta: Qualidade da alimentação continua importante. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Qualidade da alimentação continua importante. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

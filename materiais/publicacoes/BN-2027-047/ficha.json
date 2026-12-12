@@ -1,0 +1,56 @@
+{
+  "id": "BN-P183",
+  "titulo": "O que é pré-diabetes?",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Conceitos iniciais",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Infográfico",
+  "serie": "Entenda seu Corpo",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-047",
+  "data": "2027-03-22",
+  "hora": "12:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O que é pré-diabetes?",
+    "legenda": "Pré-diabetes descreve alterações de glicose identificadas por exames, acima dos valores considerados normais, mas que não atingem os critérios diagnósticos de diabetes. Está associado a maior risco de desenvolver diabetes tipo 2. A avaliação clínica orienta o acompanhamento e as medidas de prevenção. Não tente interpretar seus exames apenas com base em conteúdo de rede social.\n\nSalve e procure avaliação se tiver dúvidas sobre seus exames.\n\n#BourbonNutrição #Diabetes #Prevenção #EducaçãoAlimentar",
+    "cta": "Salve e procure avaliação se tiver dúvidas sobre seus exames.",
+    "hashtags": "#BourbonNutrição #Diabetes #Prevenção #EducaçãoAlimentar",
+    "direcao_arte": "Infográfico com três faixas conceituais sem números: normal, pré-diabetes, diabetes; evitar escala que incentive autodiagnóstico.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Infográfico com três faixas conceituais sem números: normal, pré-diabetes, diabetes; evitar escala que incentive autodiagnóstico. Estética natural, limpa, contraste legível, espaço negativo para o título “O que é pré-diabetes?”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Pré-diabetes: o que significa?",
+      "Alterações de glicose identificadas em exames.",
+      "Maior risco de desenvolver diabetes tipo 2.",
+      "A avaliação profissional define acompanhamento.",
+      "Não é diagnóstico feito por post."
+    ],
+    "story": "Quiz: pré-diabetes pode ser identificado só por sintomas? Não / Sim.",
+    "referencias": [
+      {
+        "titulo": "SBD — Diagnóstico de diabetes mellitus, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
+        "uso": "Critérios laboratoriais e risco de DM2."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

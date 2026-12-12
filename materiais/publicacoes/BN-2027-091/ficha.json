@@ -1,0 +1,59 @@
+{
+  "id": "BN-P400",
+  "titulo": "Salada de feijão-verde: apresentação de uma possibilidade culinária",
+  "area": "Receitas e alimentação regional",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Almoço",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Na Cozinha com Bourbon",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; TACO/TBCA; segurança alimentar",
+  "codigo": "BN-2027-091",
+  "data": "2027-06-07",
+  "hora": "12:00",
+  "mes": 6,
+  "trimestre": 2,
+  "tema_mes": "Alimentação regional e vida real",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Salada de feijão-verde",
+    "legenda": "Feijão-verde cozido, cebola, tomate e cheiro-verde podem virar uma salada colorida. Tempere conforme preferência e necessidades, usando ingredientes higienizados. Se não servir na hora, mantenha refrigerada e protegida.\n\nQual tempero dá o seu toque regional?\n\n#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #NutriçãoNaVidaReal #SegurançaAlimentar",
+    "cta": "Qual tempero dá o seu toque regional?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #NutriçãoNaVidaReal #SegurançaAlimentar",
+    "direcao_arte": "Foto real em tigela de cerâmica, ingredientes frescos ao lado. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Salada de feijão-verde”. Foto real em tigela de cerâmica, ingredientes frescos ao lado. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Salada de feijão-verde",
+      "Imagem principal: Foto real em tigela de cerâmica, ingredientes frescos ao lado",
+      "Texto complementar na legenda: Tempere conforme preferência e necessidades, usando ingredientes higienizados."
+    ],
+    "story": "Enquete ou caixa com imagem de apoio: Qual tempero dá o seu toque regional?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento. Aplicação nesta pauta: Salada de feijão-verde. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Anvisa — Cartilha de boas práticas para serviços de alimentação",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/manuais-guias-e-orientacoes/cartilha-boas-praticas-para-servicos-de-alimentacao.pdf/",
+        "uso": "Higiene e conservação; adaptar ao contexto doméstico e conferir instruções específicas. Aplicação nesta pauta: Salada de feijão-verde. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Anvisa — Vinagre e detergente não desinfetam verduras e frutas (2026)",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/vinagre-e-detergente-nao-desinfetam-verduras-e-frutas",
+        "uso": "Higienização de vegetais; seguir rótulo de produto autorizado e instruções oficiais. Aplicação nesta pauta: Salada de feijão-verde. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Conferir higiene, conservação, preparo e alergênicos antes da captação. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

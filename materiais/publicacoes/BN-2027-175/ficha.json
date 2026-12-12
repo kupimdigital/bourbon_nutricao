@@ -1,0 +1,68 @@
+{
+  "id": "BN-P185",
+  "titulo": "Como a equipe de saúde avalia o controle glicêmico",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Conceitos iniciais",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Carrossel",
+  "serie": "Bourbon Explica",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-175",
+  "data": "2027-11-01",
+  "hora": "12:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Como se acompanha a glicemia?",
+    "legenda": "A equipe pode usar exames laboratoriais e medições de glicose conforme indicação. A hemoglobina glicada fornece uma visão de um período mais longo do controle glicêmico. Resultados, metas e frequência de monitoramento dependem do contexto clínico.\n\nLeve suas dúvidas de monitoramento à equipe.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "cta": "Leve suas dúvidas de monitoramento à equipe.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #BourbonExplica",
+    "direcao_arte": "Carrossel com calendário e dispositivos genéricos, sem valores-alvo. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Como se acompanha a glicemia?”. Carrossel com calendário e dispositivos genéricos, sem valores-alvo. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Como se acompanha a glicemia?",
+      "A equipe pode usar exames laboratoriais e medições de glicose conforme indicação.",
+      "A hemoglobina glicada fornece uma visão de um período mais longo do controle glicêmico.",
+      "Resultados, metas e frequência de monitoramento dependem do contexto clínico.",
+      "Leve suas dúvidas de monitoramento à equipe."
+    ],
+    "story": "Caixa de perguntas: Leve suas dúvidas de monitoramento à equipe. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "SBD — Metas de controle glicêmico, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/metas-de-controle-glicemico/",
+        "uso": "Monitoramento e interpretação individualizada de HbA1c e glicemia. Aplicação nesta pauta: Como se acompanha a glicemia?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Diagnóstico de diabetes mellitus, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
+        "uso": "Critérios laboratoriais e risco de DM2. Aplicação nesta pauta: Como se acompanha a glicemia?. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "NIDDK — Insulin Resistance & Prediabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
+        "uso": "Fisiologia e conceitos gerais de resistência à insulina e pré-diabetes. Aplicação nesta pauta: Como se acompanha a glicemia?. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Carrossel com calendário e dispositivos genéricos, sem valores-alvo. Foco específico: Como se acompanha a glicemia? Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Carrossel com calendário e dispositivos genéricos, sem valores-alvo. Foco específico: A equipe pode usar exames laboratoriais e medições de glicose conforme indicação. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Carrossel com calendário e dispositivos genéricos, sem valores-alvo. Foco específico: A hemoglobina glicada fornece uma visão de um período mais longo do controle glicêmico. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Carrossel com calendário e dispositivos genéricos, sem valores-alvo. Foco específico: Resultados, metas e frequência de monitoramento dependem do contexto clínico. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Carrossel com calendário e dispositivos genéricos, sem valores-alvo. Foco específico: Leve suas dúvidas de monitoramento à equipe. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

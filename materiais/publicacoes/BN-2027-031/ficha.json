@@ -1,0 +1,60 @@
+{
+  "id": "BN-P127",
+  "titulo": "Sede e outros sinais: como pensar sobre hidratação",
+  "area": "Hidratação",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Sinais e necessidades",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Nutrição na Vida Real",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; referências de hidratação",
+  "codigo": "BN-2027-031",
+  "data": "2027-02-22",
+  "hora": "12:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Sede: um sinal, não uma fórmula",
+    "legenda": "A sede é um sinal importante, mas as necessidades de água mudam conforme clima, atividade, idade e condições de saúde. Acesso fácil à água e atenção ao próprio contexto podem ajudar. Sintomas como tontura persistente ou mal-estar não devem ser interpretados apenas por um post. Se houver preocupação, busque avaliação.\n\nSalve para lembrar que hidratação não é uma competição.\n\n#BourbonNutrição #Hidratação #EducaçãoAlimentar",
+    "cta": "Salve para lembrar que hidratação não é uma competição.",
+    "hashtags": "#BourbonNutrição #Hidratação #EducaçãoAlimentar",
+    "direcao_arte": "Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico. Estética natural, limpa, contraste legível, espaço negativo para o título “Sede: um sinal, não uma fórmula”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA. Criar uma composição por slide, mantendo unidade visual e variando enquadramento. Usar os textos dos slides apenas na etapa de diagramação.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Hidratação: o que considerar?",
+      "Sede e disponibilidade de água.",
+      "Calor e atividade física.",
+      "Condições de saúde e orientações individuais.",
+      "Mal-estar persistente merece avaliação.",
+      "Evite metas universais."
+    ],
+    "story": "Quiz: calor e atividade podem mudar necessidades? Sim / Não.",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "prompts_slides": [
+      "Slide 1/6: Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico. Foco visual no conceito: Hidratação: o que considerar? . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 2/6: Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico. Foco visual no conceito: Sede e disponibilidade de água. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 3/6: Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico. Foco visual no conceito: Calor e atividade física. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 4/6: Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico. Foco visual no conceito: Condições de saúde e orientações individuais. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 5/6: Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico. Foco visual no conceito: Mal-estar persistente merece avaliação. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição.",
+      "Slide 6/6: Infografia de sede, sol, caminhada e condições individuais, sem tabela de cores da urina ou diagnóstico. Foco visual no conceito: Evite metas universais. . Composição 4:5; manter margens e identidade da capa, sem texto gerado, inserir copy na edição."
+    ],
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

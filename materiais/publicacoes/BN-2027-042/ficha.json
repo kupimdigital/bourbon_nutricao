@@ -1,0 +1,55 @@
+{
+  "id": "BN-P085",
+  "titulo": "O imprevisto que encontrou um plano B",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Imprevistos",
+  "publico": "Rotina e organização",
+  "prioridade": "Média",
+  "complexidade": "Básico",
+  "formato": "Animação de palito",
+  "serie": "Nutrição de Palito",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-042",
+  "data": "2027-03-14",
+  "hora": "18:00",
+  "mes": 3,
+  "trimestre": 1,
+  "tema_mes": "Obesidade e emagrecimento sustentável",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Quando o imprevisto encontra um plano B",
+    "legenda": "O personagem planejou cozinhar, mas o dia mudou. Em vez de considerar tudo perdido, procura uma alternativa viável com o que tem à disposição. Ter opções de reserva pode diminuir o estresse de decidir na última hora. Flexibilidade faz parte da organização alimentar.\n\nCompartilhe com quem vive uma semana cheia de imprevistos.\n\n#BourbonNutrição #HábitosAlimentares #NutriçãoDePalito #EducaçãoAlimentar",
+    "cta": "Compartilhe com quem vive uma semana cheia de imprevistos.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #NutriçãoDePalito #EducaçãoAlimentar",
+    "direcao_arte": "Stickman recebe aviso de reunião extra, abre armário, escolhe uma alternativa simples, sem alimentos moralizados.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Stickman recebe aviso de reunião extra, abre armário, escolhe uma alternativa simples, sem alimentos moralizados. Estética natural, limpa, contraste legível, espaço negativo para o título “Quando o imprevisto encontra um plano B”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Stickman recebe aviso de reunião extra, abre armário, escolhe uma alternativa simples, sem alimentos moralizados. Use personagem de palito consistente, traços simples, gestos expressivos e humor gentil, sem ridicularizar corpos. Siga a sequência: 0–5s: Plano A: cozinhar. | 5–12s: Reunião inesperada, relógio avança. | 12–20s: Personagem consulta alternativas. | 20–28s: Texto: um plano B também é planejamento.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Plano A: cozinhar.",
+      "5–12s: Reunião inesperada, relógio avança.",
+      "12–20s: Personagem consulta alternativas.",
+      "20–28s: Texto: um plano B também é planejamento."
+    ],
+    "story": "Caixa: qual refeição prática costuma salvar sua rotina?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Portal do Servidor / Ministério da Saúde — Bons hábitos e planejamento ajudam na alimentação saudável",
+        "url": "https://www.gov.br/servidor/pt-br/assuntos/viverbem/saude-bucal-1/texto-tecnico-bons-habitos-e-planejamento-ajudam-na-alimentacao-saudavel",
+        "uso": "Planejamento e disponibilidade de alimentos."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

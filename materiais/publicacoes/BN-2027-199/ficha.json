@@ -1,0 +1,63 @@
+{
+  "id": "BN-P418",
+  "titulo": "Organização de alimentos para um encontro ao ar livre",
+  "area": "Receitas e alimentação regional",
+  "pilar": "Alimentação prática e hidratação",
+  "subtema": "Verão e festas",
+  "publico": "Rotina e organização",
+  "prioridade": "Reserva",
+  "complexidade": "Básico",
+  "formato": "Carrossel",
+  "serie": "Na Cozinha com Bourbon",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; TACO/TBCA; segurança alimentar",
+  "codigo": "BN-2027-199",
+  "data": "2027-12-13",
+  "hora": "12:00",
+  "mes": 12,
+  "trimestre": 4,
+  "tema_mes": "Flexibilidade e manutenção",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Encontro ao ar livre: comida segura",
+    "legenda": "Planeje alimentos que possam ser transportados de forma adequada. Mantenha perecíveis refrigerados e protegidos do sol e da contaminação. Leve água e utensílios limpos; descarte alimentos com conservação duvidosa.\n\nSalve antes de organizar um piquenique.\n\n#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #BourbonExplica #SegurançaAlimentar",
+    "cta": "Salve antes de organizar um piquenique.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #ComidaNordestina #BourbonExplica #SegurançaAlimentar",
+    "direcao_arte": "Carrossel com piquenique, bolsa térmica, sombra e utensílios. Ilustração editorial original; conferir elementos representados.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Encontro ao ar livre: comida segura”. Carrossel com piquenique, bolsa térmica, sombra e utensílios. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto por slide",
+    "sequencia": [
+      "Encontro ao ar livre: comida segura",
+      "Planeje alimentos que possam ser transportados de forma adequada.",
+      "Mantenha perecíveis refrigerados e protegidos do sol e da contaminação.",
+      "Leve água e utensílios limpos; descarte alimentos com conservação duvidosa.",
+      "Salve antes de organizar um piquenique."
+    ],
+    "story": "Caixa de perguntas: Salve antes de organizar um piquenique. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Anvisa — Cartilha de boas práticas para serviços de alimentação",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/manuais-guias-e-orientacoes/cartilha-boas-praticas-para-servicos-de-alimentacao.pdf/",
+        "uso": "Higiene e conservação; adaptar ao contexto doméstico e conferir instruções específicas. Aplicação nesta pauta: Encontro ao ar livre: comida segura. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira, seção Água",
+        "url": "https://www.gov.br/secretariageral/pt-br/consea/acervo-consea/publicacoes/alimentacao-adequada-e-saudavel/guia-alimentar-para-a-populacao-brasileira-2014.pdf#page=86",
+        "uso": "Necessidades hídricas variáveis; estratégias de acesso são propostas editoriais, não metas clínicas. Aplicação nesta pauta: Encontro ao ar livre: comida segura. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Conferir higiene, conservação, preparo e alergênicos antes da captação.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar cinco slides 1080×1350; capa, três ideias e fechamento. Texto revisado, margens e contraste; exportar PNG/JPG. Conferir legibilidade em celular.",
+    "prompts_slides": [
+      "Slide 1/5 — Carrossel com piquenique, bolsa térmica, sombra e utensílios. Foco específico: Encontro ao ar livre: comida segura Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 2/5 — Carrossel com piquenique, bolsa térmica, sombra e utensílios. Foco específico: Planeje alimentos que possam ser transportados de forma adequada. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 3/5 — Carrossel com piquenique, bolsa térmica, sombra e utensílios. Foco específico: Mantenha perecíveis refrigerados e protegidos do sol e da contaminação. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 4/5 — Carrossel com piquenique, bolsa térmica, sombra e utensílios. Foco específico: Leve água e utensílios limpos; descarte alimentos com conservação duvidosa. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+      "Slide 5/5 — Carrossel com piquenique, bolsa térmica, sombra e utensílios. Foco específico: Salve antes de organizar um piquenique. Composição 4:5, variar enquadramento, preservar continuidade. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado."
+    ]
+  }
+}

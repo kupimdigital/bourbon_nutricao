@@ -1,0 +1,56 @@
+{
+  "id": "BN-P202",
+  "titulo": "O que é hipoglicemia e por que exige orientação específica",
+  "area": "Diabetes e pré-diabetes",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Rotina e segurança",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Diretrizes SBD; Ministério da Saúde",
+  "codigo": "BN-2027-149",
+  "data": "2027-09-17",
+  "hora": "12:00",
+  "mes": 9,
+  "trimestre": 3,
+  "tema_mes": "Saúde cardiovascular",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Hipoglicemia: reconhecer e buscar orientação",
+    "legenda": "Hipoglicemia é a redução da glicose no sangue e pode ocorrer em determinados tratamentos. Sintomas como tremor, suor e confusão podem estar presentes, mas variam. Siga o plano individual de ação; confusão intensa, desmaio ou incapacidade de engolir requerem atendimento de emergência, sem oferecer alimento por via oral.\n\nConverse com a equipe sobre seu plano de segurança.\n\n#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #MinutoNutricional",
+    "cta": "Converse com a equipe sobre seu plano de segurança.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #EducaçãoEmDiabetes #MinutoNutricional",
+    "direcao_arte": "Luis em plano médio com cartão de alerta, sem simular crise real. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Hipoglicemia: reconhecer e buscar orientação”. Luis em plano médio com cartão de alerta, sem simular crise real. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis em plano médio com cartão de alerta, sem simular crise real. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Hipoglicemia: reconhecer e buscar orientação | 4–17s: Fala de Luis Felipe em captação real — Hipoglicemia é a redução da glicose no sangue e pode ocorrer em determinados tratamentos. | 17–30s: Fala de Luis Felipe em captação real — Sintomas como tremor, suor e confusão podem estar presentes, mas variam. | 30–45s: Fala de Luis Felipe em captação real — Siga o plano individual de ação; confusão intensa, desmaio ou incapacidade de engolir requerem atendimento de emergência, sem oferecer alimento por via oral. | 45–50s: fechamento — Converse com a equipe sobre seu plano de segurança.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Hipoglicemia: reconhecer e buscar orientação",
+      "4–17s: Fala de Luis Felipe em captação real — Hipoglicemia é a redução da glicose no sangue e pode ocorrer em determinados tratamentos.",
+      "17–30s: Fala de Luis Felipe em captação real — Sintomas como tremor, suor e confusão podem estar presentes, mas variam.",
+      "30–45s: Fala de Luis Felipe em captação real — Siga o plano individual de ação; confusão intensa, desmaio ou incapacidade de engolir requerem atendimento de emergência, sem oferecer alimento por via oral.",
+      "45–50s: fechamento — Converse com a equipe sobre seu plano de segurança."
+    ],
+    "story": "Caixa de perguntas: Converse com a equipe sobre seu plano de segurança. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "NIDDK — Low Blood Glucose (Hypoglycemia)",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+        "uso": "Conceitos, sintomas e segurança; confirmar plano de emergência e orientação local. Aplicação nesta pauta: Hipoglicemia: reconhecer e buscar orientação. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "SBD — Terapia nutricional no pré-diabetes e no diabetes mellitus tipo 2, Diretriz 2026",
+        "url": "https://diretriz.diabetes.org.br/terapia-nutricional-no-pre-diabetes-e-no-diabetes-mellitus-tipo-2/",
+        "uso": "Fibras, carboidratos, individualização; não extrapolar automaticamente ao DM1. Aplicação nesta pauta: Hipoglicemia: reconhecer e buscar orientação. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}

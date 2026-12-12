@@ -1,0 +1,48 @@
+{
+  "id": "BN-P064",
+  "titulo": "Constância, não perfeição: o significado na prática",
+  "area": "Reeducação alimentar e hábitos",
+  "pilar": "Reeducação alimentar e hábitos",
+  "subtema": "Primeiros passos",
+  "publico": "Rotina e organização",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Arte estática",
+  "serie": "Constância, Não Perfeição",
+  "objetivo": "Educação e salvamentos",
+  "revisao": "Revisão editorial + checagem de habilitação",
+  "fonte": "Guia Alimentar; literatura sobre hábitos",
+  "codigo": "BN-2027-012",
+  "data": "2027-01-20",
+  "hora": "19:00",
+  "mes": 1,
+  "trimestre": 1,
+  "tema_mes": "Apresentação e novos hábitos",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Constância, não perfeição",
+    "legenda": "Um dia diferente não invalida o que você construiu. Em vez de abandonar tudo quando a rotina muda, pense no próximo passo possível. Pode ser planejar a próxima refeição, organizar as compras ou voltar a um hábito que ficou de lado. A alimentação faz parte da vida, e a vida nem sempre segue o plano.\n\nSalve para reler quando o dia sair do roteiro.\n\n#BourbonNutrição #HábitosAlimentares #EducaçãoAlimentar",
+    "cta": "Salve para reler quando o dia sair do roteiro.",
+    "hashtags": "#BourbonNutrição #HábitosAlimentares #EducaçãoAlimentar",
+    "direcao_arte": "Arte tipográfica com calendário irregular e pequenos traços de continuidade, sem notas de certo/errado.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 4:5, 1080×1350. Arte tipográfica com calendário irregular e pequenos traços de continuidade, sem notas de certo/errado. Estética natural, limpa, contraste legível, espaço negativo para o título “Constância, não perfeição”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Constância, não perfeição.",
+      "O próximo passo também conta."
+    ],
+    "story": "Story: complete a frase Hoje, um passo possível é…",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Diagramar em 1080×1350, preservar margem e contraste, revisar texto e legibilidade em celular, exportar PNG/JPG; conferir identidade e identificação profissional quando aplicável."
+  }
+}

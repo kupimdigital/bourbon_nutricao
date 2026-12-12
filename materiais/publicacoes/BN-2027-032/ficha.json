@@ -1,0 +1,55 @@
+{
+  "id": "BN-P102",
+  "titulo": "Como observar o contexto de uma vontade de comer",
+  "area": "Comportamento alimentar",
+  "pilar": "Comportamento alimentar",
+  "subtema": "Emoções",
+  "publico": "Relação com a alimentação",
+  "prioridade": "Alta",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "Guia Alimentar; revisões sobre comportamento alimentar",
+  "codigo": "BN-2027-032",
+  "data": "2027-02-24",
+  "hora": "19:00",
+  "mes": 2,
+  "trimestre": 1,
+  "tema_mes": "Consciência alimentar e hidratação",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "O contexto da vontade de comer",
+    "legenda": "Quando surgir vontade de comer, talvez valha perguntar o que está acontecendo ao redor: estou cansado, com fome, buscando prazer, descansando ou vivendo um momento social? Não existe resposta certa. Reconhecer o contexto é uma forma de se conhecer, não uma ordem para adiar a alimentação. Dificuldades recorrentes merecem apoio.\n\nAnote uma percepção, se isso for confortável para você.\n\n#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "cta": "Anote uma percepção, se isso for confortável para você.",
+    "hashtags": "#BourbonNutrição #ComportamentoAlimentar #EducaçãoAlimentar",
+    "direcao_arte": "Luis Felipe falando em plano médio, inserts de ambiente de trabalho, sofá e mesa, sem cenas de compulsão.",
+    "prompt_imagem": "Crie uma imagem editorial para Instagram vertical 9:16, 1080×1920, com área segura para capa. Luis Felipe falando em plano médio, inserts de ambiente de trabalho, sofá e mesa, sem cenas de compulsão. Estética natural, limpa, contraste legível, espaço negativo para o título “O contexto da vontade de comer”. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "prompt_video": "Produza um vídeo vertical 9:16, 1080×1920, 30 fps, com cortes naturais, legendas em português brasileiro e trilha original/licenciada discreta. Luis Felipe falando em plano médio, inserts de ambiente de trabalho, sofá e mesa, sem cenas de compulsão. Use gravação real de Luis Felipe para a fala; IA apenas em B-roll ilustrativo, sem clonar rosto ou voz. Siga a sequência: 0–5s: Vontade de comer não precisa virar culpa. | 5–19s: Observe o contexto: rotina, fome, emoções e prazer. | 19–32s: Não use a observação como regra para se privar. | 32–44s: Se houver sofrimento, busque apoio profissional.. Use a paleta e a tipografia do brandbook oficial fornecido como referência externa. Não inventar logo, CRN, pacientes ou resultados; inserir texto e logo na edição, não na IA.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–5s: Vontade de comer não precisa virar culpa.",
+      "5–19s: Observe o contexto: rotina, fome, emoções e prazer.",
+      "19–32s: Não use a observação como regra para se privar.",
+      "32–44s: Se houver sofrimento, busque apoio profissional."
+    ],
+    "story": "Caixa: qual situação cotidiana você gostaria de discutir de forma geral?",
+    "referencias": [
+      {
+        "titulo": "Ministério da Saúde — Guia Alimentar para a População Brasileira (2014), capítulos 2–5",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/guias-alimentares",
+        "uso": "Princípios de alimentação, cultura, atenção às refeições e planejamento."
+      },
+      {
+        "titulo": "Effects of mindfulness-based interventions on obesogenic eating behaviors: systematic review and meta-analysis (2024), PMID 39489689",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39489689/",
+        "uso": "Intervenções de atenção plena e comportamento; não garante mudança de apetite ou peso."
+      }
+    ],
+    "pendencias": "Conferir fontes e atualizar diretrizes antes da data proposta; não individualizar orientações em comentários. Confirmar registro e revisão técnico-científica; rascunho não liberado.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Gravar ou gerar cenas conforme os intervalos, cortes a cada ideia, legendas revisadas em português, áudio claro, capa com título; checar direitos de trilha e imagens."
+  }
+}

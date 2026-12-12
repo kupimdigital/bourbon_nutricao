@@ -1,0 +1,54 @@
+{
+  "id": "BN-P016",
+  "titulo": "Um dia de preparação de materiais educativos",
+  "area": "Institucional e humanização",
+  "pilar": "Institucional e humanização",
+  "subtema": "Bastidores",
+  "publico": "Todos",
+  "prioridade": "Alta",
+  "complexidade": "Básico",
+  "formato": "Fotografia",
+  "serie": "Bastidores da Nutrição",
+  "objetivo": "Confiança",
+  "revisao": "Institucional: verificar identificação e habilitação",
+  "fonte": "Identidade e briefing",
+  "codigo": "BN-2027-124",
+  "data": "2027-08-04",
+  "hora": "19:00",
+  "mes": 8,
+  "trimestre": 3,
+  "tema_mes": "Nutrição baseada em ciência",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Bastidores da preparação de conteúdo",
+    "legenda": "Uma publicação educativa começa com uma pergunta clara. Depois vem a seleção de referências e a adaptação da linguagem. Antes de divulgar, é necessário revisar a precisão e os limites do que será comunicado.\n\nQue tema você gostaria de ver explicado com fontes?\n\n#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #NutriçãoNaVidaReal #CiênciaDaNutrição",
+    "cta": "Que tema você gostaria de ver explicado com fontes?",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #BourbonExplica #NutriçãoNaVidaReal #CiênciaDaNutrição",
+    "direcao_arte": "Foto real de mesa de estudos com caderno e artigo aberto, sem dados de pacientes. Fotografia de referência real ou licenciada; não inventar consultório ou retrato do cliente.",
+    "prompt_imagem": "Crie composição editorial vertical 4:5 (1080×1350) para a pauta “Bastidores da preparação de conteúdo”. Foto real de mesa de estudos com caderno e artigo aberto, sem dados de pacientes. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": null,
+    "tipo_sequencia": "Texto da peça / hierarquia",
+    "sequencia": [
+      "Bastidores da preparação de conteúdo",
+      "Imagem principal: Foto real de mesa de estudos com caderno e artigo aberto, sem dados de pacientes",
+      "Texto complementar na legenda: Depois vem a seleção de referências e a adaptação da linguagem."
+    ],
+    "story": "Caixa de perguntas: Que tema você gostaria de ver explicado com fontes? Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Briefings estratégicos de 08 e 11/12/2026 (fonte interna; não científica)",
+        "url": "",
+        "uso": "Confirmar declarações, serviços, dados e fala pessoal com Luis Felipe. Aplicação nesta pauta: Bastidores da preparação de conteúdo. Referência para revisão, não aprovação."
+      },
+      {
+        "titulo": "Cochrane — Handbook for Systematic Reviews of Interventions",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+        "uso": "Métodos, risco de viés e interpretação de evidências; base para educação científica. Aplicação nesta pauta: Bastidores da preparação de conteúdo. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Confirmar as informações, declarações pessoais, serviços e contatos com Luis Felipe. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir em 1080×1350; priorizar composição e título, manter desenvolvimento na legenda. Conferir direitos, legibilidade e identificação profissional. Exportar PNG/JPG."
+  }
+}

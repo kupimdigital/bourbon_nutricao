@@ -1,0 +1,51 @@
+{
+  "id": "BN-P254",
+  "titulo": "Por que alimentação é parte de um cuidado mais amplo na hipertensão",
+  "area": "Saúde cardiovascular",
+  "pilar": "Nutrição clínica e saúde metabólica",
+  "subtema": "Hipertensão",
+  "publico": "Saúde metabólica",
+  "prioridade": "Média",
+  "complexidade": "Intermediário",
+  "formato": "Reel com Luis Felipe",
+  "serie": "Bourbon Explica",
+  "objetivo": "Descoberta",
+  "revisao": "Revisão clínica + CRN",
+  "fonte": "SBC; Ministério da Saúde; literatura clínica",
+  "codigo": "BN-2027-184",
+  "data": "2027-11-17",
+  "hora": "19:00",
+  "mes": 11,
+  "trimestre": 4,
+  "tema_mes": "Diabetes e saúde metabólica",
+  "status": "Planejado",
+  "publicacao": "Aguardar habilitação e aprovação técnica/editorial",
+  "producao": {
+    "titulo_capa": "Hipertensão: cuidado além do prato",
+    "legenda": "A alimentação pode contribuir para o controle da pressão arterial. O cuidado também envolve avaliação clínica e outras medidas definidas pela equipe. Não interrompa medicamento porque mudou a alimentação; converse com o prescritor.\n\nCompartilhe para valorizar o acompanhamento integrado.\n\n#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #MinutoNutricional",
+    "cta": "Compartilhe para valorizar o acompanhamento integrado.",
+    "hashtags": "#BourbonNutrição #EducaçãoAlimentar #SaúdeCardiovascular #MinutoNutricional",
+    "direcao_arte": "Luis com cartões alimentação, acompanhamento e medição de pressão genérica. Captação real de Luis Felipe, com autorização e sem simular atendimento.",
+    "prompt_imagem": "Crie composição editorial vertical 9:16 (1080×1920) para a pauta “Hipertensão: cuidado além do prato”. Luis com cartões alimentação, acompanhamento e medição de pressão genérica. Reserve área para título e assinatura visual. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "prompt_video": "Vídeo vertical 9:16 (1080×1920), 30 fps, cerca de 50 s, português brasileiro. Luis com cartões alimentação, acompanhamento e medição de pressão genérica. Gravar Luis Felipe de verdade; IA apenas para B-roll ilustrativo, sem clonar voz ou rosto. Sequência: 0–4s: abertura — Hipertensão: cuidado além do prato | 4–17s: Fala de Luis Felipe em captação real — A alimentação pode contribuir para o controle da pressão arterial. | 17–30s: Fala de Luis Felipe em captação real — O cuidado também envolve avaliação clínica e outras medidas definidas pela equipe. | 30–45s: Fala de Luis Felipe em captação real — Não interrompa medicamento porque mudou a alimentação; converse com o prescritor. | 45–50s: fechamento — Compartilhe para valorizar o acompanhamento integrado.. Identidade Bourbon: #1C613C, #217A4A, #299058, #B87851, #F7F3E9, #FFFDF8 e #12301F; Libre Caslon Display e Jost. Inserir texto e logo oficial na edição, sem recriar o logo por IA. Contraste legível, margens seguras, sem resultados fabricados, dados pessoais, imagens de pacientes ou CRN inventado.",
+    "tipo_sequencia": "Roteiro de vídeo (cenas/falas)",
+    "sequencia": [
+      "0–4s: abertura — Hipertensão: cuidado além do prato",
+      "4–17s: Fala de Luis Felipe em captação real — A alimentação pode contribuir para o controle da pressão arterial.",
+      "17–30s: Fala de Luis Felipe em captação real — O cuidado também envolve avaliação clínica e outras medidas definidas pela equipe.",
+      "30–45s: Fala de Luis Felipe em captação real — Não interrompa medicamento porque mudou a alimentação; converse com o prescritor.",
+      "45–50s: fechamento — Compartilhe para valorizar o acompanhamento integrado."
+    ],
+    "story": "Caixa de perguntas: Compartilhe para valorizar o acompanhamento integrado. Responda apenas sobre hábitos ou dúvidas gerais; não envie exames, dados pessoais ou pedidos de prescrição.",
+    "referencias": [
+      {
+        "titulo": "Diretriz Brasileira de Hipertensão Arterial (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "uso": "Sódio e padrão alimentar; individualização e equipe multiprofissional. Aplicação nesta pauta: Hipertensão: cuidado além do prato. Referência para revisão, não aprovação."
+      }
+    ],
+    "pendencias": "Revisar cada alegação, localizar trechos específicos nas fontes e verificar atualização antes de 2027. Confirmar CRN e aprovação técnico-científica e editorial; não liberar rascunho. Revisão clínica prioritária; não oferecer metas, doses, prescrição ou interpretação individual. Captar ou licenciar a mídia real; autorização de imagem necessária.",
+    "estado_conteudo": "Rascunho — revisão pendente",
+    "edicao": "Produzir vertical 1080×1920, 30 fps, cerca de 50 s; ajustar duração à fala natural. Inserir legendas revisadas, cortes por ideia, áudio claro e trilha original/licenciada. Revisar área segura, precisão visual e direitos."
+  }
+}
