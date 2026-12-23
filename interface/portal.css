@@ -7,7 +7,7 @@ html.bourbon-admin body > * { display:none !important; }
 .portal-float {
   --portal-control:46px;
   position:fixed; z-index:90; inset-inline-end:max(12px,env(safe-area-inset-right));
-  top:calc(50% - var(--portal-control) / 2); display:grid; justify-items:end; gap:9px; pointer-events:none;
+  top:max(12px,calc(17% - 116px)); display:grid; justify-items:end; gap:9px; pointer-events:none;
 }
 .portal-float .portal-action {
   --collapsed:var(--portal-control); --expanded:174px;
@@ -36,9 +36,18 @@ html.bourbon-admin body > * { display:none !important; }
 @media (max-width:640px) {
   .portal-float {
     --portal-control:42px;
-    top:calc(100% - max(150px, 126px + env(safe-area-inset-bottom)));
     inset-inline-end:max(8px,env(safe-area-inset-right));
   }
+}
+/* Os botões ficam acima da altura da cabeça do modelo na abertura. */
+@media (orientation:portrait) {
+  .portal-float { top:calc(43% - 116px); }
+}
+@media (orientation:portrait) and (max-width:640px) {
+  .portal-float { top:calc(47% - 96px); }
+}
+@media (max-height:500px) {
+  .portal-float { grid-auto-flow:column; top:max(10px,env(safe-area-inset-top)); }
 }
 @keyframes portal-enter { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:none; } }
 @keyframes portal-dialog-enter { from { opacity:0; transform:translateY(12px) scale(.985); } to { opacity:1; transform:none; } }

@@ -3,7 +3,7 @@
 ## Como abrir
 
 1. Mantenha as pastas do portal juntas e abra index.html no navegador. O portfólio aparece na entrada.
-2. Abra **Cronograma** pelo botão lateral. No cronograma, o botão **Entrar para editar** leva ao app da planilha.
+2. Abra **Cronograma** pelo botão lateral, no alto à direita. O botão **Guia fotográfico**, junto dele, abre `guia-fotografico/index.html`. No cronograma, o botão **Entrar para editar** leva ao app da planilha.
 3. A rota /#admin exibe a tela reservada de administração.
 4. Para abrir via HTTP local, execute python -m http.server 8080 --bind 127.0.0.1 e acesse http://127.0.0.1:8080/.
 
