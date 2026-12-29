@@ -92,6 +92,82 @@
     });
   }
 
+  function makeWipe(name, position, art) {
+    const wipe = document.createElement('div');
+    wipe.className = 'portal-wipe';
+    wipe.setAttribute('aria-hidden', 'true');
+    if (position) {
+      const width = Math.min(200, Math.max(40, Number(position.width) || 46));
+      const height = Math.min(55, Math.max(36, Number(position.height) || 46));
+      const right = Math.min(innerWidth, Math.max(0, Number(position.right) || innerWidth));
+      const top = Math.min(innerHeight - height, Math.max(0, Number(position.top) || 0));
+      wipe.style.setProperty('--portal-edge', (innerWidth - right) + 'px');
+      wipe.style.setProperty('--portal-handle-top', top + 'px');
+      wipe.style.setProperty('--portal-handle-width', width + 'px');
+      wipe.style.setProperty('--portal-handle-height', height + 'px');
+      const handle = document.createElement('div');
+      handle.className = 'portal-wipe-handle';
+      const label = document.createElement('span');
+      label.textContent = name;
+      handle.append(label);
+      if (art) handle.append(art.cloneNode(true));
+      else if (position.icon && /^[MLHVZmlhvz0-9.,\s-]{1,240}$/.test(position.icon)) {
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        const path = document.createElementNS(svg.namespaceURI, 'path');
+        path.setAttribute('d', position.icon);
+        svg.append(path);
+        handle.append(svg);
+      }
+      wipe.append(handle);
+    }
+    document.body.append(wipe);
+    return wipe;
+  }
+
+  function cover(wipe, phase) {
+    return new Promise(resolve => {
+      const finished = () => { clearTimeout(fallback); resolve(); };
+      const fallback = setTimeout(finished, 670);
+      wipe.addEventListener('animationend', finished, {once:true});
+      wipe.dataset.phase = phase;
+    });
+  }
+
+  // Pages other than the portfolio/calendar pair are separate documents: the
+  // curtain closes here and opens again on the destination page.
+  const arrivalKey = 'bourbonWipe';
+  let leaving = false;
+  async function leavePage(action) {
+    if (leaving) return;
+    leaving = true;
+    const bounds = action.getBoundingClientRect();
+    const name = action.querySelector('.portal-action-label')?.textContent.trim() || '';
+    const wipe = makeWipe(name, bounds, action.querySelector('svg'));
+    action.classList.add('portal-drag-source');
+    await cover(wipe, 'cover');
+    wipe.dataset.phase = 'hold';
+    try { sessionStorage.setItem(arrivalKey, String(Date.now())); } catch (_) {}
+    try { window.top.location.assign(action.href); } catch (_) { window.open(action.href, '_top'); }
+  }
+  async function arrivePage() {
+    if (!root.classList.contains('portal-arriving')) return false;
+    const wipe = makeWipe('', null);
+    wipe.dataset.phase = 'hold';
+    root.classList.remove('portal-arriving');
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    animateRail();
+    await cover(wipe, 'reveal');
+    wipe.remove();
+    return true;
+  }
+  window.addEventListener('pageshow', event => {
+    if (!event.persisted) return;
+    leaving = false;
+    document.querySelectorAll('.portal-wipe').forEach(wipe => wipe.remove());
+    actions.forEach(action => action.classList.remove('portal-drag-source'));
+  });
+
   const collapse = () => actions.forEach(action => action.removeAttribute('data-active'));
   const resetButton = () => {
     collapse();
@@ -113,7 +189,13 @@
       if (action === pageLink && !motion.matches) warm?.();
       return;
     }
-    if (action !== pageLink || (motion.matches && !inFrame)) {
+    if (action !== pageLink) {
+      if (motion.matches || action.getAttribute('aria-current') === 'page') { collapse(); return; }
+      event.preventDefault();
+      leavePage(action);
+      return;
+    }
+    if (motion.matches && !inFrame) {
       collapse();
       return;
     }
@@ -130,8 +212,11 @@
   document.addEventListener('pointerdown', event => { if (!rail.contains(event.target)) collapse(); });
   document.addEventListener('keydown', event => { if (event.key === 'Escape') collapse(); });
 
+  const arriving = root.classList.contains('portal-arriving');
+  if (arriving) arrivePage();
+
   if (!pageLink) {
-    animateRail();
+    if (!arriving) animateRail();
     window.addEventListener('pageshow', event => { resetButton(); if (event.persisted) animateRail(); });
     return;
   }
@@ -198,47 +283,6 @@
     if (!root.classList.contains('bourbon-admin')) document.title = titles[on ? other : home];
   }
 
-  function makeWipe(destination, position) {
-    const wipe = document.createElement('div');
-    wipe.className = 'portal-wipe';
-    wipe.setAttribute('aria-hidden', 'true');
-    if (position) {
-      const width = Math.min(200, Math.max(40, Number(position.width) || 46));
-      const height = Math.min(55, Math.max(36, Number(position.height) || 46));
-      const right = Math.min(innerWidth, Math.max(0, Number(position.right) || innerWidth));
-      const top = Math.min(innerHeight - height, Math.max(0, Number(position.top) || 0));
-      wipe.style.setProperty('--portal-edge', (innerWidth - right) + 'px');
-      wipe.style.setProperty('--portal-handle-top', top + 'px');
-      wipe.style.setProperty('--portal-handle-width', width + 'px');
-      wipe.style.setProperty('--portal-handle-height', height + 'px');
-      const handle = document.createElement('div');
-      handle.className = 'portal-wipe-handle';
-      const label = document.createElement('span');
-      label.textContent = labels[destination];
-      handle.append(label);
-      if (position.icon && /^[MLHVZmlhvz0-9.,\s-]{1,240}$/.test(position.icon)) {
-        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-        svg.setAttribute('viewBox', '0 0 24 24');
-        const path = document.createElementNS(svg.namespaceURI, 'path');
-        path.setAttribute('d', position.icon);
-        svg.append(path);
-        handle.append(svg);
-      }
-      wipe.append(handle);
-    }
-    document.body.append(wipe);
-    return wipe;
-  }
-
-  function cover(wipe, phase) {
-    return new Promise(resolve => {
-      const finished = () => { clearTimeout(fallback); resolve(); };
-      const fallback = setTimeout(finished, 670);
-      wipe.addEventListener('animationend', finished, {once:true});
-      wipe.dataset.phase = phase;
-    });
-  }
-
   function readyFrame() {
     return new Promise((resolve, reject) => {
       const deadline = setTimeout(() => reject(Error('Portal frame unavailable')), 18000);
@@ -256,7 +300,7 @@
     moving = true;
     const openFrame = destination === other;
     if (openFrame) warmFrame();
-    const wipe = makeWipe(destination, position);
+    const wipe = makeWipe(labels[destination], position);
     try {
       const covered = cover(wipe, 'cover').then(() => { wipe.dataset.phase = 'hold'; });
       await Promise.all([covered, openFrame ? readyFrame() : undefined]);
@@ -308,7 +352,7 @@
     }
     changePage(destination, null, false);
   });
-  animateRail();
+  if (!arriving) animateRail();
   window.addEventListener('pageshow', event => {
     resetButton();
     if (!event.persisted) return;

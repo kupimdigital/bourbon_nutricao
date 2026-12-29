@@ -18,32 +18,3 @@ html.bourbon-admin body > * { display:none !important; }
 html.portal-frame-active { overflow:hidden; }
 html.portal-frame-active body > :not(.portal-page-frame,.portal-wipe) { visibility:hidden; }
 .portal-float .portal-action.portal-drag-source { visibility:hidden; }
-.portal-wipe {
-  position:fixed; inset:0; z-index:1000; pointer-events:auto;
-  background:var(--portal-green) url("../materiais/marca/horizontal-escuro.svg") center / min(320px,68vw) auto no-repeat;
-  transform:translateX(calc(100% - var(--portal-edge,0px)));
-}
-.portal-wipe-handle {
-  position:absolute; z-index:1; top:var(--portal-handle-top); right:100%;
-  width:var(--portal-handle-width); height:var(--portal-handle-height); box-sizing:border-box;
-  display:grid; grid-template-columns:minmax(0,1fr) min(46px,100%); align-items:center;
-  overflow:hidden; color:var(--portal-sand); background:var(--portal-green);
-  border:1px solid var(--portal-sand); border-inline-end:0; border-radius:8px 0 0 8px;
-  box-shadow:0 5px 16px #0b271a35; font:600 13px/1.15 system-ui,sans-serif;
-}
-.portal-wipe-handle span { overflow:hidden; white-space:nowrap; text-align:center; }
-.portal-wipe-handle svg {
-  display:block; margin:auto; width:20px; height:20px; fill:none; stroke:currentColor;
-  stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round;
-}
-.portal-wipe[data-phase="cover"] { animation:portal-cover .54s cubic-bezier(.45,.03,.21,1) both; }
-.portal-wipe[data-phase="hold"] { transform:none; }
-.portal-wipe[data-phase="reveal"] { animation:portal-reveal .50s cubic-bezier(.47,.04,.24,1) both; }
-@keyframes portal-cover {
-  from { transform:translateX(calc(100% - var(--portal-edge,0px))); }
-  to { transform:translateX(0); }
-}
-@keyframes portal-reveal { from { transform:translateX(0); } to { transform:translateX(-100%); } }
-@media (prefers-reduced-motion:reduce) {
-  .portal-wipe[data-phase] { animation-duration:.001s; }
-}
