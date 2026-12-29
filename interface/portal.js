@@ -4,7 +4,7 @@
 
   const actions = [...rail.querySelectorAll('.portal-action')];
   const pageLink = rail.querySelector('[data-portal-page]');
-  if (!pageLink) return;
+
 
   const root = document.documentElement;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -13,11 +13,65 @@
   const origin = file ? '*' : location.origin;
   const params = new URLSearchParams(location.search);
   const inFrame = window.parent !== window && params.has('bourbon-frame');
-  const other = pageLink.dataset.portalPage;
+  const other = pageLink?.dataset.portalPage;
   const home = other === 'cronograma' ? 'portfolio' : 'cronograma';
   let pointer = '';
 
-  if (file && pageLink.getAttribute('href') === '../') pageLink.href = '../index.html';
+  if (file && pageLink?.getAttribute('href') === '../') pageLink.href = '../index.html';
+
+  // Keep the rail below real page headers and the current portfolio section title.
+  // The opening slide has no top header: retain a comfortable, lower baseline.
+  function positionRail() {
+    const vh = Math.max(1, window.innerHeight);
+    const mobile = matchMedia('(max-width: 640px)').matches;
+    const isPortfolio = rail.dataset.portalLayout === 'portfolio';
+    let headerBottom = 0;
+    const include = el => {
+      if (!el) return;
+      const bounds = el.getBoundingClientRect();
+      if (bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < vh) {
+        headerBottom = Math.max(headerBottom, bounds.bottom);
+      }
+    };
+    document.querySelectorAll('[data-portal-header]').forEach(include);
+    if (isPortfolio) {
+      const sections = [...document.querySelectorAll('#deck .sec')];
+      let activeSection, bestArea = 0;
+      for (const section of sections) {
+        const r = section.getBoundingClientRect();
+        const visible = Math.max(0, Math.min(vh, r.bottom) - Math.max(0, r.top));
+        if (visible > bestArea) { bestArea = visible; activeSection = section; }
+      }
+      include(activeSection?.querySelector(':scope > .sh'));
+    }
+    const fallback = isPortfolio ? Math.max(90, Math.min(142, vh * .15)) : Math.max(64, Math.min(96, vh * .10));
+    // Never move the control above a visible header to fit a short viewport.
+    const top = Math.ceil(Math.max(fallback, headerBottom + 12));
+    const available = Math.max(0, vh - top - 8);
+    const gap = mobile || vh < 500 ? 7 : 9;
+    const control = Math.max(32, Math.min(mobile ? 42 : 46, Math.floor((available - 3 * gap) / 4)));
+    rail.style.setProperty('--portal-top', top + 'px');
+    rail.style.setProperty('--portal-available', available + 'px');
+    rail.style.setProperty('--portal-control', control + 'px');
+    rail.style.setProperty('--portal-gap', gap + 'px');
+    rail.toggleAttribute('data-constrained', available < control * 4 + gap * 3);
+  }
+  let positionPending = false;
+  const schedulePosition = () => {
+    if (positionPending) return;
+    positionPending = true;
+    requestAnimationFrame(() => { positionPending = false; positionRail(); });
+  };
+  positionRail();
+  window.addEventListener('resize', schedulePosition, {passive:true});
+  window.addEventListener('scroll', schedulePosition, {passive:true, capture:true});
+  window.visualViewport?.addEventListener('resize', schedulePosition, {passive:true});
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(schedulePosition);
+    document.querySelectorAll('[data-portal-header], #deck .sh, #deck').forEach(el => observer.observe(el));
+  }
+  document.fonts?.ready.then(schedulePosition);
+  window.addEventListener('pageshow', schedulePosition);
 
   const entrance = [
     {translate:'32px 0', scale:'.93', opacity:0, offset:0, easing:'ease-out'},
@@ -41,7 +95,7 @@
   const collapse = () => actions.forEach(action => action.removeAttribute('data-active'));
   const resetButton = () => {
     collapse();
-    pageLink.classList.remove('portal-drag-source');
+    pageLink?.classList.remove('portal-drag-source');
   };
   const send = (type, extra = {}) => window.parent.postMessage({bourbonPortal:type, ...extra}, origin);
   const trusted = event => file ? event.origin === 'null' : event.origin === location.origin;
@@ -70,11 +124,17 @@
     if (!navigate(other, position)) return;
     pageLink.classList.add('portal-drag-source');
   });
-  pageLink.addEventListener('pointerenter', event => {
+  if (pageLink) pageLink.addEventListener('pointerenter', event => {
     if (event.pointerType === 'mouse' && !motion.matches) warm?.();
   });
   document.addEventListener('pointerdown', event => { if (!rail.contains(event.target)) collapse(); });
   document.addEventListener('keydown', event => { if (event.key === 'Escape') collapse(); });
+
+  if (!pageLink) {
+    animateRail();
+    window.addEventListener('pageshow', event => { resetButton(); if (event.persisted) animateRail(); });
+    return;
+  }
 
   if (inFrame) {
     navigate = (destination, position) => {

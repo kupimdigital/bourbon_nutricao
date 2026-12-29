@@ -19,3 +19,67 @@ PENDENTE / LIMITAÇÕES
 - Conteúdo profissional depende de inscrição ativa no CRN, cadastro aplicável à telenutrição e aprovação técnico-científica individual. Reconfirmar normas na data de publicação. 99 publicações têm pendência de mídia/arte indicada na auditoria; nenhuma aprovação final confirmada.
 - Artes são propostas gráficas; fotografias e gravações reais continuam pendentes. Storyboards não são vídeos. Duas CTAs revisadas exigem conferência das peças.
 - Dados são locais, sem autenticação, sincronização, API Instagram ou publicação automática.
+
+──────────────────────────────────────────────────────────────
+ATUALIZAÇÃO VISUAL REF637D — 29/12/2026
+──────────────────────────────────────────────────────────────
+Fonte: bourbon-material.rar. Os seis arquivos atualizados do
+portal contidos no anexo foram integrados à cópia integral
+bourbon_nutricao-main.zip; nenhum repositório remoto modificado.
+
+Verificações desta atualização:
+- 3.200 arquivos originais preservados em seus caminhos; 1 novo
+  arquivo (instagram/index.html). Foram alterados os seis arquivos
+  do anexo, portal.css, README e este relatório.
+- 19 impressões SHA-256 distintas de imagens anteriores de Luis
+  (incluindo retratos compostos e a capa) não encontradas nos
+  arquivos binários nem nas imagens Base64 do projeto final.
+- 16 imagens do portfólio decodificadas: 14 atualizadas; 2 de
+  cartões/papelaria mantidas. Canal alfa dos dois recortes validado.
+- Guia: 12 exemplos fotográficos na versão essencial, 42 na versão
+  completa de 72; as 30 situações restantes usam ilustrações ou
+  instruções sem reaproveitar a antiga representação de Luis.
+  Todas as coordenadas de recorte foram verificadas.
+- Cronograma: 208 registros de produção; somente a capa
+  BN-2027-002 mudou. PNG e SVG incorporados são idênticos aos
+  arquivos externos da publicação.
+- Navegação: três links nos trilhos do portfólio e do cronograma;
+  Instagram é o terceiro e abre instagram/index.html. A página
+  provisória aguarda o mock. Os links locais foram verificados.
+- Validação de sintaxe: 19 scripts inline das páginas alteradas
+  e 3 JavaScript externos passaram em node --check.
+- Não foi possível iniciar Chromium: o binário do ambiente estava
+  ausente. Teste de renderização e interação em navegador ainda
+  pendente. As verificações acima são estruturais e não equivalem
+  a homologação visual em navegador.
+- Retratos gerados são conceituais, com aprovação de publicação
+  pendente; não apresentados como fotografias documentais.
+
+──────────────────────────────────────────────────────────────
+INTEGRAÇÃO DO MOCK INSTAGRAM — 29/12/2026
+──────────────────────────────────────────────────────────────
+- Mock fornecido em mock_bourbon_para_github.zip, integrado
+  integralmente em mock_instagram/ (index.html + 51 PNG).
+- A página provisória instagram/index.html foi removida.
+- Links do terceiro botão: mock_instagram/index.html no portfólio
+  e ../mock_instagram/index.html no cronograma.
+- Preservadas as referências relativas imagens/ e todos os arquivos
+  do mock, sem alterar os bytes fornecidos.
+- PNGs decodificáveis e sequência de 50 slides em 9 carrosséis;
+  foto de perfil também validada. Sintaxe JS inline verificada.
+- O projeto final possui 3.252 arquivos. Não houve publicação
+  remota. A revisão em navegador continua pendente.
+
+──────────────────────────────────────────────────────────────
+NAVEGAÇÃO UNIFICADA — 29/12/2026
+──────────────────────────────────────────────────────────────
+- Quatro atalhos em Portfólio, Cronograma, Guia fotográfico,
+  MOCK Instagram e Manual de captação. Rota legada mantém
+  redirecionamento e navegação de fallback.
+- Ordem: Portfólio, Cronograma, Guia fotográfico, MOCK Instagram.
+- Entrar para editar preservado no cabeçalho do Cronograma.
+- Posicionamento ajustado a cabeçalhos, scroll e viewport.
+  Em janelas muito baixas, os atalhos diminuem; se necessário,
+  o trilho permite rolagem sem sobrepor o cabeçalho.
+- Validações estruturais de rotas, ordem, arquivos e sintaxe.
+  Homologação visual em navegador permanece pendente.
